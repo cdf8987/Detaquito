@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:21:50.414Z",
+  "generatedAt": "2026-12-04T07:56:33.218Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -354,10 +354,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
           "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
           "stock": true,
-          "amount": 525,
+          "amount": 540,
           "currency": "USD",
-          "priceText": "US$ 525",
-          "priceUYU": 21000,
+          "priceText": "US$ 540",
+          "priceUYU": 21600,
           "category": "Graficas",
           "catalogSeed": "rtx"
         },
@@ -367,10 +367,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-inno3d-geforce-rtx-3050-6gb-twin-x2/",
           "image": "assets/catalog/gpu-inno3d-geforce-rtx-3050-8gb-twin-x2-thot-d5efeffe49e564dc.jpg",
           "stock": true,
-          "amount": 425,
+          "amount": 430,
           "currency": "USD",
-          "priceText": "US$ 425",
-          "priceUYU": 17000,
+          "priceText": "US$ 430",
+          "priceUYU": 17200,
           "category": "Graficas",
           "catalogSeed": "rtx"
         },
@@ -389,14 +389,27 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "GPU Gigabyte GeForce RTX 5090 Windforce OC 32Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5090-windforce-oc-32gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5090-windforce-oc-3-a46d2e02ecc491e0.jpg",
+          "stock": true,
+          "amount": 7899,
+          "currency": "USD",
+          "priceText": "US$ 7.899",
+          "priceUYU": 315960,
+          "category": "Graficas",
+          "catalogSeed": "rtx"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "GPU PALIT GeForce RTX 5050 Stormx OC 8GB",
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-stormx-oc-8gb/",
           "image": "assets/catalog/gpu-palit-geforce-rtx-5050-stormx-oc-8gb-tho-218d9e683c88334d.png",
           "stock": true,
-          "amount": 500,
+          "amount": 525,
           "currency": "USD",
-          "priceText": "US$ 500",
-          "priceUYU": 20000,
+          "priceText": "US$ 525",
+          "priceUYU": 21000,
           "category": "Graficas",
           "catalogSeed": "rtx"
         },
@@ -428,22 +441,61 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "GPU Palit GeForce RTX3050 Dual 8GB DDR6",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx3050-dual-8gb-ddr6-2/",
+          "image": "assets/catalog/gpu-palit-geforce-rtx3050-dual-8gb-ddr6-thot-6776c66f3ce8017d.jpg",
+          "stock": true,
+          "amount": 425,
+          "currency": "USD",
+          "priceText": "US$ 425",
+          "priceUYU": 17000,
+          "category": "Graficas",
+          "catalogSeed": "gtx"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "GPU MSI GeForce RTX 3050 Ventus X2 OC 6Gb DDR6",
           "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx-3050-ventus-x2-oc-6gb-ddr6/",
           "image": "assets/catalog/gpu-msi-geforce-rtx-3050-ventus-x2-oc-6gb-dd-ddbc5f8d1ce3ee87.png",
           "stock": true,
-          "amount": 370,
+          "amount": 375,
           "currency": "USD",
-          "priceText": "US$ 370",
-          "priceUYU": 14800,
+          "priceText": "US$ 375",
+          "priceUYU": 15000,
           "category": "Graficas",
-          "catalogSeed": "rtx"
+          "catalogSeed": "gtx"
         },
         {
           "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX5060 Windforce Max OC 8Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx5060-windforce-max-oc-8gb/",
           "image": "assets/catalog/gpu-gigabyte-geforce-rtx5060-windforce-max-o-2b00c9838c086200.png",
+          "stock": true,
+          "amount": 640,
+          "currency": "USD",
+          "priceText": "US$ 640",
+          "priceUYU": 25600,
+          "category": "Graficas",
+          "catalogSeed": "gtx"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "GPU MSI GeForce RTX 5050 Shadow 2X OC 8GB",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx-5050-shadow-2x-oc-8gb/",
+          "image": "assets/catalog/gpu-msi-geforce-rtx-5050-shadow-2x-oc-8gb-th-6ff8db76bdde588d.png",
+          "stock": true,
+          "amount": 540,
+          "currency": "USD",
+          "priceText": "US$ 540",
+          "priceUYU": 21600,
+          "category": "Graficas",
+          "catalogSeed": "gtx"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Palit Geforce RTX5060 White OC 8Gb GDDR7",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx5060-white-oc-8gb-gddr7/",
+          "image": "assets/catalog/gpu-palit-geforce-rtx5060-white-oc-8gb-gddr7-18bc2657f3a2e040.png",
           "stock": true,
           "amount": 624.99,
           "currency": "USD",
@@ -454,53 +506,27 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "GPU Inno3d GeForce RTX 3050 6GB Twin X2 V2",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-inno3d-geforce-rtx-3050-6gb-twin-x2-v2/",
-          "image": "assets/catalog/gpu-inno3d-geforce-rtx-3050-6gb-twin-x2-v2-t-909688c4e5528e14.png",
+          "name": "GPU MSI GeForce RTX5060 TI Shadow 2X OC Plus 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx5060-ti-shadow-2x-oc-plus-16gb/",
+          "image": "assets/catalog/gpu-msi-geforce-rtx5060-ti-shadow-2x-oc-plus-07503950f06c031e.png",
           "stock": true,
-          "amount": 360,
+          "amount": 1150,
           "currency": "USD",
-          "priceText": "US$ 360",
-          "priceUYU": 14400,
+          "priceText": "US$ 1.150",
+          "priceUYU": 46000,
           "category": "Graficas",
           "catalogSeed": "gtx"
         },
         {
           "store": "Thot Computacion",
-          "name": "GPU Inno3d GeForce RTX 5070 12Gb Twin X2",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-inno3d-geforce-rtx-5070-12gb-twin-x2/",
-          "image": "assets/catalog/gpu-inno3d-geforce-rtx-5070-12gb-twin-x2-tho-b6bacff1f0ee69e4.png",
-          "stock": false,
-          "amount": 1100,
-          "currency": "USD",
-          "priceText": "US$ 1.100",
-          "priceUYU": 44000,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Palit Geforce RTX5060 Ti Dual 8Gb GDDR7",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx5060-ti-dual-8gb-gddr7/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx5060-ti-dual-8gb-gddr7--a732c15c23f671dd.jpg",
+          "name": "GPU Gigabyte GeForce RTX3050 Windforce OC 6Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx3050-windforce-oc-6gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx3050-windforce-oc-6g-4d66488d2fd46b9e.jpg",
           "stock": true,
-          "amount": 650,
+          "amount": 379.99,
           "currency": "USD",
-          "priceText": "US$ 650",
-          "priceUYU": 26000,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "GPU MSI GeForce RTX 3050 LP OC 6Gb DDR6",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx-3050-lp-oc-6gb-ddr6/",
-          "image": "assets/catalog/gpu-msi-geforce-rtx-3050-lp-oc-6gb-ddr6-thot-bfab022799eb14c9.jpg",
-          "stock": true,
-          "amount": 365,
-          "currency": "USD",
-          "priceText": "US$ 365",
-          "priceUYU": 14600,
+          "priceText": "US$ 379,99",
+          "priceUYU": 15199.6,
           "category": "Graficas",
           "catalogSeed": "gtx"
         },
@@ -514,32 +540,6 @@
           "currency": "USD",
           "priceText": "US$ 650",
           "priceUYU": 26000,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Asus Dual Geforce RTX3060 OC 12Gb DDR6",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-asus-dual-geforce-rtx3060-oc-12gb-ddr6/",
-          "image": "assets/catalog/gpu-asus-dual-geforce-rtx3060-oc-12gb-ddr6-t-8d7ca22c3d6b8d99.png",
-          "stock": true,
-          "amount": 624.99,
-          "currency": "USD",
-          "priceText": "US$ 624,99",
-          "priceUYU": 24999.6,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "GPU MSI GeForce RTX5060 TI Ventus 2X OC Plus 16Gb",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx5060-ti-ventus-2x-oc-plus-16gb/",
-          "image": "assets/catalog/gpu-msi-geforce-rtx5060-ti-ventus-2x-oc-plus-546487bda832352e.png",
-          "stock": true,
-          "amount": 1174.99,
-          "currency": "USD",
-          "priceText": "US$ 1.174,99",
-          "priceUYU": 46999.6,
           "category": "Graficas",
           "catalogSeed": "gtx"
         },
@@ -896,19 +896,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "Monitor Viewsonic VX2779 27″ IPS 240Hz 1Ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-viewsonic-vx2779-27-ips-240hz-1ms/",
-          "image": "",
-          "stock": true,
-          "amount": 195,
-          "currency": "USD",
-          "priceText": "US$ 195",
-          "priceUYU": 7800,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Monitor Viewsonic VX2479 24″ IPS 240Hz 1Ms",
           "url": "https://thotcomputacion.com.uy/producto/monitor-viewsonic-vx2479-24-ips-240hz-1ms/",
           "image": "assets/catalog/monitor-viewsonic-vx2479-24-ips-240hz-1ms-th-cab222f5460ca24f.jpg",
@@ -961,6 +948,71 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "Monitor Samsung Viewfinity S6 34″ curvo VA 2k 100hz S34C650UAN",
+          "url": "https://thotcomputacion.com.uy/producto/monitor-samsung-viewfinity-s6-34-curvo-va-2k-100hz-s34c650uan/",
+          "image": "assets/catalog/monitor-samsung-viewfinity-s6-34-curvo-va-2k-2079105d36a1d1e8.jpg",
+          "stock": true,
+          "amount": 565.99,
+          "currency": "USD",
+          "priceText": "US$ 565,99",
+          "priceUYU": 22639.6,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Notebook HP ZBook 8 G1ak 14 AMD AI 7 PRO 350/32Gb/512Gb/14″/W11 Pro",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-32gb-512gb-14-w11-pro/",
+          "image": "assets/catalog/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-f9ffc7a5c0915ff2.jpg",
+          "stock": true,
+          "amount": 2564.99,
+          "currency": "USD",
+          "priceText": "US$ 2.564,99",
+          "priceUYU": 102599.59999999999,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Notebook HP ZBook 8 G1i 14 C Ultra 7 265H/64Gb/512Gb/RTX500/14″/W11 Pro",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64gb-512gb-rtx500-14-w11-pro/",
+          "image": "assets/catalog/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64-5a9a62ad6e8ab568.jpg",
+          "stock": true,
+          "amount": 2899.99,
+          "currency": "USD",
+          "priceText": "US$ 2.899,99",
+          "priceUYU": 115999.59999999999,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pro-390-64gb-ssd-2tb-14-touch-w11-pro/",
+          "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
+          "stock": true,
+          "amount": 5399.99,
+          "currency": "USD",
+          "priceText": "US$ 5.399,99",
+          "priceUYU": 215999.59999999998,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Notebook HP OmniBook X Flip 16-cc0033dx AMD AI 9 465 APU/32Gb/SSD 512Gb/16″ Touch/W11",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-omnibook-x-flip-16-cc0033dx-amd-ai-9-465-apu-32gb-ssd-512gb-16-touch-w11/",
+          "image": "assets/catalog/notebook-hp-omnibook-x-flip-16-cc0033dx-amd--fe750efc1a031dfb.jpg",
+          "stock": true,
+          "amount": 1820,
+          "currency": "USD",
+          "priceText": "US$ 1.820",
+          "priceUYU": 72800,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Notebook MSI Cyborg 15 C2WF-253US i7 240H/16Gb/1Tb/RTX5060 8gb/15.6″ 144Hz/W11",
           "url": "https://thotcomputacion.com.uy/producto/notebook-msi-cyborg-15-c2wf-253us-i7-240h-16gb-1tb-rtx5060-8gb-15-6-144hz-w11/",
           "image": "assets/catalog/notebook-msi-cyborg-15-c2wf-253us-i7-240h-16-7591e93ab1a77b7e.jpg",
@@ -1008,58 +1060,6 @@
           "currency": "USD",
           "priceText": "US$ 790",
           "priceUYU": 31600,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook Lenovo 15AMN7 82VG00WXUS R5 7520U/8Gb DDR5/256Gb NVMe/15,6/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-lenovo-15amn7-82vg00wxus-r5-7520u-8gb-ddr5-256gb-nvme-156-w11/",
-          "image": "assets/catalog/notebook-lenovo-15amn7-82vg00wxus-r5-7520u-8-42a6b3fa8bbfabb8.webp",
-          "stock": true,
-          "amount": 594.99,
-          "currency": "USD",
-          "priceText": "US$ 594,99",
-          "priceUYU": 23799.6,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook ASUS TUF FX607VJ-RL011W16 Core I5 210H/16Gb/512Gb SSD/RTX3050/16″/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-tuf-fx607vj-rl011w16-core-i5-210h-16gb-512gb-ssd-rtx3050-16-w11/",
-          "image": "assets/catalog/notebook-asus-tuf-fx607vj-rl011w16-core-i5-2-71380f308c8a99ff.webp",
-          "stock": true,
-          "amount": 1174.99,
-          "currency": "USD",
-          "priceText": "US$ 1.174,99",
-          "priceUYU": 46999.6,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook Aorus Master 16 6YJM5USE64SH R9 9955X3D/32Gb/M.2 1Tb/RTX5080/16″ OLED 240hz/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-aorus-master-16-6yjm5use64sh-r9-9955x3d-32gb-m-2-1tb-rtx5080-16-oled-240hz-w11/",
-          "image": "assets/catalog/notebook-aorus-master-16-6yjm5use64sh-r9-995-01a91ddf382ac6e5.jpg",
-          "stock": true,
-          "amount": 5139.99,
-          "currency": "USD",
-          "priceText": "US$ 5.139,99",
-          "priceUYU": 205599.59999999998,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook Gigabyte A16 3VHK3LA893SD R7-260/16Gb DDR5/SSD PCIe 512Gb/RTX5060/16″ 165hz/FreeOS",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-gigabyte-a16-3vhk3la893sd-r7-260-16gb-ddr5-ssd-pcie-512gb-rtx5060-16-165hz-freeos/",
-          "image": "assets/catalog/notebook-gigabyte-a16-3vhk3la893sd-r7-260-16-2fed40278dd999bc.jpg",
-          "stock": true,
-          "amount": 1850,
-          "currency": "USD",
-          "priceText": "US$ 1.850",
-          "priceUYU": 74000,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         },
@@ -2139,19 +2139,6 @@
         },
         {
           "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
           "name": "MOUSE LOGITECH M170 WS ROSA",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-rosa-19595/",
           "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
@@ -2181,6 +2168,19 @@
           "name": "MOUSE LOGITECH M170 WS NEGRO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
           "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
           "stock": true,
           "amount": 10.03,
           "currency": "USD",
@@ -2245,7 +2245,7 @@
           "store": "Hard PC",
           "name": "MOTHERBOARD ASROCK J4005M (INCLUYE PROCESADOR J4005M)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-asrock-j4005m-incluye-procesador-j4005m-16338/",
-          "image": "assets/catalog/motherboard-asrock-j4005m-incluye-procesador-304d4f9b170da4ff.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4588.jpg",
           "stock": true,
           "amount": 111.23,
           "currency": "USD",
@@ -3527,48 +3527,6 @@
       ]
     },
     {
-      "name": "GPU Inno3d GeForce RTX 3050 6GB Twin X2 V2",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-inno3d-geforce-rtx-3050-6gb-twin-x2-v2-t-909688c4e5528e14.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Inno3d GeForce RTX 3050 6GB Twin X2 V2",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-inno3d-geforce-rtx-3050-6gb-twin-x2-v2/",
-          "image": "assets/catalog/gpu-inno3d-geforce-rtx-3050-6gb-twin-x2-v2-t-909688c4e5528e14.png",
-          "stock": true,
-          "amount": 360,
-          "currency": "USD",
-          "priceText": "US$ 360",
-          "priceUYU": 14400,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        }
-      ]
-    },
-    {
-      "name": "GPU MSI GeForce RTX 3050 LP OC 6Gb DDR6",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-msi-geforce-rtx-3050-lp-oc-6gb-ddr6-thot-bfab022799eb14c9.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU MSI GeForce RTX 3050 LP OC 6Gb DDR6",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx-3050-lp-oc-6gb-ddr6/",
-          "image": "assets/catalog/gpu-msi-geforce-rtx-3050-lp-oc-6gb-ddr6-thot-bfab022799eb14c9.jpg",
-          "stock": true,
-          "amount": 365,
-          "currency": "USD",
-          "priceText": "US$ 365",
-          "priceUYU": 14600,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        }
-      ]
-    },
-    {
       "name": "GPU MSI GeForce RTX 3050 Ventus X2 OC 6Gb DDR6",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3580,12 +3538,54 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx-3050-ventus-x2-oc-6gb-ddr6/",
           "image": "assets/catalog/gpu-msi-geforce-rtx-3050-ventus-x2-oc-6gb-dd-ddbc5f8d1ce3ee87.png",
           "stock": true,
-          "amount": 370,
+          "amount": 375,
           "currency": "USD",
-          "priceText": "US$ 370",
-          "priceUYU": 14800,
+          "priceText": "US$ 375",
+          "priceUYU": 15000,
           "category": "Graficas",
-          "catalogSeed": "rtx"
+          "catalogSeed": "gtx"
+        }
+      ]
+    },
+    {
+      "name": "GPU Gigabyte GeForce RTX3050 Windforce OC 6Gb",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-gigabyte-geforce-rtx3050-windforce-oc-6g-4d66488d2fd46b9e.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte GeForce RTX3050 Windforce OC 6Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx3050-windforce-oc-6gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx3050-windforce-oc-6g-4d66488d2fd46b9e.jpg",
+          "stock": true,
+          "amount": 379.99,
+          "currency": "USD",
+          "priceText": "US$ 379,99",
+          "priceUYU": 15199.6,
+          "category": "Graficas",
+          "catalogSeed": "gtx"
+        }
+      ]
+    },
+    {
+      "name": "GPU Palit GeForce RTX3050 Dual 8GB DDR6",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-palit-geforce-rtx3050-dual-8gb-ddr6-thot-6776c66f3ce8017d.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Palit GeForce RTX3050 Dual 8GB DDR6",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx3050-dual-8gb-ddr6-2/",
+          "image": "assets/catalog/gpu-palit-geforce-rtx3050-dual-8gb-ddr6-thot-6776c66f3ce8017d.jpg",
+          "stock": true,
+          "amount": 425,
+          "currency": "USD",
+          "priceText": "US$ 425",
+          "priceUYU": 17000,
+          "category": "Graficas",
+          "catalogSeed": "gtx"
         }
       ]
     },
@@ -3601,10 +3601,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-inno3d-geforce-rtx-3050-6gb-twin-x2/",
           "image": "assets/catalog/gpu-inno3d-geforce-rtx-3050-8gb-twin-x2-thot-d5efeffe49e564dc.jpg",
           "stock": true,
-          "amount": 425,
+          "amount": 430,
           "currency": "USD",
-          "priceText": "US$ 425",
-          "priceUYU": 17000,
+          "priceText": "US$ 430",
+          "priceUYU": 17200,
           "category": "Graficas",
           "catalogSeed": "rtx"
         }
@@ -3622,12 +3622,33 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-stormx-oc-8gb/",
           "image": "assets/catalog/gpu-palit-geforce-rtx-5050-stormx-oc-8gb-tho-218d9e683c88334d.png",
           "stock": true,
-          "amount": 500,
+          "amount": 525,
           "currency": "USD",
-          "priceText": "US$ 500",
-          "priceUYU": 20000,
+          "priceText": "US$ 525",
+          "priceUYU": 21000,
           "category": "Graficas",
           "catalogSeed": "rtx"
+        }
+      ]
+    },
+    {
+      "name": "GPU MSI GeForce RTX 5050 Shadow 2X OC 8GB",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-msi-geforce-rtx-5050-shadow-2x-oc-8gb-th-6ff8db76bdde588d.png",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU MSI GeForce RTX 5050 Shadow 2X OC 8GB",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx-5050-shadow-2x-oc-8gb/",
+          "image": "assets/catalog/gpu-msi-geforce-rtx-5050-shadow-2x-oc-8gb-th-6ff8db76bdde588d.png",
+          "stock": true,
+          "amount": 540,
+          "currency": "USD",
+          "priceText": "US$ 540",
+          "priceUYU": 21600,
+          "category": "Graficas",
+          "catalogSeed": "gtx"
         }
       ]
     },
@@ -3643,10 +3664,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
           "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
           "stock": true,
-          "amount": 525,
+          "amount": 540,
           "currency": "USD",
-          "priceText": "US$ 525",
-          "priceUYU": 21000,
+          "priceText": "US$ 540",
+          "priceUYU": 21600,
           "category": "Graficas",
           "catalogSeed": "rtx"
         }
@@ -3674,16 +3695,16 @@
       ]
     },
     {
-      "name": "GPU Asus Dual Geforce RTX3060 OC 12Gb DDR6",
+      "name": "GPU Palit Geforce RTX5060 White OC 8Gb GDDR7",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-asus-dual-geforce-rtx3060-oc-12gb-ddr6-t-8d7ca22c3d6b8d99.png",
+      "image": "assets/catalog/gpu-palit-geforce-rtx5060-white-oc-8gb-gddr7-18bc2657f3a2e040.png",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "GPU Asus Dual Geforce RTX3060 OC 12Gb DDR6",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-asus-dual-geforce-rtx3060-oc-12gb-ddr6/",
-          "image": "assets/catalog/gpu-asus-dual-geforce-rtx3060-oc-12gb-ddr6-t-8d7ca22c3d6b8d99.png",
+          "name": "GPU Palit Geforce RTX5060 White OC 8Gb GDDR7",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx5060-white-oc-8gb-gddr7/",
+          "image": "assets/catalog/gpu-palit-geforce-rtx5060-white-oc-8gb-gddr7-18bc2657f3a2e040.png",
           "stock": true,
           "amount": 624.99,
           "currency": "USD",
@@ -3706,10 +3727,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx5060-windforce-max-oc-8gb/",
           "image": "assets/catalog/gpu-gigabyte-geforce-rtx5060-windforce-max-o-2b00c9838c086200.png",
           "stock": true,
-          "amount": 624.99,
+          "amount": 640,
           "currency": "USD",
-          "priceText": "US$ 624,99",
-          "priceUYU": 24999.6,
+          "priceText": "US$ 640",
+          "priceUYU": 25600,
           "category": "Graficas",
           "catalogSeed": "gtx"
         }
@@ -3726,27 +3747,6 @@
           "name": "GPU Gigabyte GeForce RTX 3060 Gaming OC 12Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-3060-gaming-oc-12gb/",
           "image": "assets/catalog/gpu-gigabyte-geforce-rtx-3060-gaming-oc-12gb-1c3afcf41135f460.png",
-          "stock": true,
-          "amount": 650,
-          "currency": "USD",
-          "priceText": "US$ 650",
-          "priceUYU": 26000,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        }
-      ]
-    },
-    {
-      "name": "GPU Palit Geforce RTX5060 Ti Dual 8Gb GDDR7",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-palit-geforce-rtx5060-ti-dual-8gb-gddr7--a732c15c23f671dd.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Palit Geforce RTX5060 Ti Dual 8Gb GDDR7",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx5060-ti-dual-8gb-gddr7/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx5060-ti-dual-8gb-gddr7--a732c15c23f671dd.jpg",
           "stock": true,
           "amount": 650,
           "currency": "USD",
@@ -4052,42 +4052,21 @@
       ]
     },
     {
-      "name": "GPU Inno3d GeForce RTX 5070 12Gb Twin X2",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Sin stock - Catalogo conectado",
-      "image": "assets/catalog/gpu-inno3d-geforce-rtx-5070-12gb-twin-x2-tho-b6bacff1f0ee69e4.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Inno3d GeForce RTX 5070 12Gb Twin X2",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-inno3d-geforce-rtx-5070-12gb-twin-x2/",
-          "image": "assets/catalog/gpu-inno3d-geforce-rtx-5070-12gb-twin-x2-tho-b6bacff1f0ee69e4.png",
-          "stock": false,
-          "amount": 1100,
-          "currency": "USD",
-          "priceText": "US$ 1.100",
-          "priceUYU": 44000,
-          "category": "Graficas",
-          "catalogSeed": "gtx"
-        }
-      ]
-    },
-    {
-      "name": "GPU MSI GeForce RTX5060 TI Ventus 2X OC Plus 16Gb",
+      "name": "GPU MSI GeForce RTX5060 TI Shadow 2X OC Plus 16Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-msi-geforce-rtx5060-ti-ventus-2x-oc-plus-546487bda832352e.png",
+      "image": "assets/catalog/gpu-msi-geforce-rtx5060-ti-shadow-2x-oc-plus-07503950f06c031e.png",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "GPU MSI GeForce RTX5060 TI Ventus 2X OC Plus 16Gb",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx5060-ti-ventus-2x-oc-plus-16gb/",
-          "image": "assets/catalog/gpu-msi-geforce-rtx5060-ti-ventus-2x-oc-plus-546487bda832352e.png",
+          "name": "GPU MSI GeForce RTX5060 TI Shadow 2X OC Plus 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-msi-geforce-rtx5060-ti-shadow-2x-oc-plus-16gb/",
+          "image": "assets/catalog/gpu-msi-geforce-rtx5060-ti-shadow-2x-oc-plus-07503950f06c031e.png",
           "stock": true,
-          "amount": 1174.99,
+          "amount": 1150,
           "currency": "USD",
-          "priceText": "US$ 1.174,99",
-          "priceUYU": 46999.6,
+          "priceText": "US$ 1.150",
+          "priceUYU": 46000,
           "category": "Graficas",
           "catalogSeed": "gtx"
         }
@@ -4235,6 +4214,27 @@
           "currency": "USD",
           "priceText": "US$ 2.950",
           "priceUYU": 118000,
+          "category": "Graficas",
+          "catalogSeed": "rtx"
+        }
+      ]
+    },
+    {
+      "name": "GPU Gigabyte GeForce RTX 5090 Windforce OC 32Gb",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5090-windforce-oc-3-a46d2e02ecc491e0.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte GeForce RTX 5090 Windforce OC 32Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5090-windforce-oc-32gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5090-windforce-oc-3-a46d2e02ecc491e0.jpg",
+          "stock": true,
+          "amount": 7899,
+          "currency": "USD",
+          "priceText": "US$ 7.899",
+          "priceUYU": 315960,
           "category": "Graficas",
           "catalogSeed": "rtx"
         }
@@ -4640,27 +4640,6 @@
       ]
     },
     {
-      "name": "Monitor Viewsonic VX2779 27″ IPS 240Hz 1Ms",
-      "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Viewsonic VX2779 27″ IPS 240Hz 1Ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-viewsonic-vx2779-27-ips-240hz-1ms/",
-          "image": "",
-          "stock": true,
-          "amount": 195,
-          "currency": "USD",
-          "priceText": "US$ 195",
-          "priceUYU": 7800,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        }
-      ]
-    },
-    {
       "name": "Monitor Gigabyte GS27QA 27″ IPS 180hz QHD",
       "category": "Monitores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -4697,6 +4676,27 @@
           "currency": "USD",
           "priceText": "US$ 295",
           "priceUYU": 11800,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        }
+      ]
+    },
+    {
+      "name": "Monitor Samsung Viewfinity S6 34″ curvo VA 2k 100hz S34C650UAN",
+      "category": "Monitores",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/monitor-samsung-viewfinity-s6-34-curvo-va-2k-2079105d36a1d1e8.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Monitor Samsung Viewfinity S6 34″ curvo VA 2k 100hz S34C650UAN",
+          "url": "https://thotcomputacion.com.uy/producto/monitor-samsung-viewfinity-s6-34-curvo-va-2k-100hz-s34c650uan/",
+          "image": "assets/catalog/monitor-samsung-viewfinity-s6-34-curvo-va-2k-2079105d36a1d1e8.jpg",
+          "stock": true,
+          "amount": 565.99,
+          "currency": "USD",
+          "priceText": "US$ 565,99",
+          "priceUYU": 22639.6,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
@@ -5018,27 +5018,6 @@
       ]
     },
     {
-      "name": "Notebook Lenovo 15AMN7 82VG00WXUS R5 7520U/8Gb DDR5/256Gb NVMe/15,6/W11",
-      "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-lenovo-15amn7-82vg00wxus-r5-7520u-8-42a6b3fa8bbfabb8.webp",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook Lenovo 15AMN7 82VG00WXUS R5 7520U/8Gb DDR5/256Gb NVMe/15,6/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-lenovo-15amn7-82vg00wxus-r5-7520u-8gb-ddr5-256gb-nvme-156-w11/",
-          "image": "assets/catalog/notebook-lenovo-15amn7-82vg00wxus-r5-7520u-8-42a6b3fa8bbfabb8.webp",
-          "stock": true,
-          "amount": 594.99,
-          "currency": "USD",
-          "priceText": "US$ 594,99",
-          "priceUYU": 23799.6,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        }
-      ]
-    },
-    {
       "name": "Notebook ASUS VIVOBOOK X1504VA-BQ598W16 Core 5 120U/16Gb/512Gb PCIe/15,6″/W11",
       "category": "Notebooks",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -5081,42 +5060,21 @@
       ]
     },
     {
-      "name": "Notebook ASUS TUF FX607VJ-RL011W16 Core I5 210H/16Gb/512Gb SSD/RTX3050/16″/W11",
+      "name": "Notebook HP OmniBook X Flip 16-cc0033dx AMD AI 9 465 APU/32Gb/SSD 512Gb/16″ Touch/W11",
       "category": "Notebooks",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-asus-tuf-fx607vj-rl011w16-core-i5-2-71380f308c8a99ff.webp",
+      "image": "assets/catalog/notebook-hp-omnibook-x-flip-16-cc0033dx-amd--fe750efc1a031dfb.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Notebook ASUS TUF FX607VJ-RL011W16 Core I5 210H/16Gb/512Gb SSD/RTX3050/16″/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-tuf-fx607vj-rl011w16-core-i5-210h-16gb-512gb-ssd-rtx3050-16-w11/",
-          "image": "assets/catalog/notebook-asus-tuf-fx607vj-rl011w16-core-i5-2-71380f308c8a99ff.webp",
+          "name": "Notebook HP OmniBook X Flip 16-cc0033dx AMD AI 9 465 APU/32Gb/SSD 512Gb/16″ Touch/W11",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-omnibook-x-flip-16-cc0033dx-amd-ai-9-465-apu-32gb-ssd-512gb-16-touch-w11/",
+          "image": "assets/catalog/notebook-hp-omnibook-x-flip-16-cc0033dx-amd--fe750efc1a031dfb.jpg",
           "stock": true,
-          "amount": 1174.99,
+          "amount": 1820,
           "currency": "USD",
-          "priceText": "US$ 1.174,99",
-          "priceUYU": 46999.6,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        }
-      ]
-    },
-    {
-      "name": "Notebook Gigabyte A16 3VHK3LA893SD R7-260/16Gb DDR5/SSD PCIe 512Gb/RTX5060/16″ 165hz/FreeOS",
-      "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-gigabyte-a16-3vhk3la893sd-r7-260-16-2fed40278dd999bc.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook Gigabyte A16 3VHK3LA893SD R7-260/16Gb DDR5/SSD PCIe 512Gb/RTX5060/16″ 165hz/FreeOS",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-gigabyte-a16-3vhk3la893sd-r7-260-16gb-ddr5-ssd-pcie-512gb-rtx5060-16-165hz-freeos/",
-          "image": "assets/catalog/notebook-gigabyte-a16-3vhk3la893sd-r7-260-16-2fed40278dd999bc.jpg",
-          "stock": true,
-          "amount": 1850,
-          "currency": "USD",
-          "priceText": "US$ 1.850",
-          "priceUYU": 74000,
+          "priceText": "US$ 1.820",
+          "priceUYU": 72800,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
@@ -5144,6 +5102,48 @@
       ]
     },
     {
+      "name": "Notebook HP ZBook 8 G1ak 14 AMD AI 7 PRO 350/32Gb/512Gb/14″/W11 Pro",
+      "category": "Notebooks",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-f9ffc7a5c0915ff2.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Notebook HP ZBook 8 G1ak 14 AMD AI 7 PRO 350/32Gb/512Gb/14″/W11 Pro",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-32gb-512gb-14-w11-pro/",
+          "image": "assets/catalog/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-f9ffc7a5c0915ff2.jpg",
+          "stock": true,
+          "amount": 2564.99,
+          "currency": "USD",
+          "priceText": "US$ 2.564,99",
+          "priceUYU": 102599.59999999999,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        }
+      ]
+    },
+    {
+      "name": "Notebook HP ZBook 8 G1i 14 C Ultra 7 265H/64Gb/512Gb/RTX500/14″/W11 Pro",
+      "category": "Notebooks",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64-5a9a62ad6e8ab568.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Notebook HP ZBook 8 G1i 14 C Ultra 7 265H/64Gb/512Gb/RTX500/14″/W11 Pro",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64gb-512gb-rtx500-14-w11-pro/",
+          "image": "assets/catalog/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64-5a9a62ad6e8ab568.jpg",
+          "stock": true,
+          "amount": 2899.99,
+          "currency": "USD",
+          "priceText": "US$ 2.899,99",
+          "priceUYU": 115999.59999999999,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        }
+      ]
+    },
+    {
       "name": "Notebook Gigabyte A16 PRO Core 7 240/2x16Gb/M.2 1Tb/RTX5070ti/16″QHD+/W11",
       "category": "Notebooks",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -5165,21 +5165,21 @@
       ]
     },
     {
-      "name": "Notebook Aorus Master 16 6YJM5USE64SH R9 9955X3D/32Gb/M.2 1Tb/RTX5080/16″ OLED 240hz/W11",
+      "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
       "category": "Notebooks",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-aorus-master-16-6yjm5use64sh-r9-995-01a91ddf382ac6e5.jpg",
+      "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Notebook Aorus Master 16 6YJM5USE64SH R9 9955X3D/32Gb/M.2 1Tb/RTX5080/16″ OLED 240hz/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-aorus-master-16-6yjm5use64sh-r9-9955x3d-32gb-m-2-1tb-rtx5080-16-oled-240hz-w11/",
-          "image": "assets/catalog/notebook-aorus-master-16-6yjm5use64sh-r9-995-01a91ddf382ac6e5.jpg",
+          "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pro-390-64gb-ssd-2tb-14-touch-w11-pro/",
+          "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
           "stock": true,
-          "amount": 5139.99,
+          "amount": 5399.99,
           "currency": "USD",
-          "priceText": "US$ 5.139,99",
-          "priceUYU": 205599.59999999998,
+          "priceText": "US$ 5.399,99",
+          "priceUYU": 215999.59999999998,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
@@ -5798,13 +5798,13 @@
       "name": "MOTHERBOARD ASROCK J4005M (INCLUYE PROCESADOR J4005M)",
       "category": "Procesadores",
       "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "assets/catalog/motherboard-asrock-j4005m-incluye-procesador-304d4f9b170da4ff.jpg",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4588.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "MOTHERBOARD ASROCK J4005M (INCLUYE PROCESADOR J4005M)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-asrock-j4005m-incluye-procesador-j4005m-16338/",
-          "image": "assets/catalog/motherboard-asrock-j4005m-incluye-procesador-304d4f9b170da4ff.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4588.jpg",
           "stock": true,
           "amount": 111.23,
           "currency": "USD",
