@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:06:31.564Z",
+  "generatedAt": "2026-12-17T05:53:46.299Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -248,7 +248,7 @@
           "store": "Thot Computacion",
           "name": "HDD Seagate SkyHawk Ai 12tb 3.5″",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-skyhawk-ai-12tb-3-5/",
-          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.webp",
+          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.jpg",
           "stock": true,
           "amount": 825,
           "currency": "USD",
@@ -261,7 +261,7 @@
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 28Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.webp",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.png",
           "stock": true,
           "amount": 1950,
           "currency": "USD",
@@ -274,7 +274,7 @@
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 24Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.webp",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.png",
           "stock": true,
           "amount": 1650,
           "currency": "USD",
@@ -339,7 +339,7 @@
           "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-wood-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
           "stock": true,
           "amount": 2950,
           "currency": "USD",
@@ -352,7 +352,7 @@
           "store": "Thot Computacion",
           "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
+          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
           "stock": true,
           "amount": 540,
           "currency": "USD",
@@ -454,6 +454,19 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "GPU Gigabyte Radeon RX9060 XT Gaming 8Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9060-xt-gaming-8gb/",
+          "image": "assets/catalog/gpu-gigabyte-radeon-rx9060-xt-gaming-8gb-tho-38b4f8b8dddc00f9.png",
+          "stock": true,
+          "amount": 690,
+          "currency": "USD",
+          "priceText": "US$ 690",
+          "priceUYU": 27600,
+          "category": "Graficas",
+          "catalogSeed": "radeon"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "GPU Gigabyte Radeon RX9070 XT Gaming OC ICE 16Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-xt-gaming-oc-ice-16gb/",
           "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-xt-gaming-oc-ice--e1780aabdb17fcac.png",
@@ -527,19 +540,6 @@
           "currency": "USD",
           "priceText": "US$ 1.449,99",
           "priceUYU": 57999.6,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-gaming-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
-          "stock": true,
-          "amount": 1174.99,
-          "currency": "USD",
-          "priceText": "US$ 1.174,99",
-          "priceUYU": 46999.6,
           "category": "Graficas",
           "catalogSeed": "radeon"
         },
@@ -649,529 +649,9 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "Equipo Intel Core I5 10400f Gamer – 16Gb – SSD – Radeon RX5600 6Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i5-10400f-gamer-16gb-ssd-radeon-rx5600-6gb/",
-          "image": "assets/catalog/equipo-intel-core-i5-10400f-gamer-16gb-ssd-r-1421db42e82e2ae2.png",
-          "stock": true,
-          "amount": 975,
-          "currency": "USD",
-          "priceText": "US$ 975",
-          "priceUYU": 39000,
-          "category": "Graficas",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I5 10400f Gamer – 16Gb – SSD – Radeon RX560 4Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i5-10400f-gamer-16gb-ssd-radeon-rx560-4gb/",
-          "image": "assets/catalog/equipo-intel-core-i5-10400f-gamer-16gb-ssd-r-395a2b38bb4a1e29.png",
-          "stock": true,
-          "amount": 800,
-          "currency": "USD",
-          "priceText": "US$ 800",
-          "priceUYU": 32000,
-          "category": "Graficas",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I3 10105f Gamer – 16Gb – SSD – Radeon RX560 4Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i3-10105f-gamer-16gb-ssd-radeon-rx560-4gb/",
-          "image": "assets/catalog/equipo-intel-core-i3-10105f-gamer-16gb-ssd-r-bdb667c59683e667.png",
-          "stock": true,
-          "amount": 750,
-          "currency": "USD",
-          "priceText": "US$ 750",
-          "priceUYU": 30000,
-          "category": "Graficas",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I3 10100f Gamer – 16Gb – SSD – Radeon RX550 4Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i3-10100f-gamer-16gb-ssd-radeon-rx550-4gb/",
-          "image": "assets/catalog/equipo-intel-core-i3-10100f-gamer-16gb-ssd-r-54519d01e22b3115.png",
-          "stock": true,
-          "amount": 700,
-          "currency": "USD",
-          "priceText": "US$ 700",
-          "priceUYU": 28000,
-          "category": "Graficas",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "CPU Intel Core Ultra 7 270K Plus Arrow Lake 1851",
-          "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-ultra-7-270k-plus-arrow-lake-1851/",
-          "image": "assets/catalog/cpu-intel-core-ultra-7-270k-plus-arrow-lake--098f699f0a9426c8.jpg",
-          "stock": true,
-          "amount": 439.99,
-          "currency": "USD",
-          "priceText": "US$ 439,99",
-          "priceUYU": 17599.6,
-          "category": "Procesadores",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "CPU Intel Core Ultra 5 250KF Plus Arrow Lake 1851",
-          "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-ultra-5-250kf-plus-arrow-lake-1851/",
-          "image": "assets/catalog/cpu-intel-core-ultra-5-250kf-plus-arrow-lake-155b37b60d18ef16.jpg",
-          "stock": true,
-          "amount": 279.99,
-          "currency": "USD",
-          "priceText": "US$ 279,99",
-          "priceUYU": 11199.6,
-          "category": "Procesadores",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I3 10105 Comet Lake – 16Gb – SSD",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i7-12700-alder-lake-16gb-ssd/",
-          "image": "assets/catalog/equipo-intel-core-i3-10105-comet-lake-16gb-s-baccfb0a176819ce.png",
-          "stock": true,
-          "amount": 550,
-          "currency": "USD",
-          "priceText": "US$ 550",
-          "priceUYU": 22000,
-          "category": "Procesadores",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "CPU Intel Core i5 14400f Raptor Lake",
-          "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-i5-14400f-raptor-lake/",
-          "image": "assets/catalog/cpu-intel-core-i5-14400f-raptor-lake-thot-co-7ad833ceec52e642.jpg",
-          "stock": true,
-          "amount": 265,
-          "currency": "USD",
-          "priceText": "US$ 265",
-          "priceUYU": 10600,
-          "category": "Procesadores",
-          "catalogSeed": "intel"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Gigabyte GS25F14 25″ 144Hz IPS 1ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-gigabyte-gs25f14-25-144hz/",
-          "image": "assets/catalog/monitor-gigabyte-gs25f14-25-144hz-ips-1ms-th-f9e2a77b1a52a1cb.jpg",
-          "stock": true,
-          "amount": 119,
-          "currency": "USD",
-          "priceText": "US$ 119",
-          "priceUYU": 4760,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Gigabyte GS27QA 27″ IPS 180hz QHD",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-gigabyte-gs27qa-27-ips-180hz-qhd/",
-          "image": "assets/catalog/monitor-gigabyte-gs27qa-27-ips-180hz-qhd-tho-1d49b0951b3468e7.jpg",
-          "stock": true,
-          "amount": 228.99,
-          "currency": "USD",
-          "priceText": "US$ 228,99",
-          "priceUYU": 9159.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Gigabyte MO34WQC2 OLED 34″ 3440×1440 240Hz",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-aorus-mo34wqc2-qd-oled-34-240hz-2560-x-1440qhd/",
-          "image": "assets/catalog/monitor-gigabyte-mo34wqc2-oled-34-3440-1440--dbe76e85d005d79c.png",
-          "stock": true,
-          "amount": 1160,
-          "currency": "USD",
-          "priceText": "US$ 1.160",
-          "priceUYU": 46400,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Samsung Essential G3 24″ 144Hz FHD",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-samsung-essential-g3-24-144hz-fhd/",
-          "image": "assets/catalog/monitor-samsung-essential-g3-24-144hz-fhd-th-b86e3e4f3f32553c.jpg",
-          "stock": true,
-          "amount": 104.99,
-          "currency": "USD",
-          "priceText": "US$ 104,99",
-          "priceUYU": 4199.599999999999,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Samsung Essential G3 27″ 144Hz FHD",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-samsung-essential-g3-27-144hz-fhd/",
-          "image": "assets/catalog/monitor-samsung-essential-g3-27-144hz-fhd-th-7e6f37aa62b8bb7f.jpg",
-          "stock": true,
-          "amount": 134.99,
-          "currency": "USD",
-          "priceText": "US$ 134,99",
-          "priceUYU": 5399.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor ASUS TUF VG27AQL5A-J QHD 210Hz(OC) Fast IPS 0.3ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-tuf-vg27aql5a-j-qhd-210hzoc-fast-ips-0-3ms/",
-          "image": "assets/catalog/monitor-asus-tuf-vg27aql5a-j-qhd-210hz-oc-fa-21196341e4607f22.jpg",
-          "stock": true,
-          "amount": 289.99,
-          "currency": "USD",
-          "priceText": "US$ 289,99",
-          "priceUYU": 11599.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor ASUS TUF VG249QML5A-J 240 Hz 0,3 ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-tuf-vg249qml5a-j-240-hz-03-ms/",
-          "image": "assets/catalog/monitor-asus-tuf-vg249qml5a-j-240-hz-0-3-ms--18436fe8402a6e3b.jpg",
-          "stock": true,
-          "amount": 164.99,
-          "currency": "USD",
-          "priceText": "US$ 164,99",
-          "priceUYU": 6599.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Asus VA249HG-J IPS 120 Hz",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-va249hg-j-ips-120-hz/",
-          "image": "assets/catalog/monitor-asus-va249hg-j-ips-120-hz-thot-compu-a57310ead0a46302.jpg",
-          "stock": true,
-          "amount": 110,
-          "currency": "USD",
-          "priceText": "US$ 110",
-          "priceUYU": 4400,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook Asus TUF FX608JHR-RV350 i7-14650HX/16Gb/512Gb/RTX5050/16″/Free DOS",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-tuf-fx608jhr-rv350-i7-14650hx-16gb-512gb-rtx5050-16-free-dos/",
-          "image": "assets/catalog/notebook-asus-tuf-fx608jhr-rv350-i7-14650hx--1436973670a15c3f.png",
-          "stock": true,
-          "amount": 1724.99,
-          "currency": "USD",
-          "priceText": "US$ 1.724,99",
-          "priceUYU": 68999.6,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook ASUS Vivobook Go 14 E1404FA-EB1986W AMD Athlon Silver 10/8gb/256GbM.2/14″FHD/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-vivobook-go-14-e1404fa-eb1986w-amd-athlon-silver-10-8gb-256gbm-2-14fhd-w11/",
-          "image": "assets/catalog/notebook-asus-vivobook-go-14-e1404fa-eb1986w-797bae1129129365.jpg",
-          "stock": true,
-          "amount": 465,
-          "currency": "USD",
-          "priceText": "US$ 465",
-          "priceUYU": 18600,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook 8 G1ak 14 AMD AI 7 PRO 350/32Gb/512Gb/14″/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-32gb-512gb-14-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-f9ffc7a5c0915ff2.jpg",
-          "stock": true,
-          "amount": 2564.99,
-          "currency": "USD",
-          "priceText": "US$ 2.564,99",
-          "priceUYU": 102599.59999999999,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook 8 G1i 14 C Ultra 7 265H/64Gb/512Gb/RTX500/14″/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64gb-512gb-rtx500-14-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64-5a9a62ad6e8ab568.jpg",
-          "stock": true,
-          "amount": 2899.99,
-          "currency": "USD",
-          "priceText": "US$ 2.899,99",
-          "priceUYU": 115999.59999999999,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pro-390-64gb-ssd-2tb-14-touch-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
-          "stock": true,
-          "amount": 5399.99,
-          "currency": "USD",
-          "priceText": "US$ 5.399,99",
-          "priceUYU": 215999.59999999998,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP OmniBook X Flip 16-cc0033dx AMD AI 9 465 APU/32Gb/SSD 512Gb/16″ Touch/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-omnibook-x-flip-16-cc0033dx-amd-ai-9-465-apu-32gb-ssd-512gb-16-touch-w11/",
-          "image": "assets/catalog/notebook-hp-omnibook-x-flip-16-cc0033dx-amd--fe750efc1a031dfb.jpg",
-          "stock": true,
-          "amount": 1820,
-          "currency": "USD",
-          "priceText": "US$ 1.820",
-          "priceUYU": 72800,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook MSI Cyborg 15 C2WF-253US i7 240H/16Gb/1Tb/RTX5060 8gb/15.6″ 144Hz/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-msi-cyborg-15-c2wf-253us-i7-240h-16gb-1tb-rtx5060-8gb-15-6-144hz-w11/",
-          "image": "assets/catalog/notebook-msi-cyborg-15-c2wf-253us-i7-240h-16-7591e93ab1a77b7e.jpg",
-          "stock": true,
-          "amount": 1975,
-          "currency": "USD",
-          "priceText": "US$ 1.975",
-          "priceUYU": 79000,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook ASUS VIVOBOOK X1504VA-BQ5311W Core 7 150U/16Gb/512Gb PCIe/15″/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-vivobook-x1504va-bq5311w-core-7-150u-16gb-512gb-pcie-15-w11/",
-          "image": "assets/catalog/notebook-asus-vivobook-x1504va-bq5311w-core--3340ba8a4dfb1fd4.png",
-          "stock": true,
-          "amount": 980,
-          "currency": "USD",
-          "priceText": "US$ 980",
-          "priceUYU": 39200,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Asus ROG Thor 3000W Titanium III Edition 20 (ROG Equalizer) Full Modular",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-asus-rog-thor-3000w-titanium-iii-edition-20-rog-equalizer-full-modular/",
-          "image": "assets/catalog/fuente-asus-rog-thor-3000w-titanium-iii-edit-bc46787542b4f434.jpg",
-          "stock": true,
-          "amount": 1200,
-          "currency": "USD",
-          "priceText": "US$ 1.200",
-          "priceUYU": 48000,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Asus Prime 750W Gold",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-asus-prime-750w-gold/",
-          "image": "assets/catalog/fuente-asus-prime-750w-gold-thot-computacion-a0f752c25ddcda25.jpg",
-          "stock": true,
-          "amount": 100,
-          "currency": "USD",
-          "priceText": "US$ 100",
-          "priceUYU": 4000,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente MSI MAG A750GN PG5 80 Plus Gold PCIe 5",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-msi-mag-a750gn-pg5-80-plus-gold-pcie-5/",
-          "image": "assets/catalog/fuente-msi-mag-a750gn-pg5-80-plus-gold-pcie--f39f575406c00788.jpg",
-          "stock": true,
-          "amount": 104.99,
-          "currency": "USD",
-          "priceText": "US$ 104,99",
-          "priceUYU": 4199.599999999999,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Be Quiet! Pure Power 12 1000W 80 plus Gold",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-be-quiet-pure-power-12-1000w-80-plus-gold/",
-          "image": "assets/catalog/fuente-be-quiet-pure-power-12-1000w-80-plus--903091baada564bb.jpg",
-          "stock": true,
-          "amount": 160,
-          "currency": "USD",
-          "priceText": "US$ 160",
-          "priceUYU": 6400,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Be Quiet! Dark Power 14 850W 80 plus Titanium",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-be-quiet-dark-power-14-850w-80-plus-titanium/",
-          "image": "assets/catalog/fuente-be-quiet-dark-power-14-850w-80-plus-t-05eb9134ed5d877f.jpg",
-          "stock": true,
-          "amount": 240,
-          "currency": "USD",
-          "priceText": "US$ 240",
-          "priceUYU": 9600,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Deepcool PS850G Gold SFX",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-deepcool-ps850g-gold-sfx/",
-          "image": "assets/catalog/fuente-deepcool-ps850g-gold-sfx-thot-computa-455a5d7cfea2cea5.jpg",
-          "stock": true,
-          "amount": 125,
-          "currency": "USD",
-          "priceText": "US$ 125",
-          "priceUYU": 5000,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Deepcool PS850G WH Gold SFX",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-deepcool-ps850g-wh-gold-sfx/",
-          "image": "assets/catalog/fuente-deepcool-ps850g-wh-gold-sfx-thot-comp-71a4dd8c1ad25568.jpg",
-          "stock": true,
-          "amount": 125,
-          "currency": "USD",
-          "priceText": "US$ 125",
-          "priceUYU": 5000,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente ASUS TUF Gaming 850W Gold EVO",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-asus-tuf-gaming-850w-gold-evo/",
-          "image": "assets/catalog/fuente-asus-tuf-gaming-850w-gold-evo-thot-co-3c0e70f2c02ae641.jpg",
-          "stock": true,
-          "amount": 145,
-          "currency": "USD",
-          "priceText": "US$ 145",
-          "priceUYU": 5800,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Redragon Horus TKL Mecánico – Bajo perfil",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-redragon-horus-tkl-mecanico-bajo-perfil/",
-          "image": "assets/catalog/teclado-redragon-horus-tkl-mecanico-bajo-per-983158fc397d5756.jpg",
-          "stock": true,
-          "amount": 65,
-          "currency": "USD",
-          "priceText": "US$ 65",
-          "priceUYU": 2600,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Huntsman Mini – Opto-Mechanical Switch",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-huntsman-mini-opto-mechanical-switch-2/",
-          "image": "assets/catalog/teclado-razer-huntsman-mini-opto-mechanical--7ae1a6e9d26bb675.jpg",
-          "stock": true,
-          "amount": 110,
-          "currency": "USD",
-          "priceText": "US$ 110",
-          "priceUYU": 4400,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado HyperX Alloy Core RGB membrana",
-          "url": "https://thotcomputacion.com.uy/producto/kingston-hyperx-alloy-core-rgb-teclado-de-membrana/",
-          "image": "assets/catalog/teclado-hyperx-alloy-core-rgb-membrana-thot--c46f89ee27d02630.webp",
-          "stock": true,
-          "amount": 59,
-          "currency": "USD",
-          "priceText": "US$ 59",
-          "priceUYU": 2360,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Logitech G316 X 75 White",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g316-x-75-white/",
-          "image": "assets/catalog/teclado-logitech-g316-x-75-white-thot-comput-a860969e4daea83d.webp",
-          "stock": true,
-          "amount": 120,
-          "currency": "USD",
-          "priceText": "US$ 120",
-          "priceUYU": 4800,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Logitech G316 X 98 White",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g316-x-98-white/",
-          "image": "assets/catalog/teclado-logitech-g316-x-98-white-thot-comput-65b6458ff419e0a3.png",
-          "stock": true,
-          "amount": 145,
-          "currency": "USD",
-          "priceText": "US$ 145",
-          "priceUYU": 5800,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Blackwidow V4 X Minecraft Edition",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-blackwidow-v4-x-minecraft-edition/",
-          "image": "assets/catalog/teclado-razer-blackwidow-v4-x-minecraft-edit-8bb83adeea1ac5b4.jpg",
-          "stock": true,
-          "amount": 150,
-          "currency": "USD",
-          "priceText": "US$ 150",
-          "priceUYU": 6000,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Logitech G213 – Open Box",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g213-open-box/",
-          "image": "assets/catalog/teclado-logitech-g213-open-box-thot-computac-342f5af3ef4e9c93.png",
-          "stock": true,
-          "amount": 43.99,
-          "currency": "USD",
-          "priceText": "US$ 43,99",
-          "priceUYU": 1759.6000000000001,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Deathstalker V2 Pro Tkl – Open Box",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-deathstalker-v2-pro-tkl-open-box/",
-          "image": "assets/catalog/teclado-razer-deathstalker-v2-pro-tkl-open-b-438f3b4d9f905ef9.jpg",
-          "stock": true,
-          "amount": 175,
-          "currency": "USD",
-          "priceText": "US$ 175",
-          "priceUYU": 7000,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Mouse Redragon Impact M908 RGB",
           "url": "https://thotcomputacion.com.uy/producto/mouse-redragon-impact-m908-rgb/",
-          "image": "assets/catalog/mouse-redragon-impact-m908-rgb-thot-computac-40a32b638c1dcf7b.webp",
+          "image": "assets/catalog/mouse-redragon-impact-m908-rgb-thot-computac-40a32b638c1dcf7b.png",
           "stock": true,
           "amount": 24,
           "currency": "USD",
@@ -1301,7 +781,7 @@
           "store": "Thot Computacion",
           "name": "Memoria Kingston Fury Beast 16gb DDR5 6400Mhz White",
           "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-fury-beast-16gb-ddr5-6400mhz-white/",
-          "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.webp",
+          "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.png",
           "stock": true,
           "amount": 435,
           "currency": "USD",
@@ -1481,19 +961,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "Gabinete Cougar MX230 RGB Black",
-          "url": "https://thotcomputacion.com.uy/producto/gabinete-cougar-mx230-rgb-black/",
-          "image": "assets/catalog/gabinete-cougar-mx230-rgb-black-thot-computa-bd9d5f482367f633.jpg",
-          "stock": true,
-          "amount": 94.99,
-          "currency": "USD",
-          "priceText": "US$ 94,99",
-          "priceUYU": 3799.6,
-          "category": "Gabinetes",
-          "catalogSeed": "gabinete"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Gabinete Antec FLUX PRO White",
           "url": "https://thotcomputacion.com.uy/producto/gabinete-antec-flux-pro-white/",
           "image": "assets/catalog/gabinete-antec-flux-pro-white-thot-computaci-00f363e12fa64929.jpg",
@@ -1548,7 +1015,7 @@
           "store": "Thot Computacion",
           "name": "Gabinete Cougar CFV235 MESH Black",
           "url": "https://thotcomputacion.com.uy/producto/gabinete-cougar-cfv235-mesh-black/",
-          "image": "assets/catalog/gabinete-cougar-cfv235-mesh-black-thot-compu-bcdf0d3fe8a4185d.webp",
+          "image": "assets/catalog/gabinete-cougar-cfv235-mesh-black-thot-compu-bcdf0d3fe8a4185d.png",
           "stock": true,
           "amount": 160,
           "currency": "USD",
@@ -1582,24 +1049,714 @@
           "priceUYU": 9400,
           "category": "Gabinetes",
           "catalogSeed": "gabinete"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Gabinete DeepCool CG380U 3F",
+          "url": "https://thotcomputacion.com.uy/producto/gabinete-deepcool-cg380u-3f/",
+          "image": "assets/catalog/gabinete-deepcool-cg380u-3f-thot-computacion-9bc1ad248496a8ab.jpg",
+          "stock": true,
+          "amount": 89,
+          "currency": "USD",
+          "priceText": "US$ 89",
+          "priceUYU": 3560,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        }
+      ],
+      "seeds": 16,
+      "error": "intel: HTTP 503"
+    },
+    {
+      "shop": "Hard PC",
+      "ok": true,
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "DISCO SSD 1TB KINGSTON M.2 NVME",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/discos/disco-ssd-1tb-kingston-m2-nvme-17307/",
+          "image": "assets/catalog/disco-ssd-1tb-kingston-m-2-nvme-hard-pc-a19dd1348dc53f29.jpg",
+          "stock": true,
+          "amount": 254.48,
+          "currency": "USD",
+          "priceText": "US$ 254,48",
+          "priceUYU": 10179.199999999999,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        },
+        {
+          "store": "Hard PC",
+          "name": "DISCO SSD 1TB M.2 NVME ADATA LEGEND 710 2280 2400/1800",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/discos/disco-ssd-1tb-m2-nvme-adata-legend-710-2280-2400-1800-23052/",
+          "image": "assets/catalog/disco-ssd-1tb-m-2-nvme-adata-legend-710-2280-1d7e2d9838e9035b.jpg",
+          "stock": true,
+          "amount": 261.18,
+          "currency": "USD",
+          "priceText": "US$ 261,18",
+          "priceUYU": 10447.2,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        },
+        {
+          "store": "Hard PC",
+          "name": "NOTEBOOK ACER ASPIRE 3 A325-45 (CELERON N4500/8GB/SSD256GB/15,6\"FHD/FREEDOS)",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-acer-aspire-3-a325-45-celeron-n4500-8gb-ssd256gb-156fhd-freedos-23552/",
+          "image": "assets/catalog/notebook-acer-aspire-3-a325-45-celeron-n4500-2de376456c076076.jpg",
+          "stock": true,
+          "amount": 351.21,
+          "currency": "USD",
+          "priceText": "US$ 351,21",
+          "priceUYU": 14048.4,
+          "category": "Notebooks",
+          "catalogSeed": "ssd"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Ubiquiti Cloud Key SSD Minio servidor Unifi Controller - Material de la carcasa: Aluminio anodizado Hardware Procesado",
+          "url": "https://www.hardpc.com.uy/catalogo/conectividad/switch/ubiquiti-cloud-key-ssd-minio-servidor-unifi-controller-material-de-la-carcasa-aluminio-anodizado-hardware-procesado-es300ubq18/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_72795.jpg",
+          "stock": false,
+          "amount": 389.21,
+          "currency": "USD",
+          "priceText": "US$ 389,21",
+          "priceUYU": 15568.4,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
+          "image": "assets/catalog/cpu-amd-ryzen-9-7900-am5-box-sin-fan-hard-pc-5ac47bae155803b7.jpg",
+          "stock": true,
+          "amount": 545.55,
+          "currency": "USD",
+          "priceText": "US$ 545,55",
+          "priceUYU": 21822,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 7 7800x3d Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-7-7800x3d-am5-box-s-fan-car77800x3d/",
+          "image": "assets/catalog/cpu-amd-ryzen-7-7800x3d-am5-box-s-fan-hard-p-37b87ee3cc1f242a.jpg",
+          "stock": true,
+          "amount": 553.4,
+          "currency": "USD",
+          "priceText": "US$ 553,4",
+          "priceUYU": 22136,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Notebook Chuwi Ryzen 5 3.5Ghz, 8GB, 256GB, 15.6\" FHD, Español",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-chuwi-ryzen-5-35ghz-8gb-256gb-156-fhd-espanol-not3505/",
+          "image": "assets/catalog/notebook-chuwi-ryzen-5-3-5ghz-8gb-256gb-15-6-a8b28912300b7bf2.jpg",
+          "stock": false,
+          "amount": 560.97,
+          "currency": "USD",
+          "priceText": "US$ 560,97",
+          "priceUYU": 22438.800000000003,
+          "category": "Notebooks",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Notebook Acer Ryzen 3 30 4.1Ghz, 8GB, 128GB SSD, 15.3\" FHD",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-acer-ryzen-3-30-41ghz-8gb-128gb-ssd-153-fhd-not3533/",
+          "image": "assets/catalog/notebook-acer-ryzen-3-30-4-1ghz-8gb-128gb-ss-af47ac79758e091f.jpg",
+          "stock": false,
+          "amount": 583.81,
+          "currency": "USD",
+          "priceText": "US$ 583,81",
+          "priceUYU": 23352.399999999998,
+          "category": "Notebooks",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900x-am5-box-s/fan-car97900x/",
+          "image": "assets/catalog/cpu-amd-ryzen-9-7900x-am5-box-s-fan-hard-pc-dac169a21a776f50.jpg",
+          "stock": true,
+          "amount": 596.8,
+          "currency": "USD",
+          "priceText": "US$ 596,8",
+          "priceUYU": 23872,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I3 12100 (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i3-12100-1700-17906/",
+          "image": "assets/catalog/procesador-intel-i3-12100-1700-hard-pc-e567dec42116dbdd.jpg",
+          "stock": true,
+          "amount": 200.4,
+          "currency": "USD",
+          "priceText": "US$ 200,4",
+          "priceUYU": 8016,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I3 14100 (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i3-14100-1700-19967/",
+          "image": "assets/catalog/procesador-intel-i3-14100-1700-hard-pc-21164e16a7e59872.jpg",
+          "stock": true,
+          "amount": 214.44,
+          "currency": "USD",
+          "priceText": "US$ 214,44",
+          "priceUYU": 8577.6,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I5 12400F (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400f-1700-17669/",
+          "image": "assets/catalog/procesador-intel-i5-12400f-1700-hard-pc-7b3ba79feb0589d0.jpg",
+          "stock": true,
+          "amount": 225.69,
+          "currency": "USD",
+          "priceText": "US$ 225,69",
+          "priceUYU": 9027.6,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL ULTRA 5 225F 4.9 GHZ (1851)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-ultra-5-225f-49-ghz-1851-23640/",
+          "image": "assets/catalog/procesador-intel-ultra-5-225f-4-9-ghz-1851-h-de3fd970425a43e7.jpg",
+          "stock": true,
+          "amount": 229.42,
+          "currency": "USD",
+          "priceText": "US$ 229,42",
+          "priceUYU": 9176.8,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
+          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+          "stock": false,
+          "amount": 249.72,
+          "currency": "USD",
+          "priceText": "US$ 249,72",
+          "priceUYU": 9988.8,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I5 12400 (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400-1700-17606/",
+          "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
+          "stock": true,
+          "amount": 271.95,
+          "currency": "USD",
+          "priceText": "US$ 271,95",
+          "priceUYU": 10878,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I5 14400F (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-14400f-1700-20596/",
+          "image": "assets/catalog/procesador-intel-i5-14400f-1700-hard-pc-c36b9749634e8ce8.jpg",
+          "stock": true,
+          "amount": 273.79,
+          "currency": "USD",
+          "priceText": "US$ 273,79",
+          "priceUYU": 10951.6,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Intel Core i5 i5-14400 - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl00/",
+          "image": "assets/catalog/intel-core-i5-i5-14400-2-5-ghz-10-nucleos-16-52770bd894ee75a5.jpg",
+          "stock": false,
+          "amount": 292.85,
+          "currency": "USD",
+          "priceText": "US$ 292,85",
+          "priceUYU": 11714,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MONITOR 22\" MSI PRO MP225E12VL (FHD VGA/HDMI/120HZ) S/ TRANSF/3 EN LINEA",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-120hz-s-transf-3-en-linea-24162/",
+          "image": "assets/catalog/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-1-3fdbad3d22fcd290.jpg",
+          "stock": true,
+          "amount": 87.45,
+          "currency": "USD",
+          "priceText": "US$ 87,45",
+          "priceUYU": 3498,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Monitor Portátil AOC LED IPS 15.6\" Full HD USB-C",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-portatil-aoc-led-ips-156-full-hd-usb-c-mon382/",
+          "image": "assets/catalog/monitor-portatil-aoc-led-ips-15-6-full-hd-us-5203031e5233bb9f.jpg",
+          "stock": false,
+          "amount": 95.64,
+          "currency": "USD",
+          "priceText": "US$ 95,64",
+          "priceUYU": 3825.6,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Monitor Hikvision 22\" Full HD IPS 100Hz",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-hikvision-22-full-hd-ips-100hz-mon293/",
+          "image": "assets/catalog/monitor-hikvision-22-full-hd-ips-100hz-hard--52aff7614e000c42.jpg",
+          "stock": true,
+          "amount": 106.48,
+          "currency": "USD",
+          "priceText": "US$ 106,48",
+          "priceUYU": 4259.2,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MONITOR LENOVO THINKVISION S22-4E 21.5\" MONITOR",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-lenovo-thinkvision-s22-4e-215-monitor-64cbkar6cl/",
+          "image": "assets/catalog/monitor-lenovo-thinkvision-s22-4e-21-5-monit-7ee8ff1c2a5bec26.jpg",
+          "stock": true,
+          "amount": 107.71,
+          "currency": "USD",
+          "priceText": "US$ 107,71",
+          "priceUYU": 4308.4,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MONITOR 24\" SAMSUNG ESSENTIAL S3 IPS FHD 100HZ (HDMI/VGA)",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-24-samsung-essential-s3-ips-fhd-100hz-hdmi-vga-22519/",
+          "image": "assets/catalog/monitor-24-samsung-essential-s3-ips-fhd-100h-475bf927558bab98.jpg",
+          "stock": false,
+          "amount": 108.09,
+          "currency": "USD",
+          "priceText": "US$ 108,09",
+          "priceUYU": 4323.6,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Hard PC",
+          "name": "CARGADOR NOTEBOOK UNIVERSAL 90W 10 PUNTAS",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/accesorios/cargador-notebook-universal-90w-10-puntas-167/",
+          "image": "assets/catalog/cargador-notebook-universal-90w-10-puntas-ha-31e8edc9d96401fe.jpg",
+          "stock": true,
+          "amount": 49.98,
+          "currency": "USD",
+          "priceText": "US$ 49,98",
+          "priceUYU": 1999.1999999999998,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MEMORIA NOTEBOOK DDR4 8GB PATRIOT 3200MHZ",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/memorias/memoria-notebook-ddr4-8gb-patriot-3200mhz-19150/",
+          "image": "assets/catalog/memoria-notebook-ddr4-8gb-patriot-3200mhz-ha-e77d3a633648cb64.jpg",
+          "stock": true,
+          "amount": 102.85,
+          "currency": "USD",
+          "priceText": "US$ 102,85",
+          "priceUYU": 4114,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Notebook Convertible iView Magnus IV 10.1\" 1280x800 Táctil 4G",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-convertible-iview-magnus-iv-101-1280x800-tactil-4g-tab812/",
+          "image": "assets/catalog/notebook-convertible-iview-magnus-iv-10-1-12-8149f79a43d1f79d.jpg",
+          "stock": false,
+          "amount": 181.28,
+          "currency": "USD",
+          "priceText": "US$ 181,28",
+          "priceUYU": 7251.2,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 650W GIGABYTE P-P650G 80+ GOLD",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-650w-gigabyte-p-p650g-80-gold-21188/",
+          "image": "assets/catalog/fuente-de-poder-650w-gigabyte-p-p650g-80-gol-1837f381349c473b.jpg",
+          "stock": true,
+          "amount": 68.66,
+          "currency": "USD",
+          "priceText": "US$ 68,66",
+          "priceUYU": 2746.3999999999996,
+          "category": "Fuentes",
+          "catalogSeed": "fuente"
+        },
+        {
+          "store": "Hard PC",
+          "name": "GABINETE XIGMATEK MEDUSA ATX 1 FAN RGB CON FUENTE 450W 8P PC",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-xigmatek-medusa-atx-1-fan-rgb-con-fuente-450w-8p-pc-en48847/",
+          "image": "assets/catalog/gabinete-xigmatek-medusa-atx-1-fan-rgb-con-f-726d3e532af6b026.jpg",
+          "stock": false,
+          "amount": 81.13,
+          "currency": "USD",
+          "priceText": "US$ 81,13",
+          "priceUYU": 3245.2,
+          "category": "Fuentes",
+          "catalogSeed": "fuente"
+        },
+        {
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 650W EVGA BRONZE 80+",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-650w-evga-bronze-80-20048/",
+          "image": "assets/catalog/fuente-de-poder-650w-evga-bronze-80-hard-pc-658f27bf9b598659.jpg",
+          "stock": false,
+          "amount": 84.96,
+          "currency": "USD",
+          "priceText": "US$ 84,96",
+          "priceUYU": 3398.3999999999996,
+          "category": "Fuentes",
+          "catalogSeed": "fuente"
+        },
+        {
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 750W CORSAIR 80+ BRONCE",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-750w-corsair-80-bronce-19697/",
+          "image": "assets/catalog/fuente-de-poder-750w-corsair-80-bronce-hard--bafd7b468bca4309.jpg",
+          "stock": false,
+          "amount": 106.08,
+          "currency": "USD",
+          "priceText": "US$ 106,08",
+          "priceUYU": 4243.2,
+          "category": "Fuentes",
+          "catalogSeed": "fuente"
+        },
+        {
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 850W PERSEO 80 PLUS GOLD FULL MODULAR",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-850w-perseo-80-plus-gold-full-modular-21213/",
+          "image": "assets/catalog/fuente-de-poder-850w-perseo-80-plus-gold-ful-2b6095f617272c46.jpg",
+          "stock": true,
+          "amount": 112.53,
+          "currency": "USD",
+          "priceText": "US$ 112,53",
+          "priceUYU": 4501.2,
+          "category": "Fuentes",
+          "catalogSeed": "fuente"
+        },
+        {
+          "store": "Hard PC",
+          "name": "TECLADO LOGITECH K380S INALAMBRICO GRAPHITO BLUETOOTH",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-logitech-k380s-inalambrico-graphito-bluetooth-22015/",
+          "image": "assets/catalog/teclado-logitech-k380s-inalambrico-graphito--69ff0839ed085f4c.jpg",
+          "stock": true,
+          "amount": 37.97,
+          "currency": "USD",
+          "priceText": "US$ 37,97",
+          "priceUYU": 1518.8,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Teclado Logitech K380S Pebble Keys 2 Bluetooth Grafito",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-logitech-k380s-pebble-keys-2-bluetooth-grafito-tec164/",
+          "image": "assets/catalog/teclado-logitech-k380s-pebble-keys-2-bluetoo-8d42b0ee892b021b.jpg",
+          "stock": false,
+          "amount": 39.4,
+          "currency": "USD",
+          "priceText": "US$ 39,4",
+          "priceUYU": 1576,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        },
+        {
+          "store": "Hard PC",
+          "name": "TECLADO LOGITECH K650 GRAPHITE WS + BT",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-logitech-k650-graphite-ws-bt-19522/",
+          "image": "assets/catalog/teclado-logitech-k650-graphite-ws-bt-hard-pc-fe83047941fbc6e9.jpg",
+          "stock": false,
+          "amount": 49.02,
+          "currency": "USD",
+          "priceText": "US$ 49,02",
+          "priceUYU": 1960.8000000000002,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Teclado con HUB USB-C Unitek 9 en 1 PD 100W HDMI 4K",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-con-hub-usb-c-unitek-9-en-1-pd-100w-hdmi-4k-tec168/",
+          "image": "assets/catalog/teclado-con-hub-usb-c-unitek-9-en-1-pd-100w--752db29a9f07a5e2.jpg",
+          "stock": false,
+          "amount": 100.49,
+          "currency": "USD",
+          "priceText": "US$ 100,49",
+          "priceUYU": 4019.6,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Teclado be quiet! Light Mount Silent Linear US ANSI Mecánico",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-be-quiet-light-mount-silent-linear-us-ansi-mecanico-tec180/",
+          "image": "assets/catalog/teclado-be-quiet-light-mount-silent-linear-u-aac89450e13238e3.jpg",
+          "stock": false,
+          "amount": 181.85,
+          "currency": "USD",
+          "priceText": "US$ 181,85",
+          "priceUYU": 7274,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS BLANCO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-blanco-21250/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-blanco-hard-pc-46bb8096e30f6dca.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS ROSA",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-rosa-19595/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Combo Teclado + Mouse Gamer USB SHOT-9001+M754 | Shot Gaming",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/combo-teclado-mouse/combo-teclado-mouse-gamer-usb-shot-9001m754-shot-gaming-shot-9001m754/",
+          "image": "assets/catalog/combo-teclado-mouse-gamer-usb-shot-9001-m754-2ef0a14a841609d2.webp",
+          "stock": false,
+          "amount": 11.63,
+          "currency": "USD",
+          "priceText": "US$ 11,63",
+          "priceUYU": 465.20000000000005,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M185 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m185-ws-negro-7484/",
+          "image": "assets/catalog/mouse-logitech-m185-ws-negro-hard-pc-8cc996f4a39f8098.jpg",
+          "stock": true,
+          "amount": 13.33,
+          "currency": "USD",
+          "priceText": "US$ 13,33",
+          "priceUYU": 533.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M185 WS AZUL",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m185-ws-azul-11696/",
+          "image": "assets/catalog/mouse-logitech-m185-ws-azul-hard-pc-f0e8ccbd928943fd.jpg",
+          "stock": true,
+          "amount": 13.38,
+          "currency": "USD",
+          "priceText": "US$ 13,38",
+          "priceUYU": 535.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M185 ROJO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m185-rojo-17593/",
+          "image": "assets/catalog/mouse-logitech-m185-rojo-hard-pc-bb7d8e6b7e8ee5e4.jpg",
+          "stock": true,
+          "amount": 13.38,
+          "currency": "USD",
+          "priceText": "US$ 13,38",
+          "priceUYU": 535.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOTHERBOARD ASROCK J4005M (INCLUYE PROCESADOR J4005M)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-asrock-j4005m-incluye-procesador-j4005m-16338/",
+          "image": "assets/catalog/motherboard-asrock-j4005m-incluye-procesador-304d4f9b170da4ff.jpg",
+          "stock": true,
+          "amount": 111.23,
+          "currency": "USD",
+          "priceText": "US$ 111,23",
+          "priceUYU": 4449.2,
+          "category": "Procesadores",
+          "catalogSeed": "motherboard"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOTHERBOARD GIGABYTE H810M K G10 (LGA 1851) DDR5",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-gigabyte-h810m-k-g10-lga-1851-ddr5-23391/",
+          "image": "assets/catalog/motherboard-gigabyte-h810m-k-g10-lga-1851-dd-ef228a02ddbf07fe.jpg",
+          "stock": true,
+          "amount": 125.92,
+          "currency": "USD",
+          "priceText": "US$ 125,92",
+          "priceUYU": 5036.8,
+          "category": "Memorias",
+          "catalogSeed": "motherboard"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOTHERBOARD GIGABYTE B760M K (1700/ DDR4)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-gigabyte-b760m-k-1700-ddr4-19945/",
+          "image": "assets/catalog/motherboard-gigabyte-b760m-k-1700-ddr4-hard--0624a7a78ab689b4.jpg",
+          "stock": false,
+          "amount": 142.69,
+          "currency": "USD",
+          "priceText": "US$ 142,69",
+          "priceUYU": 5707.6,
+          "category": "Memorias",
+          "catalogSeed": "motherboard"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Gabinete DeepCool CC360 ARGB Micro-ATX Blanco",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-deepcool-cc360-argb-micro-atx-blanco-gab174/",
+          "image": "assets/catalog/gabinete-deepcool-cc360-argb-micro-atx-blanc-64cab571c7776453.jpg",
+          "stock": false,
+          "amount": 61.66,
+          "currency": "USD",
+          "priceText": "US$ 61,66",
+          "priceUYU": 2466.3999999999996,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        },
+        {
+          "store": "Hard PC",
+          "name": "GABINETE COUGAR PURITY RGB BLACK",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-purity-rgb-black-18032/",
+          "image": "assets/catalog/gabinete-cougar-purity-rgb-black-hard-pc-b2364e8ffdf8ee42.jpg",
+          "stock": false,
+          "amount": 63.31,
+          "currency": "USD",
+          "priceText": "US$ 63,31",
+          "priceUYU": 2532.4,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        },
+        {
+          "store": "Hard PC",
+          "name": "GABINETE COUGAR MX360 RGB",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-mx360-rgb-19489/",
+          "image": "assets/catalog/gabinete-cougar-mx360-rgb-hard-pc-66225803a8f1630c.jpg",
+          "stock": false,
+          "amount": 70.1,
+          "currency": "USD",
+          "priceText": "US$ 70,1",
+          "priceUYU": 2804,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Gabinete Cougar Archon 2 Mesh White",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
+          "stock": true,
+          "amount": 71.23,
+          "currency": "USD",
+          "priceText": "US$ 71,23",
+          "priceUYU": 2849.2000000000003,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Gabinete Cougar Archon 2 Mesh Black",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
+          "stock": true,
+          "amount": 74.8,
+          "currency": "USD",
+          "priceText": "US$ 74,8",
+          "priceUYU": 2992,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        },
+        {
+          "store": "Hard PC",
+          "name": "GABINETE XIGMATEK MEDUSA ATX 1 FAN RGB CON FUENTE 450W 8P PC",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-xigmatek-medusa-atx-1-fan-rgb-con-fuente-450w-8p-pc-en48847/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_56442.jpg",
+          "stock": false,
+          "amount": 81.13,
+          "currency": "USD",
+          "priceText": "US$ 81,13",
+          "priceUYU": 3245.2,
+          "category": "Fuentes",
+          "catalogSeed": "gabinete"
         }
       ],
       "seeds": 16,
       "error": ""
     },
     {
-      "shop": "Hard PC",
-      "ok": false,
-      "offers": [],
-      "seeds": 16,
-      "error": "ssd: HTTP 403"
-    },
-    {
       "shop": "Banifox",
       "ok": false,
       "offers": [],
       "seeds": 16,
-      "error": "ssd: HTTP 403"
+      "error": "ssd: HTTP 405"
     },
     {
       "shop": "TComponentes",
@@ -1610,10 +1767,10 @@
     },
     {
       "shop": "NNET",
-      "ok": false,
+      "ok": true,
       "offers": [],
       "seeds": 16,
-      "error": "ssd: This operation was aborted"
+      "error": ""
     },
     {
       "shop": "Digital Outlet",
@@ -1638,10 +1795,10 @@
     },
     {
       "shop": "PC Compu",
-      "ok": false,
+      "ok": true,
       "offers": [],
       "seeds": 16,
-      "error": "ssd: This operation was aborted"
+      "error": ""
     },
     {
       "shop": "Pc Parts Uy",
@@ -1659,10 +1816,10 @@
     },
     {
       "shop": "Infinit Technology",
-      "ok": false,
+      "ok": true,
       "offers": [],
       "seeds": 16,
-      "error": "ssd: HTTP 403"
+      "error": ""
     }
   ],
   "products": [
@@ -1919,6 +2076,48 @@
       ]
     },
     {
+      "name": "DISCO SSD 1TB KINGSTON M.2 NVME",
+      "category": "Almacenamiento",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/disco-ssd-1tb-kingston-m-2-nvme-hard-pc-a19dd1348dc53f29.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "DISCO SSD 1TB KINGSTON M.2 NVME",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/discos/disco-ssd-1tb-kingston-m2-nvme-17307/",
+          "image": "assets/catalog/disco-ssd-1tb-kingston-m-2-nvme-hard-pc-a19dd1348dc53f29.jpg",
+          "stock": true,
+          "amount": 254.48,
+          "currency": "USD",
+          "priceText": "US$ 254,48",
+          "priceUYU": 10179.199999999999,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        }
+      ]
+    },
+    {
+      "name": "DISCO SSD 1TB M.2 NVME ADATA LEGEND 710 2280 2400/1800",
+      "category": "Almacenamiento",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/disco-ssd-1tb-m-2-nvme-adata-legend-710-2280-1d7e2d9838e9035b.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "DISCO SSD 1TB M.2 NVME ADATA LEGEND 710 2280 2400/1800",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/discos/disco-ssd-1tb-m2-nvme-adata-legend-710-2280-2400-1800-23052/",
+          "image": "assets/catalog/disco-ssd-1tb-m-2-nvme-adata-legend-710-2280-1d7e2d9838e9035b.jpg",
+          "stock": true,
+          "amount": 261.18,
+          "currency": "USD",
+          "priceText": "US$ 261,18",
+          "priceUYU": 10447.2,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        }
+      ]
+    },
+    {
       "name": "HikSemi Future Core SSD PCIe NVMe 1024Gb GEN 5.0",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -1936,6 +2135,27 @@
           "priceUYU": 13000,
           "category": "Almacenamiento",
           "catalogSeed": "nvme"
+        }
+      ]
+    },
+    {
+      "name": "Ubiquiti Cloud Key SSD Minio servidor Unifi Controller - Material de la carcasa: Aluminio anodizado Hardware Procesado",
+      "category": "Almacenamiento",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_72795.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Ubiquiti Cloud Key SSD Minio servidor Unifi Controller - Material de la carcasa: Aluminio anodizado Hardware Procesado",
+          "url": "https://www.hardpc.com.uy/catalogo/conectividad/switch/ubiquiti-cloud-key-ssd-minio-servidor-unifi-controller-material-de-la-carcasa-aluminio-anodizado-hardware-procesado-es300ubq18/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_72795.jpg",
+          "stock": false,
+          "amount": 389.21,
+          "currency": "USD",
+          "priceText": "US$ 389,21",
+          "priceUYU": 15568.4,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
         }
       ]
     },
@@ -2048,13 +2268,13 @@
       "name": "HDD Seagate SkyHawk Ai 12tb 3.5″",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.webp",
+      "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "HDD Seagate SkyHawk Ai 12tb 3.5″",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-skyhawk-ai-12tb-3-5/",
-          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.webp",
+          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.jpg",
           "stock": true,
           "amount": 825,
           "currency": "USD",
@@ -2153,13 +2373,13 @@
       "name": "HDD Seagate Ironwolf Pro 24Tb 3.5 sata III",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.webp",
+      "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.png",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 24Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.webp",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.png",
           "stock": true,
           "amount": 1650,
           "currency": "USD",
@@ -2174,13 +2394,13 @@
       "name": "HDD Seagate Ironwolf Pro 28Tb 3.5 sata III",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.webp",
+      "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.png",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 28Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.webp",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.png",
           "stock": true,
           "amount": 1950,
           "currency": "USD",
@@ -2192,168 +2412,105 @@
       ]
     },
     {
-      "name": "Fuente Asus Prime 750W Gold",
+      "name": "FUENTE DE PODER 650W GIGABYTE P-P650G 80+ GOLD",
       "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-asus-prime-750w-gold-thot-computacion-a0f752c25ddcda25.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/fuente-de-poder-650w-gigabyte-p-p650g-80-gol-1837f381349c473b.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Fuente Asus Prime 750W Gold",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-asus-prime-750w-gold/",
-          "image": "assets/catalog/fuente-asus-prime-750w-gold-thot-computacion-a0f752c25ddcda25.jpg",
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 650W GIGABYTE P-P650G 80+ GOLD",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-650w-gigabyte-p-p650g-80-gold-21188/",
+          "image": "assets/catalog/fuente-de-poder-650w-gigabyte-p-p650g-80-gol-1837f381349c473b.jpg",
           "stock": true,
-          "amount": 100,
+          "amount": 68.66,
           "currency": "USD",
-          "priceText": "US$ 100",
-          "priceUYU": 4000,
+          "priceText": "US$ 68,66",
+          "priceUYU": 2746.3999999999996,
           "category": "Fuentes",
           "catalogSeed": "fuente"
         }
       ]
     },
     {
-      "name": "Fuente MSI MAG A750GN PG5 80 Plus Gold PCIe 5",
+      "name": "GABINETE XIGMATEK MEDUSA ATX 1 FAN RGB CON FUENTE 450W 8P PC",
       "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-msi-mag-a750gn-pg5-80-plus-gold-pcie--f39f575406c00788.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/gabinete-xigmatek-medusa-atx-1-fan-rgb-con-f-726d3e532af6b026.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Fuente MSI MAG A750GN PG5 80 Plus Gold PCIe 5",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-msi-mag-a750gn-pg5-80-plus-gold-pcie-5/",
-          "image": "assets/catalog/fuente-msi-mag-a750gn-pg5-80-plus-gold-pcie--f39f575406c00788.jpg",
-          "stock": true,
-          "amount": 104.99,
+          "store": "Hard PC",
+          "name": "GABINETE XIGMATEK MEDUSA ATX 1 FAN RGB CON FUENTE 450W 8P PC",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-xigmatek-medusa-atx-1-fan-rgb-con-fuente-450w-8p-pc-en48847/",
+          "image": "assets/catalog/gabinete-xigmatek-medusa-atx-1-fan-rgb-con-f-726d3e532af6b026.jpg",
+          "stock": false,
+          "amount": 81.13,
           "currency": "USD",
-          "priceText": "US$ 104,99",
-          "priceUYU": 4199.599999999999,
+          "priceText": "US$ 81,13",
+          "priceUYU": 3245.2,
           "category": "Fuentes",
           "catalogSeed": "fuente"
         }
       ]
     },
     {
-      "name": "Fuente Deepcool PS850G Gold SFX",
+      "name": "FUENTE DE PODER 650W EVGA BRONZE 80+",
       "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-deepcool-ps850g-gold-sfx-thot-computa-455a5d7cfea2cea5.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/fuente-de-poder-650w-evga-bronze-80-hard-pc-658f27bf9b598659.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Fuente Deepcool PS850G Gold SFX",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-deepcool-ps850g-gold-sfx/",
-          "image": "assets/catalog/fuente-deepcool-ps850g-gold-sfx-thot-computa-455a5d7cfea2cea5.jpg",
-          "stock": true,
-          "amount": 125,
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 650W EVGA BRONZE 80+",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-650w-evga-bronze-80-20048/",
+          "image": "assets/catalog/fuente-de-poder-650w-evga-bronze-80-hard-pc-658f27bf9b598659.jpg",
+          "stock": false,
+          "amount": 84.96,
           "currency": "USD",
-          "priceText": "US$ 125",
-          "priceUYU": 5000,
+          "priceText": "US$ 84,96",
+          "priceUYU": 3398.3999999999996,
           "category": "Fuentes",
           "catalogSeed": "fuente"
         }
       ]
     },
     {
-      "name": "Fuente Deepcool PS850G WH Gold SFX",
+      "name": "FUENTE DE PODER 750W CORSAIR 80+ BRONCE",
       "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-deepcool-ps850g-wh-gold-sfx-thot-comp-71a4dd8c1ad25568.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/fuente-de-poder-750w-corsair-80-bronce-hard--bafd7b468bca4309.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Fuente Deepcool PS850G WH Gold SFX",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-deepcool-ps850g-wh-gold-sfx/",
-          "image": "assets/catalog/fuente-deepcool-ps850g-wh-gold-sfx-thot-comp-71a4dd8c1ad25568.jpg",
-          "stock": true,
-          "amount": 125,
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 750W CORSAIR 80+ BRONCE",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-750w-corsair-80-bronce-19697/",
+          "image": "assets/catalog/fuente-de-poder-750w-corsair-80-bronce-hard--bafd7b468bca4309.jpg",
+          "stock": false,
+          "amount": 106.08,
           "currency": "USD",
-          "priceText": "US$ 125",
-          "priceUYU": 5000,
+          "priceText": "US$ 106,08",
+          "priceUYU": 4243.2,
           "category": "Fuentes",
           "catalogSeed": "fuente"
         }
       ]
     },
     {
-      "name": "Fuente ASUS TUF Gaming 850W Gold EVO",
+      "name": "FUENTE DE PODER 850W PERSEO 80 PLUS GOLD FULL MODULAR",
       "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-asus-tuf-gaming-850w-gold-evo-thot-co-3c0e70f2c02ae641.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/fuente-de-poder-850w-perseo-80-plus-gold-ful-2b6095f617272c46.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Fuente ASUS TUF Gaming 850W Gold EVO",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-asus-tuf-gaming-850w-gold-evo/",
-          "image": "assets/catalog/fuente-asus-tuf-gaming-850w-gold-evo-thot-co-3c0e70f2c02ae641.jpg",
+          "store": "Hard PC",
+          "name": "FUENTE DE PODER 850W PERSEO 80 PLUS GOLD FULL MODULAR",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/fuentes/fuente-de-poder-850w-perseo-80-plus-gold-full-modular-21213/",
+          "image": "assets/catalog/fuente-de-poder-850w-perseo-80-plus-gold-ful-2b6095f617272c46.jpg",
           "stock": true,
-          "amount": 145,
+          "amount": 112.53,
           "currency": "USD",
-          "priceText": "US$ 145",
-          "priceUYU": 5800,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        }
-      ]
-    },
-    {
-      "name": "Fuente Be Quiet! Pure Power 12 1000W 80 plus Gold",
-      "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-be-quiet-pure-power-12-1000w-80-plus--903091baada564bb.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Be Quiet! Pure Power 12 1000W 80 plus Gold",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-be-quiet-pure-power-12-1000w-80-plus-gold/",
-          "image": "assets/catalog/fuente-be-quiet-pure-power-12-1000w-80-plus--903091baada564bb.jpg",
-          "stock": true,
-          "amount": 160,
-          "currency": "USD",
-          "priceText": "US$ 160",
-          "priceUYU": 6400,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        }
-      ]
-    },
-    {
-      "name": "Fuente Be Quiet! Dark Power 14 850W 80 plus Titanium",
-      "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-be-quiet-dark-power-14-850w-80-plus-t-05eb9134ed5d877f.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Be Quiet! Dark Power 14 850W 80 plus Titanium",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-be-quiet-dark-power-14-850w-80-plus-titanium/",
-          "image": "assets/catalog/fuente-be-quiet-dark-power-14-850w-80-plus-t-05eb9134ed5d877f.jpg",
-          "stock": true,
-          "amount": 240,
-          "currency": "USD",
-          "priceText": "US$ 240",
-          "priceUYU": 9600,
-          "category": "Fuentes",
-          "catalogSeed": "fuente"
-        }
-      ]
-    },
-    {
-      "name": "Fuente Asus ROG Thor 3000W Titanium III Edition 20 (ROG Equalizer) Full Modular",
-      "category": "Fuentes",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/fuente-asus-rog-thor-3000w-titanium-iii-edit-bc46787542b4f434.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Fuente Asus ROG Thor 3000W Titanium III Edition 20 (ROG Equalizer) Full Modular",
-          "url": "https://thotcomputacion.com.uy/producto/fuente-asus-rog-thor-3000w-titanium-iii-edition-20-rog-equalizer-full-modular/",
-          "image": "assets/catalog/fuente-asus-rog-thor-3000w-titanium-iii-edit-bc46787542b4f434.jpg",
-          "stock": true,
-          "amount": 1200,
-          "currency": "USD",
-          "priceText": "US$ 1.200",
-          "priceUYU": 48000,
+          "priceText": "US$ 112,53",
+          "priceUYU": 4501.2,
           "category": "Fuentes",
           "catalogSeed": "fuente"
         }
@@ -2381,6 +2538,111 @@
       ]
     },
     {
+      "name": "Gabinete DeepCool CC360 ARGB Micro-ATX Blanco",
+      "category": "Gabinetes",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/gabinete-deepcool-cc360-argb-micro-atx-blanc-64cab571c7776453.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Gabinete DeepCool CC360 ARGB Micro-ATX Blanco",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-deepcool-cc360-argb-micro-atx-blanco-gab174/",
+          "image": "assets/catalog/gabinete-deepcool-cc360-argb-micro-atx-blanc-64cab571c7776453.jpg",
+          "stock": false,
+          "amount": 61.66,
+          "currency": "USD",
+          "priceText": "US$ 61,66",
+          "priceUYU": 2466.3999999999996,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        }
+      ]
+    },
+    {
+      "name": "GABINETE COUGAR PURITY RGB BLACK",
+      "category": "Gabinetes",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/gabinete-cougar-purity-rgb-black-hard-pc-b2364e8ffdf8ee42.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "GABINETE COUGAR PURITY RGB BLACK",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-purity-rgb-black-18032/",
+          "image": "assets/catalog/gabinete-cougar-purity-rgb-black-hard-pc-b2364e8ffdf8ee42.jpg",
+          "stock": false,
+          "amount": 63.31,
+          "currency": "USD",
+          "priceText": "US$ 63,31",
+          "priceUYU": 2532.4,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        }
+      ]
+    },
+    {
+      "name": "GABINETE COUGAR MX360 RGB",
+      "category": "Gabinetes",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/gabinete-cougar-mx360-rgb-hard-pc-66225803a8f1630c.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "GABINETE COUGAR MX360 RGB",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-mx360-rgb-19489/",
+          "image": "assets/catalog/gabinete-cougar-mx360-rgb-hard-pc-66225803a8f1630c.jpg",
+          "stock": false,
+          "amount": 70.1,
+          "currency": "USD",
+          "priceText": "US$ 70,1",
+          "priceUYU": 2804,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        }
+      ]
+    },
+    {
+      "name": "Gabinete Cougar Archon 2 Mesh White",
+      "category": "Gabinetes",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Gabinete Cougar Archon 2 Mesh White",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
+          "stock": true,
+          "amount": 71.23,
+          "currency": "USD",
+          "priceText": "US$ 71,23",
+          "priceUYU": 2849.2000000000003,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        }
+      ]
+    },
+    {
+      "name": "Gabinete Cougar Archon 2 Mesh Black",
+      "category": "Gabinetes",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Gabinete Cougar Archon 2 Mesh Black",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
+          "stock": true,
+          "amount": 74.8,
+          "currency": "USD",
+          "priceText": "US$ 74,8",
+          "priceUYU": 2992,
+          "category": "Gabinetes",
+          "catalogSeed": "gabinete"
+        }
+      ]
+    },
+    {
       "name": "Gabinete Gigabyte C102 Glass",
       "category": "Gabinetes",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -2402,21 +2664,21 @@
       ]
     },
     {
-      "name": "Gabinete Cougar MX230 RGB Black",
+      "name": "Gabinete DeepCool CG380U 3F",
       "category": "Gabinetes",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gabinete-cougar-mx230-rgb-black-thot-computa-bd9d5f482367f633.jpg",
+      "image": "assets/catalog/gabinete-deepcool-cg380u-3f-thot-computacion-9bc1ad248496a8ab.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Gabinete Cougar MX230 RGB Black",
-          "url": "https://thotcomputacion.com.uy/producto/gabinete-cougar-mx230-rgb-black/",
-          "image": "assets/catalog/gabinete-cougar-mx230-rgb-black-thot-computa-bd9d5f482367f633.jpg",
+          "name": "Gabinete DeepCool CG380U 3F",
+          "url": "https://thotcomputacion.com.uy/producto/gabinete-deepcool-cg380u-3f/",
+          "image": "assets/catalog/gabinete-deepcool-cg380u-3f-thot-computacion-9bc1ad248496a8ab.jpg",
           "stock": true,
-          "amount": 94.99,
+          "amount": 89,
           "currency": "USD",
-          "priceText": "US$ 94,99",
-          "priceUYU": 3799.6,
+          "priceText": "US$ 89",
+          "priceUYU": 3560,
           "category": "Gabinetes",
           "catalogSeed": "gabinete"
         }
@@ -2447,13 +2709,13 @@
       "name": "Gabinete Cougar CFV235 MESH Black",
       "category": "Gabinetes",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gabinete-cougar-cfv235-mesh-black-thot-compu-bcdf0d3fe8a4185d.webp",
+      "image": "assets/catalog/gabinete-cougar-cfv235-mesh-black-thot-compu-bcdf0d3fe8a4185d.png",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "Gabinete Cougar CFV235 MESH Black",
           "url": "https://thotcomputacion.com.uy/producto/gabinete-cougar-cfv235-mesh-black/",
-          "image": "assets/catalog/gabinete-cougar-cfv235-mesh-black-thot-compu-bcdf0d3fe8a4185d.webp",
+          "image": "assets/catalog/gabinete-cougar-cfv235-mesh-black-thot-compu-bcdf0d3fe8a4185d.png",
           "stock": true,
           "amount": 160,
           "currency": "USD",
@@ -2594,13 +2856,13 @@
       "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
+      "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
+          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
           "stock": true,
           "amount": 540,
           "currency": "USD",
@@ -2654,23 +2916,23 @@
       ]
     },
     {
-      "name": "Equipo Intel Core I3 10100f Gamer – 16Gb – SSD – Radeon RX550 4Gb",
+      "name": "GPU Gigabyte Radeon RX9060 XT Gaming 8Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/equipo-intel-core-i3-10100f-gamer-16gb-ssd-r-54519d01e22b3115.png",
+      "image": "assets/catalog/gpu-gigabyte-radeon-rx9060-xt-gaming-8gb-tho-38b4f8b8dddc00f9.png",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Equipo Intel Core I3 10100f Gamer – 16Gb – SSD – Radeon RX550 4Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i3-10100f-gamer-16gb-ssd-radeon-rx550-4gb/",
-          "image": "assets/catalog/equipo-intel-core-i3-10100f-gamer-16gb-ssd-r-54519d01e22b3115.png",
+          "name": "GPU Gigabyte Radeon RX9060 XT Gaming 8Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9060-xt-gaming-8gb/",
+          "image": "assets/catalog/gpu-gigabyte-radeon-rx9060-xt-gaming-8gb-tho-38b4f8b8dddc00f9.png",
           "stock": true,
-          "amount": 700,
+          "amount": 690,
           "currency": "USD",
-          "priceText": "US$ 700",
-          "priceUYU": 28000,
+          "priceText": "US$ 690",
+          "priceUYU": 27600,
           "category": "Graficas",
-          "catalogSeed": "intel"
+          "catalogSeed": "radeon"
         }
       ]
     },
@@ -2717,48 +2979,6 @@
       ]
     },
     {
-      "name": "Equipo Intel Core I3 10105f Gamer – 16Gb – SSD – Radeon RX560 4Gb",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/equipo-intel-core-i3-10105f-gamer-16gb-ssd-r-bdb667c59683e667.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I3 10105f Gamer – 16Gb – SSD – Radeon RX560 4Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i3-10105f-gamer-16gb-ssd-radeon-rx560-4gb/",
-          "image": "assets/catalog/equipo-intel-core-i3-10105f-gamer-16gb-ssd-r-bdb667c59683e667.png",
-          "stock": true,
-          "amount": 750,
-          "currency": "USD",
-          "priceText": "US$ 750",
-          "priceUYU": 30000,
-          "category": "Graficas",
-          "catalogSeed": "intel"
-        }
-      ]
-    },
-    {
-      "name": "Equipo Intel Core I5 10400f Gamer – 16Gb – SSD – Radeon RX560 4Gb",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/equipo-intel-core-i5-10400f-gamer-16gb-ssd-r-395a2b38bb4a1e29.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I5 10400f Gamer – 16Gb – SSD – Radeon RX560 4Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i5-10400f-gamer-16gb-ssd-radeon-rx560-4gb/",
-          "image": "assets/catalog/equipo-intel-core-i5-10400f-gamer-16gb-ssd-r-395a2b38bb4a1e29.png",
-          "stock": true,
-          "amount": 800,
-          "currency": "USD",
-          "priceText": "US$ 800",
-          "priceUYU": 32000,
-          "category": "Graficas",
-          "catalogSeed": "intel"
-        }
-      ]
-    },
-    {
       "name": "Equipo AMD Ryzen 5 8500G Gamer – 16Gb DDR5 – SSD – Radeon 740M",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -2797,27 +3017,6 @@
           "priceUYU": 39000,
           "category": "Graficas",
           "catalogSeed": "ryzen"
-        }
-      ]
-    },
-    {
-      "name": "Equipo Intel Core I5 10400f Gamer – 16Gb – SSD – Radeon RX5600 6Gb",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/equipo-intel-core-i5-10400f-gamer-16gb-ssd-r-1421db42e82e2ae2.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I5 10400f Gamer – 16Gb – SSD – Radeon RX5600 6Gb",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i5-10400f-gamer-16gb-ssd-radeon-rx5600-6gb/",
-          "image": "assets/catalog/equipo-intel-core-i5-10400f-gamer-16gb-ssd-r-1421db42e82e2ae2.png",
-          "stock": true,
-          "amount": 975,
-          "currency": "USD",
-          "priceText": "US$ 975",
-          "priceUYU": 39000,
-          "category": "Graficas",
-          "catalogSeed": "intel"
         }
       ]
     },
@@ -2879,27 +3078,6 @@
           "currency": "USD",
           "priceText": "US$ 1.049,99",
           "priceUYU": 41999.6,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        }
-      ]
-    },
-    {
-      "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-gaming-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
-          "stock": true,
-          "amount": 1174.99,
-          "currency": "USD",
-          "priceText": "US$ 1.174,99",
-          "priceUYU": 46999.6,
           "category": "Graficas",
           "catalogSeed": "radeon"
         }
@@ -3035,13 +3213,13 @@
       "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
+      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-wood-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
           "stock": true,
           "amount": 2950,
           "currency": "USD",
@@ -3116,6 +3294,48 @@
       ]
     },
     {
+      "name": "MOTHERBOARD GIGABYTE H810M K G10 (LGA 1851) DDR5",
+      "category": "Memorias",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/motherboard-gigabyte-h810m-k-g10-lga-1851-dd-ef228a02ddbf07fe.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOTHERBOARD GIGABYTE H810M K G10 (LGA 1851) DDR5",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-gigabyte-h810m-k-g10-lga-1851-ddr5-23391/",
+          "image": "assets/catalog/motherboard-gigabyte-h810m-k-g10-lga-1851-dd-ef228a02ddbf07fe.jpg",
+          "stock": true,
+          "amount": 125.92,
+          "currency": "USD",
+          "priceText": "US$ 125,92",
+          "priceUYU": 5036.8,
+          "category": "Memorias",
+          "catalogSeed": "motherboard"
+        }
+      ]
+    },
+    {
+      "name": "MOTHERBOARD GIGABYTE B760M K (1700/ DDR4)",
+      "category": "Memorias",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/motherboard-gigabyte-b760m-k-1700-ddr4-hard--0624a7a78ab689b4.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOTHERBOARD GIGABYTE B760M K (1700/ DDR4)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-gigabyte-b760m-k-1700-ddr4-19945/",
+          "image": "assets/catalog/motherboard-gigabyte-b760m-k-1700-ddr4-hard--0624a7a78ab689b4.jpg",
+          "stock": false,
+          "amount": 142.69,
+          "currency": "USD",
+          "priceText": "US$ 142,69",
+          "priceUYU": 5707.6,
+          "category": "Memorias",
+          "catalogSeed": "motherboard"
+        }
+      ]
+    },
+    {
       "name": "Memoria Kingston KVR56U46BS6 8Gb DDR5 5600Mhz",
       "category": "Memorias",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3161,13 +3381,13 @@
       "name": "Memoria Kingston Fury Beast 16gb DDR5 6400Mhz White",
       "category": "Memorias",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.webp",
+      "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.png",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "Memoria Kingston Fury Beast 16gb DDR5 6400Mhz White",
           "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-fury-beast-16gb-ddr5-6400mhz-white/",
-          "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.webp",
+          "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.png",
           "stock": true,
           "amount": 435,
           "currency": "USD",
@@ -3242,168 +3462,105 @@
       ]
     },
     {
-      "name": "Monitor Samsung Essential G3 24″ 144Hz FHD",
+      "name": "MONITOR 22\" MSI PRO MP225E12VL (FHD VGA/HDMI/120HZ) S/ TRANSF/3 EN LINEA",
       "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-samsung-essential-g3-24-144hz-fhd-th-b86e3e4f3f32553c.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-1-3fdbad3d22fcd290.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Monitor Samsung Essential G3 24″ 144Hz FHD",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-samsung-essential-g3-24-144hz-fhd/",
-          "image": "assets/catalog/monitor-samsung-essential-g3-24-144hz-fhd-th-b86e3e4f3f32553c.jpg",
+          "store": "Hard PC",
+          "name": "MONITOR 22\" MSI PRO MP225E12VL (FHD VGA/HDMI/120HZ) S/ TRANSF/3 EN LINEA",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-120hz-s-transf-3-en-linea-24162/",
+          "image": "assets/catalog/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-1-3fdbad3d22fcd290.jpg",
           "stock": true,
-          "amount": 104.99,
+          "amount": 87.45,
           "currency": "USD",
-          "priceText": "US$ 104,99",
-          "priceUYU": 4199.599999999999,
+          "priceText": "US$ 87,45",
+          "priceUYU": 3498,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
       ]
     },
     {
-      "name": "Monitor Asus VA249HG-J IPS 120 Hz",
+      "name": "Monitor Portátil AOC LED IPS 15.6\" Full HD USB-C",
       "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-asus-va249hg-j-ips-120-hz-thot-compu-a57310ead0a46302.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/monitor-portatil-aoc-led-ips-15-6-full-hd-us-5203031e5233bb9f.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Monitor Asus VA249HG-J IPS 120 Hz",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-va249hg-j-ips-120-hz/",
-          "image": "assets/catalog/monitor-asus-va249hg-j-ips-120-hz-thot-compu-a57310ead0a46302.jpg",
-          "stock": true,
-          "amount": 110,
+          "store": "Hard PC",
+          "name": "Monitor Portátil AOC LED IPS 15.6\" Full HD USB-C",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-portatil-aoc-led-ips-156-full-hd-usb-c-mon382/",
+          "image": "assets/catalog/monitor-portatil-aoc-led-ips-15-6-full-hd-us-5203031e5233bb9f.jpg",
+          "stock": false,
+          "amount": 95.64,
           "currency": "USD",
-          "priceText": "US$ 110",
-          "priceUYU": 4400,
+          "priceText": "US$ 95,64",
+          "priceUYU": 3825.6,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
       ]
     },
     {
-      "name": "Monitor Gigabyte GS25F14 25″ 144Hz IPS 1ms",
+      "name": "Monitor Hikvision 22\" Full HD IPS 100Hz",
       "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-gigabyte-gs25f14-25-144hz-ips-1ms-th-f9e2a77b1a52a1cb.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/monitor-hikvision-22-full-hd-ips-100hz-hard--52aff7614e000c42.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Monitor Gigabyte GS25F14 25″ 144Hz IPS 1ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-gigabyte-gs25f14-25-144hz/",
-          "image": "assets/catalog/monitor-gigabyte-gs25f14-25-144hz-ips-1ms-th-f9e2a77b1a52a1cb.jpg",
+          "store": "Hard PC",
+          "name": "Monitor Hikvision 22\" Full HD IPS 100Hz",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-hikvision-22-full-hd-ips-100hz-mon293/",
+          "image": "assets/catalog/monitor-hikvision-22-full-hd-ips-100hz-hard--52aff7614e000c42.jpg",
           "stock": true,
-          "amount": 119,
+          "amount": 106.48,
           "currency": "USD",
-          "priceText": "US$ 119",
-          "priceUYU": 4760,
+          "priceText": "US$ 106,48",
+          "priceUYU": 4259.2,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
       ]
     },
     {
-      "name": "Monitor Samsung Essential G3 27″ 144Hz FHD",
+      "name": "MONITOR LENOVO THINKVISION S22-4E 21.5\" MONITOR",
       "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-samsung-essential-g3-27-144hz-fhd-th-7e6f37aa62b8bb7f.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/monitor-lenovo-thinkvision-s22-4e-21-5-monit-7ee8ff1c2a5bec26.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Monitor Samsung Essential G3 27″ 144Hz FHD",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-samsung-essential-g3-27-144hz-fhd/",
-          "image": "assets/catalog/monitor-samsung-essential-g3-27-144hz-fhd-th-7e6f37aa62b8bb7f.jpg",
+          "store": "Hard PC",
+          "name": "MONITOR LENOVO THINKVISION S22-4E 21.5\" MONITOR",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-lenovo-thinkvision-s22-4e-215-monitor-64cbkar6cl/",
+          "image": "assets/catalog/monitor-lenovo-thinkvision-s22-4e-21-5-monit-7ee8ff1c2a5bec26.jpg",
           "stock": true,
-          "amount": 134.99,
+          "amount": 107.71,
           "currency": "USD",
-          "priceText": "US$ 134,99",
-          "priceUYU": 5399.6,
+          "priceText": "US$ 107,71",
+          "priceUYU": 4308.4,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
       ]
     },
     {
-      "name": "Monitor ASUS TUF VG249QML5A-J 240 Hz 0,3 ms",
+      "name": "MONITOR 24\" SAMSUNG ESSENTIAL S3 IPS FHD 100HZ (HDMI/VGA)",
       "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-asus-tuf-vg249qml5a-j-240-hz-0-3-ms--18436fe8402a6e3b.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/monitor-24-samsung-essential-s3-ips-fhd-100h-475bf927558bab98.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Monitor ASUS TUF VG249QML5A-J 240 Hz 0,3 ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-tuf-vg249qml5a-j-240-hz-03-ms/",
-          "image": "assets/catalog/monitor-asus-tuf-vg249qml5a-j-240-hz-0-3-ms--18436fe8402a6e3b.jpg",
-          "stock": true,
-          "amount": 164.99,
+          "store": "Hard PC",
+          "name": "MONITOR 24\" SAMSUNG ESSENTIAL S3 IPS FHD 100HZ (HDMI/VGA)",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-24-samsung-essential-s3-ips-fhd-100hz-hdmi-vga-22519/",
+          "image": "assets/catalog/monitor-24-samsung-essential-s3-ips-fhd-100h-475bf927558bab98.jpg",
+          "stock": false,
+          "amount": 108.09,
           "currency": "USD",
-          "priceText": "US$ 164,99",
-          "priceUYU": 6599.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        }
-      ]
-    },
-    {
-      "name": "Monitor Gigabyte GS27QA 27″ IPS 180hz QHD",
-      "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-gigabyte-gs27qa-27-ips-180hz-qhd-tho-1d49b0951b3468e7.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Gigabyte GS27QA 27″ IPS 180hz QHD",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-gigabyte-gs27qa-27-ips-180hz-qhd/",
-          "image": "assets/catalog/monitor-gigabyte-gs27qa-27-ips-180hz-qhd-tho-1d49b0951b3468e7.jpg",
-          "stock": true,
-          "amount": 228.99,
-          "currency": "USD",
-          "priceText": "US$ 228,99",
-          "priceUYU": 9159.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        }
-      ]
-    },
-    {
-      "name": "Monitor ASUS TUF VG27AQL5A-J QHD 210Hz(OC) Fast IPS 0.3ms",
-      "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-asus-tuf-vg27aql5a-j-qhd-210hz-oc-fa-21196341e4607f22.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor ASUS TUF VG27AQL5A-J QHD 210Hz(OC) Fast IPS 0.3ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-tuf-vg27aql5a-j-qhd-210hzoc-fast-ips-0-3ms/",
-          "image": "assets/catalog/monitor-asus-tuf-vg27aql5a-j-qhd-210hz-oc-fa-21196341e4607f22.jpg",
-          "stock": true,
-          "amount": 289.99,
-          "currency": "USD",
-          "priceText": "US$ 289,99",
-          "priceUYU": 11599.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        }
-      ]
-    },
-    {
-      "name": "Monitor Gigabyte MO34WQC2 OLED 34″ 3440×1440 240Hz",
-      "category": "Monitores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-gigabyte-mo34wqc2-oled-34-3440-1440--dbe76e85d005d79c.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor Gigabyte MO34WQC2 OLED 34″ 3440×1440 240Hz",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-aorus-mo34wqc2-qd-oled-34-240hz-2560-x-1440qhd/",
-          "image": "assets/catalog/monitor-gigabyte-mo34wqc2-oled-34-3440-1440--dbe76e85d005d79c.png",
-          "stock": true,
-          "amount": 1160,
-          "currency": "USD",
-          "priceText": "US$ 1.160",
-          "priceUYU": 46400,
+          "priceText": "US$ 108,09",
+          "priceUYU": 4323.6,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
@@ -3557,170 +3714,128 @@
       ]
     },
     {
-      "name": "Notebook ASUS Vivobook Go 14 E1404FA-EB1986W AMD Athlon Silver 10/8gb/256GbM.2/14″FHD/W11",
+      "name": "CARGADOR NOTEBOOK UNIVERSAL 90W 10 PUNTAS",
       "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-asus-vivobook-go-14-e1404fa-eb1986w-797bae1129129365.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/cargador-notebook-universal-90w-10-puntas-ha-31e8edc9d96401fe.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Notebook ASUS Vivobook Go 14 E1404FA-EB1986W AMD Athlon Silver 10/8gb/256GbM.2/14″FHD/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-vivobook-go-14-e1404fa-eb1986w-amd-athlon-silver-10-8gb-256gbm-2-14fhd-w11/",
-          "image": "assets/catalog/notebook-asus-vivobook-go-14-e1404fa-eb1986w-797bae1129129365.jpg",
+          "store": "Hard PC",
+          "name": "CARGADOR NOTEBOOK UNIVERSAL 90W 10 PUNTAS",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/accesorios/cargador-notebook-universal-90w-10-puntas-167/",
+          "image": "assets/catalog/cargador-notebook-universal-90w-10-puntas-ha-31e8edc9d96401fe.jpg",
           "stock": true,
-          "amount": 465,
+          "amount": 49.98,
           "currency": "USD",
-          "priceText": "US$ 465",
-          "priceUYU": 18600,
+          "priceText": "US$ 49,98",
+          "priceUYU": 1999.1999999999998,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
       ]
     },
     {
-      "name": "Notebook ASUS VIVOBOOK X1504VA-BQ5311W Core 7 150U/16Gb/512Gb PCIe/15″/W11",
+      "name": "MEMORIA NOTEBOOK DDR4 8GB PATRIOT 3200MHZ",
       "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-asus-vivobook-x1504va-bq5311w-core--3340ba8a4dfb1fd4.png",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/memoria-notebook-ddr4-8gb-patriot-3200mhz-ha-e77d3a633648cb64.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Notebook ASUS VIVOBOOK X1504VA-BQ5311W Core 7 150U/16Gb/512Gb PCIe/15″/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-vivobook-x1504va-bq5311w-core-7-150u-16gb-512gb-pcie-15-w11/",
-          "image": "assets/catalog/notebook-asus-vivobook-x1504va-bq5311w-core--3340ba8a4dfb1fd4.png",
+          "store": "Hard PC",
+          "name": "MEMORIA NOTEBOOK DDR4 8GB PATRIOT 3200MHZ",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/memorias/memoria-notebook-ddr4-8gb-patriot-3200mhz-19150/",
+          "image": "assets/catalog/memoria-notebook-ddr4-8gb-patriot-3200mhz-ha-e77d3a633648cb64.jpg",
           "stock": true,
-          "amount": 980,
+          "amount": 102.85,
           "currency": "USD",
-          "priceText": "US$ 980",
-          "priceUYU": 39200,
+          "priceText": "US$ 102,85",
+          "priceUYU": 4114,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
       ]
     },
     {
-      "name": "Notebook Asus TUF FX608JHR-RV350 i7-14650HX/16Gb/512Gb/RTX5050/16″/Free DOS",
+      "name": "Notebook Convertible iView Magnus IV 10.1\" 1280x800 Táctil 4G",
       "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-asus-tuf-fx608jhr-rv350-i7-14650hx--1436973670a15c3f.png",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/notebook-convertible-iview-magnus-iv-10-1-12-8149f79a43d1f79d.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Notebook Asus TUF FX608JHR-RV350 i7-14650HX/16Gb/512Gb/RTX5050/16″/Free DOS",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-asus-tuf-fx608jhr-rv350-i7-14650hx-16gb-512gb-rtx5050-16-free-dos/",
-          "image": "assets/catalog/notebook-asus-tuf-fx608jhr-rv350-i7-14650hx--1436973670a15c3f.png",
-          "stock": true,
-          "amount": 1724.99,
+          "store": "Hard PC",
+          "name": "Notebook Convertible iView Magnus IV 10.1\" 1280x800 Táctil 4G",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-convertible-iview-magnus-iv-101-1280x800-tactil-4g-tab812/",
+          "image": "assets/catalog/notebook-convertible-iview-magnus-iv-10-1-12-8149f79a43d1f79d.jpg",
+          "stock": false,
+          "amount": 181.28,
           "currency": "USD",
-          "priceText": "US$ 1.724,99",
-          "priceUYU": 68999.6,
+          "priceText": "US$ 181,28",
+          "priceUYU": 7251.2,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
       ]
     },
     {
-      "name": "Notebook HP OmniBook X Flip 16-cc0033dx AMD AI 9 465 APU/32Gb/SSD 512Gb/16″ Touch/W11",
+      "name": "NOTEBOOK ACER ASPIRE 3 A325-45 (CELERON N4500/8GB/SSD256GB/15,6\"FHD/FREEDOS)",
       "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-hp-omnibook-x-flip-16-cc0033dx-amd--fe750efc1a031dfb.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/notebook-acer-aspire-3-a325-45-celeron-n4500-2de376456c076076.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Notebook HP OmniBook X Flip 16-cc0033dx AMD AI 9 465 APU/32Gb/SSD 512Gb/16″ Touch/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-omnibook-x-flip-16-cc0033dx-amd-ai-9-465-apu-32gb-ssd-512gb-16-touch-w11/",
-          "image": "assets/catalog/notebook-hp-omnibook-x-flip-16-cc0033dx-amd--fe750efc1a031dfb.jpg",
+          "store": "Hard PC",
+          "name": "NOTEBOOK ACER ASPIRE 3 A325-45 (CELERON N4500/8GB/SSD256GB/15,6\"FHD/FREEDOS)",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-acer-aspire-3-a325-45-celeron-n4500-8gb-ssd256gb-156fhd-freedos-23552/",
+          "image": "assets/catalog/notebook-acer-aspire-3-a325-45-celeron-n4500-2de376456c076076.jpg",
           "stock": true,
-          "amount": 1820,
+          "amount": 351.21,
           "currency": "USD",
-          "priceText": "US$ 1.820",
-          "priceUYU": 72800,
+          "priceText": "US$ 351,21",
+          "priceUYU": 14048.4,
           "category": "Notebooks",
-          "catalogSeed": "notebook"
+          "catalogSeed": "ssd"
         }
       ]
     },
     {
-      "name": "Notebook MSI Cyborg 15 C2WF-253US i7 240H/16Gb/1Tb/RTX5060 8gb/15.6″ 144Hz/W11",
+      "name": "Notebook Chuwi Ryzen 5 3.5Ghz, 8GB, 256GB, 15.6\" FHD, Español",
       "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-msi-cyborg-15-c2wf-253us-i7-240h-16-7591e93ab1a77b7e.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/notebook-chuwi-ryzen-5-3-5ghz-8gb-256gb-15-6-a8b28912300b7bf2.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Notebook MSI Cyborg 15 C2WF-253US i7 240H/16Gb/1Tb/RTX5060 8gb/15.6″ 144Hz/W11",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-msi-cyborg-15-c2wf-253us-i7-240h-16gb-1tb-rtx5060-8gb-15-6-144hz-w11/",
-          "image": "assets/catalog/notebook-msi-cyborg-15-c2wf-253us-i7-240h-16-7591e93ab1a77b7e.jpg",
-          "stock": true,
-          "amount": 1975,
+          "store": "Hard PC",
+          "name": "Notebook Chuwi Ryzen 5 3.5Ghz, 8GB, 256GB, 15.6\" FHD, Español",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-chuwi-ryzen-5-35ghz-8gb-256gb-156-fhd-espanol-not3505/",
+          "image": "assets/catalog/notebook-chuwi-ryzen-5-3-5ghz-8gb-256gb-15-6-a8b28912300b7bf2.jpg",
+          "stock": false,
+          "amount": 560.97,
           "currency": "USD",
-          "priceText": "US$ 1.975",
-          "priceUYU": 79000,
+          "priceText": "US$ 560,97",
+          "priceUYU": 22438.800000000003,
           "category": "Notebooks",
-          "catalogSeed": "notebook"
+          "catalogSeed": "ryzen"
         }
       ]
     },
     {
-      "name": "Notebook HP ZBook 8 G1ak 14 AMD AI 7 PRO 350/32Gb/512Gb/14″/W11 Pro",
+      "name": "Notebook Acer Ryzen 3 30 4.1Ghz, 8GB, 128GB SSD, 15.3\" FHD",
       "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-f9ffc7a5c0915ff2.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/notebook-acer-ryzen-3-30-4-1ghz-8gb-128gb-ss-af47ac79758e091f.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook 8 G1ak 14 AMD AI 7 PRO 350/32Gb/512Gb/14″/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-32gb-512gb-14-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-8-g1ak-14-amd-ai-7-pro-350-f9ffc7a5c0915ff2.jpg",
-          "stock": true,
-          "amount": 2564.99,
+          "store": "Hard PC",
+          "name": "Notebook Acer Ryzen 3 30 4.1Ghz, 8GB, 128GB SSD, 15.3\" FHD",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-acer-ryzen-3-30-41ghz-8gb-128gb-ssd-153-fhd-not3533/",
+          "image": "assets/catalog/notebook-acer-ryzen-3-30-4-1ghz-8gb-128gb-ss-af47ac79758e091f.jpg",
+          "stock": false,
+          "amount": 583.81,
           "currency": "USD",
-          "priceText": "US$ 2.564,99",
-          "priceUYU": 102599.59999999999,
+          "priceText": "US$ 583,81",
+          "priceUYU": 23352.399999999998,
           "category": "Notebooks",
-          "catalogSeed": "notebook"
-        }
-      ]
-    },
-    {
-      "name": "Notebook HP ZBook 8 G1i 14 C Ultra 7 265H/64Gb/512Gb/RTX500/14″/W11 Pro",
-      "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64-5a9a62ad6e8ab568.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook 8 G1i 14 C Ultra 7 265H/64Gb/512Gb/RTX500/14″/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64gb-512gb-rtx500-14-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-8-g1i-14-c-ultra-7-265h-64-5a9a62ad6e8ab568.jpg",
-          "stock": true,
-          "amount": 2899.99,
-          "currency": "USD",
-          "priceText": "US$ 2.899,99",
-          "priceUYU": 115999.59999999999,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        }
-      ]
-    },
-    {
-      "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
-      "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pro-390-64gb-ssd-2tb-14-touch-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
-          "stock": true,
-          "amount": 5399.99,
-          "currency": "USD",
-          "priceText": "US$ 5.399,99",
-          "priceUYU": 215999.59999999998,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
+          "catalogSeed": "ryzen"
         }
       ]
     },
@@ -3809,6 +3924,174 @@
       ]
     },
     {
+      "name": "MOUSE LOGITECH M170 WS BLANCO",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/mouse-logitech-m170-ws-blanco-hard-pc-46bb8096e30f6dca.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS BLANCO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-blanco-21250/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-blanco-hard-pc-46bb8096e30f6dca.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "MOUSE LOGITECH M170 WS NEGRO",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "MOUSE LOGITECH M170 WS ROSA",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS ROSA",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-rosa-19595/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "Combo Teclado + Mouse Gamer USB SHOT-9001+M754 | Shot Gaming",
+      "category": "Perifericos",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/combo-teclado-mouse-gamer-usb-shot-9001-m754-2ef0a14a841609d2.webp",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Combo Teclado + Mouse Gamer USB SHOT-9001+M754 | Shot Gaming",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/combo-teclado-mouse/combo-teclado-mouse-gamer-usb-shot-9001m754-shot-gaming-shot-9001m754/",
+          "image": "assets/catalog/combo-teclado-mouse-gamer-usb-shot-9001-m754-2ef0a14a841609d2.webp",
+          "stock": false,
+          "amount": 11.63,
+          "currency": "USD",
+          "priceText": "US$ 11,63",
+          "priceUYU": 465.20000000000005,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "MOUSE LOGITECH M185 WS NEGRO",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/mouse-logitech-m185-ws-negro-hard-pc-8cc996f4a39f8098.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M185 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m185-ws-negro-7484/",
+          "image": "assets/catalog/mouse-logitech-m185-ws-negro-hard-pc-8cc996f4a39f8098.jpg",
+          "stock": true,
+          "amount": 13.33,
+          "currency": "USD",
+          "priceText": "US$ 13,33",
+          "priceUYU": 533.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "MOUSE LOGITECH M185 ROJO",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/mouse-logitech-m185-rojo-hard-pc-bb7d8e6b7e8ee5e4.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M185 ROJO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m185-rojo-17593/",
+          "image": "assets/catalog/mouse-logitech-m185-rojo-hard-pc-bb7d8e6b7e8ee5e4.jpg",
+          "stock": true,
+          "amount": 13.38,
+          "currency": "USD",
+          "priceText": "US$ 13,38",
+          "priceUYU": 535.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "MOUSE LOGITECH M185 WS AZUL",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/mouse-logitech-m185-ws-azul-hard-pc-f0e8ccbd928943fd.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M185 WS AZUL",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m185-ws-azul-11696/",
+          "image": "assets/catalog/mouse-logitech-m185-ws-azul-hard-pc-f0e8ccbd928943fd.jpg",
+          "stock": true,
+          "amount": 13.38,
+          "currency": "USD",
+          "priceText": "US$ 13,38",
+          "priceUYU": 535.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
       "name": "Mouse Pad Redragon Kunlun L",
       "category": "Perifericos",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3833,13 +4116,13 @@
       "name": "Mouse Redragon Impact M908 RGB",
       "category": "Perifericos",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/mouse-redragon-impact-m908-rgb-thot-computac-40a32b638c1dcf7b.webp",
+      "image": "assets/catalog/mouse-redragon-impact-m908-rgb-thot-computac-40a32b638c1dcf7b.png",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "Mouse Redragon Impact M908 RGB",
           "url": "https://thotcomputacion.com.uy/producto/mouse-redragon-impact-m908-rgb/",
-          "image": "assets/catalog/mouse-redragon-impact-m908-rgb-thot-computac-40a32b638c1dcf7b.webp",
+          "image": "assets/catalog/mouse-redragon-impact-m908-rgb-thot-computac-40a32b638c1dcf7b.png",
           "stock": true,
           "amount": 24,
           "currency": "USD",
@@ -3847,6 +4130,48 @@
           "priceUYU": 960,
           "category": "Perifericos",
           "catalogSeed": "mouse"
+        }
+      ]
+    },
+    {
+      "name": "TECLADO LOGITECH K380S INALAMBRICO GRAPHITO BLUETOOTH",
+      "category": "Perifericos",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/teclado-logitech-k380s-inalambrico-graphito--69ff0839ed085f4c.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "TECLADO LOGITECH K380S INALAMBRICO GRAPHITO BLUETOOTH",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-logitech-k380s-inalambrico-graphito-bluetooth-22015/",
+          "image": "assets/catalog/teclado-logitech-k380s-inalambrico-graphito--69ff0839ed085f4c.jpg",
+          "stock": true,
+          "amount": 37.97,
+          "currency": "USD",
+          "priceText": "US$ 37,97",
+          "priceUYU": 1518.8,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        }
+      ]
+    },
+    {
+      "name": "Teclado Logitech K380S Pebble Keys 2 Bluetooth Grafito",
+      "category": "Perifericos",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/teclado-logitech-k380s-pebble-keys-2-bluetoo-8d42b0ee892b021b.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Teclado Logitech K380S Pebble Keys 2 Bluetooth Grafito",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-logitech-k380s-pebble-keys-2-bluetooth-grafito-tec164/",
+          "image": "assets/catalog/teclado-logitech-k380s-pebble-keys-2-bluetoo-8d42b0ee892b021b.jpg",
+          "stock": false,
+          "amount": 39.4,
+          "currency": "USD",
+          "priceText": "US$ 39,4",
+          "priceUYU": 1576,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
         }
       ]
     },
@@ -3872,21 +4197,21 @@
       ]
     },
     {
-      "name": "Teclado Logitech G213 – Open Box",
+      "name": "TECLADO LOGITECH K650 GRAPHITE WS + BT",
       "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-logitech-g213-open-box-thot-computac-342f5af3ef4e9c93.png",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/teclado-logitech-k650-graphite-ws-bt-hard-pc-fe83047941fbc6e9.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Teclado Logitech G213 – Open Box",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g213-open-box/",
-          "image": "assets/catalog/teclado-logitech-g213-open-box-thot-computac-342f5af3ef4e9c93.png",
-          "stock": true,
-          "amount": 43.99,
+          "store": "Hard PC",
+          "name": "TECLADO LOGITECH K650 GRAPHITE WS + BT",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-logitech-k650-graphite-ws-bt-19522/",
+          "image": "assets/catalog/teclado-logitech-k650-graphite-ws-bt-hard-pc-fe83047941fbc6e9.jpg",
+          "stock": false,
+          "amount": 49.02,
           "currency": "USD",
-          "priceText": "US$ 43,99",
-          "priceUYU": 1759.6000000000001,
+          "priceText": "US$ 49,02",
+          "priceUYU": 1960.8000000000002,
           "category": "Perifericos",
           "catalogSeed": "teclado"
         }
@@ -3914,233 +4239,296 @@
       ]
     },
     {
-      "name": "Teclado HyperX Alloy Core RGB membrana",
+      "name": "Teclado con HUB USB-C Unitek 9 en 1 PD 100W HDMI 4K",
       "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-hyperx-alloy-core-rgb-membrana-thot--c46f89ee27d02630.webp",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/teclado-con-hub-usb-c-unitek-9-en-1-pd-100w--752db29a9f07a5e2.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Teclado HyperX Alloy Core RGB membrana",
-          "url": "https://thotcomputacion.com.uy/producto/kingston-hyperx-alloy-core-rgb-teclado-de-membrana/",
-          "image": "assets/catalog/teclado-hyperx-alloy-core-rgb-membrana-thot--c46f89ee27d02630.webp",
-          "stock": true,
-          "amount": 59,
+          "store": "Hard PC",
+          "name": "Teclado con HUB USB-C Unitek 9 en 1 PD 100W HDMI 4K",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-con-hub-usb-c-unitek-9-en-1-pd-100w-hdmi-4k-tec168/",
+          "image": "assets/catalog/teclado-con-hub-usb-c-unitek-9-en-1-pd-100w--752db29a9f07a5e2.jpg",
+          "stock": false,
+          "amount": 100.49,
           "currency": "USD",
-          "priceText": "US$ 59",
-          "priceUYU": 2360,
+          "priceText": "US$ 100,49",
+          "priceUYU": 4019.6,
           "category": "Perifericos",
           "catalogSeed": "teclado"
         }
       ]
     },
     {
-      "name": "Teclado Redragon Horus TKL Mecánico – Bajo perfil",
+      "name": "Teclado be quiet! Light Mount Silent Linear US ANSI Mecánico",
       "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-redragon-horus-tkl-mecanico-bajo-per-983158fc397d5756.jpg",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/teclado-be-quiet-light-mount-silent-linear-u-aac89450e13238e3.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Teclado Redragon Horus TKL Mecánico – Bajo perfil",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-redragon-horus-tkl-mecanico-bajo-perfil/",
-          "image": "assets/catalog/teclado-redragon-horus-tkl-mecanico-bajo-per-983158fc397d5756.jpg",
-          "stock": true,
-          "amount": 65,
+          "store": "Hard PC",
+          "name": "Teclado be quiet! Light Mount Silent Linear US ANSI Mecánico",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/teclados/teclado-be-quiet-light-mount-silent-linear-us-ansi-mecanico-tec180/",
+          "image": "assets/catalog/teclado-be-quiet-light-mount-silent-linear-u-aac89450e13238e3.jpg",
+          "stock": false,
+          "amount": 181.85,
           "currency": "USD",
-          "priceText": "US$ 65",
-          "priceUYU": 2600,
+          "priceText": "US$ 181,85",
+          "priceUYU": 7274,
           "category": "Perifericos",
           "catalogSeed": "teclado"
         }
       ]
     },
     {
-      "name": "Teclado Razer Huntsman Mini – Opto-Mechanical Switch",
-      "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-razer-huntsman-mini-opto-mechanical--7ae1a6e9d26bb675.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Huntsman Mini – Opto-Mechanical Switch",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-huntsman-mini-opto-mechanical-switch-2/",
-          "image": "assets/catalog/teclado-razer-huntsman-mini-opto-mechanical--7ae1a6e9d26bb675.jpg",
-          "stock": true,
-          "amount": 110,
-          "currency": "USD",
-          "priceText": "US$ 110",
-          "priceUYU": 4400,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        }
-      ]
-    },
-    {
-      "name": "Teclado Logitech G316 X 75 White",
-      "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-logitech-g316-x-75-white-thot-comput-a860969e4daea83d.webp",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Logitech G316 X 75 White",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g316-x-75-white/",
-          "image": "assets/catalog/teclado-logitech-g316-x-75-white-thot-comput-a860969e4daea83d.webp",
-          "stock": true,
-          "amount": 120,
-          "currency": "USD",
-          "priceText": "US$ 120",
-          "priceUYU": 4800,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        }
-      ]
-    },
-    {
-      "name": "Teclado Logitech G316 X 98 White",
-      "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-logitech-g316-x-98-white-thot-comput-65b6458ff419e0a3.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Logitech G316 X 98 White",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g316-x-98-white/",
-          "image": "assets/catalog/teclado-logitech-g316-x-98-white-thot-comput-65b6458ff419e0a3.png",
-          "stock": true,
-          "amount": 145,
-          "currency": "USD",
-          "priceText": "US$ 145",
-          "priceUYU": 5800,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        }
-      ]
-    },
-    {
-      "name": "Teclado Razer Blackwidow V4 X Minecraft Edition",
-      "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-razer-blackwidow-v4-x-minecraft-edit-8bb83adeea1ac5b4.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Blackwidow V4 X Minecraft Edition",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-blackwidow-v4-x-minecraft-edition/",
-          "image": "assets/catalog/teclado-razer-blackwidow-v4-x-minecraft-edit-8bb83adeea1ac5b4.jpg",
-          "stock": true,
-          "amount": 150,
-          "currency": "USD",
-          "priceText": "US$ 150",
-          "priceUYU": 6000,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        }
-      ]
-    },
-    {
-      "name": "Teclado Razer Deathstalker V2 Pro Tkl – Open Box",
-      "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-razer-deathstalker-v2-pro-tkl-open-b-438f3b4d9f905ef9.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Deathstalker V2 Pro Tkl – Open Box",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-deathstalker-v2-pro-tkl-open-box/",
-          "image": "assets/catalog/teclado-razer-deathstalker-v2-pro-tkl-open-b-438f3b4d9f905ef9.jpg",
-          "stock": true,
-          "amount": 175,
-          "currency": "USD",
-          "priceText": "US$ 175",
-          "priceUYU": 7000,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        }
-      ]
-    },
-    {
-      "name": "CPU Intel Core i5 14400f Raptor Lake",
+      "name": "MOTHERBOARD ASROCK J4005M (INCLUYE PROCESADOR J4005M)",
       "category": "Procesadores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/cpu-intel-core-i5-14400f-raptor-lake-thot-co-7ad833ceec52e642.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/motherboard-asrock-j4005m-incluye-procesador-304d4f9b170da4ff.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "CPU Intel Core i5 14400f Raptor Lake",
-          "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-i5-14400f-raptor-lake/",
-          "image": "assets/catalog/cpu-intel-core-i5-14400f-raptor-lake-thot-co-7ad833ceec52e642.jpg",
+          "store": "Hard PC",
+          "name": "MOTHERBOARD ASROCK J4005M (INCLUYE PROCESADOR J4005M)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/motherboard/motherboard-asrock-j4005m-incluye-procesador-j4005m-16338/",
+          "image": "assets/catalog/motherboard-asrock-j4005m-incluye-procesador-304d4f9b170da4ff.jpg",
           "stock": true,
-          "amount": 265,
+          "amount": 111.23,
           "currency": "USD",
-          "priceText": "US$ 265",
-          "priceUYU": 10600,
+          "priceText": "US$ 111,23",
+          "priceUYU": 4449.2,
+          "category": "Procesadores",
+          "catalogSeed": "motherboard"
+        }
+      ]
+    },
+    {
+      "name": "PROCESADOR INTEL I3 12100 (1700)",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/procesador-intel-i3-12100-1700-hard-pc-e567dec42116dbdd.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I3 12100 (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i3-12100-1700-17906/",
+          "image": "assets/catalog/procesador-intel-i3-12100-1700-hard-pc-e567dec42116dbdd.jpg",
+          "stock": true,
+          "amount": 200.4,
+          "currency": "USD",
+          "priceText": "US$ 200,4",
+          "priceUYU": 8016,
           "category": "Procesadores",
           "catalogSeed": "intel"
         }
       ]
     },
     {
-      "name": "CPU Intel Core Ultra 5 250KF Plus Arrow Lake 1851",
+      "name": "PROCESADOR INTEL I3 14100 (1700)",
       "category": "Procesadores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/cpu-intel-core-ultra-5-250kf-plus-arrow-lake-155b37b60d18ef16.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/procesador-intel-i3-14100-1700-hard-pc-21164e16a7e59872.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "CPU Intel Core Ultra 5 250KF Plus Arrow Lake 1851",
-          "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-ultra-5-250kf-plus-arrow-lake-1851/",
-          "image": "assets/catalog/cpu-intel-core-ultra-5-250kf-plus-arrow-lake-155b37b60d18ef16.jpg",
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I3 14100 (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i3-14100-1700-19967/",
+          "image": "assets/catalog/procesador-intel-i3-14100-1700-hard-pc-21164e16a7e59872.jpg",
           "stock": true,
-          "amount": 279.99,
+          "amount": 214.44,
           "currency": "USD",
-          "priceText": "US$ 279,99",
-          "priceUYU": 11199.6,
+          "priceText": "US$ 214,44",
+          "priceUYU": 8577.6,
           "category": "Procesadores",
           "catalogSeed": "intel"
         }
       ]
     },
     {
-      "name": "CPU Intel Core Ultra 7 270K Plus Arrow Lake 1851",
+      "name": "PROCESADOR INTEL I5 12400F (1700)",
       "category": "Procesadores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/cpu-intel-core-ultra-7-270k-plus-arrow-lake--098f699f0a9426c8.jpg",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/procesador-intel-i5-12400f-1700-hard-pc-7b3ba79feb0589d0.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "CPU Intel Core Ultra 7 270K Plus Arrow Lake 1851",
-          "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-ultra-7-270k-plus-arrow-lake-1851/",
-          "image": "assets/catalog/cpu-intel-core-ultra-7-270k-plus-arrow-lake--098f699f0a9426c8.jpg",
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I5 12400F (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400f-1700-17669/",
+          "image": "assets/catalog/procesador-intel-i5-12400f-1700-hard-pc-7b3ba79feb0589d0.jpg",
           "stock": true,
-          "amount": 439.99,
+          "amount": 225.69,
           "currency": "USD",
-          "priceText": "US$ 439,99",
-          "priceUYU": 17599.6,
+          "priceText": "US$ 225,69",
+          "priceUYU": 9027.6,
           "category": "Procesadores",
           "catalogSeed": "intel"
         }
       ]
     },
     {
-      "name": "Equipo Intel Core I3 10105 Comet Lake – 16Gb – SSD",
+      "name": "PROCESADOR INTEL ULTRA 5 225F 4.9 GHZ (1851)",
       "category": "Procesadores",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/equipo-intel-core-i3-10105-comet-lake-16gb-s-baccfb0a176819ce.png",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/procesador-intel-ultra-5-225f-4-9-ghz-1851-h-de3fd970425a43e7.jpg",
       "offers": [
         {
-          "store": "Thot Computacion",
-          "name": "Equipo Intel Core I3 10105 Comet Lake – 16Gb – SSD",
-          "url": "https://thotcomputacion.com.uy/producto/equipo-intel-core-i7-12700-alder-lake-16gb-ssd/",
-          "image": "assets/catalog/equipo-intel-core-i3-10105-comet-lake-16gb-s-baccfb0a176819ce.png",
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL ULTRA 5 225F 4.9 GHZ (1851)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-ultra-5-225f-49-ghz-1851-23640/",
+          "image": "assets/catalog/procesador-intel-ultra-5-225f-4-9-ghz-1851-h-de3fd970425a43e7.jpg",
           "stock": true,
-          "amount": 550,
+          "amount": 229.42,
           "currency": "USD",
-          "priceText": "US$ 550",
-          "priceUYU": 22000,
+          "priceText": "US$ 229,42",
+          "priceUYU": 9176.8,
           "category": "Procesadores",
           "catalogSeed": "intel"
+        }
+      ]
+    },
+    {
+      "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
+      "category": "Procesadores",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
+          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+          "stock": false,
+          "amount": 249.72,
+          "currency": "USD",
+          "priceText": "US$ 249,72",
+          "priceUYU": 9988.8,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        }
+      ]
+    },
+    {
+      "name": "PROCESADOR INTEL I5 12400 (1700)",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I5 12400 (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400-1700-17606/",
+          "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
+          "stock": true,
+          "amount": 271.95,
+          "currency": "USD",
+          "priceText": "US$ 271,95",
+          "priceUYU": 10878,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        }
+      ]
+    },
+    {
+      "name": "PROCESADOR INTEL I5 14400F (1700)",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/procesador-intel-i5-14400f-1700-hard-pc-c36b9749634e8ce8.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "PROCESADOR INTEL I5 14400F (1700)",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-14400f-1700-20596/",
+          "image": "assets/catalog/procesador-intel-i5-14400f-1700-hard-pc-c36b9749634e8ce8.jpg",
+          "stock": true,
+          "amount": 273.79,
+          "currency": "USD",
+          "priceText": "US$ 273,79",
+          "priceUYU": 10951.6,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        }
+      ]
+    },
+    {
+      "name": "Intel Core i5 i5-14400 - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
+      "category": "Procesadores",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/intel-core-i5-i5-14400-2-5-ghz-10-nucleos-16-52770bd894ee75a5.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Intel Core i5 i5-14400 - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl00/",
+          "image": "assets/catalog/intel-core-i5-i5-14400-2-5-ghz-10-nucleos-16-52770bd894ee75a5.jpg",
+          "stock": false,
+          "amount": 292.85,
+          "currency": "USD",
+          "priceText": "US$ 292,85",
+          "priceUYU": 11714,
+          "category": "Procesadores",
+          "catalogSeed": "intel"
+        }
+      ]
+    },
+    {
+      "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/cpu-amd-ryzen-9-7900-am5-box-sin-fan-hard-pc-5ac47bae155803b7.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
+          "image": "assets/catalog/cpu-amd-ryzen-9-7900-am5-box-sin-fan-hard-pc-5ac47bae155803b7.jpg",
+          "stock": true,
+          "amount": 545.55,
+          "currency": "USD",
+          "priceText": "US$ 545,55",
+          "priceUYU": 21822,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        }
+      ]
+    },
+    {
+      "name": "Cpu Amd Ryzen 7 7800x3d Am5 Box S/fan",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/cpu-amd-ryzen-7-7800x3d-am5-box-s-fan-hard-p-37b87ee3cc1f242a.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 7 7800x3d Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-7-7800x3d-am5-box-s-fan-car77800x3d/",
+          "image": "assets/catalog/cpu-amd-ryzen-7-7800x3d-am5-box-s-fan-hard-p-37b87ee3cc1f242a.jpg",
+          "stock": true,
+          "amount": 553.4,
+          "currency": "USD",
+          "priceText": "US$ 553,4",
+          "priceUYU": 22136,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        }
+      ]
+    },
+    {
+      "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/cpu-amd-ryzen-9-7900x-am5-box-s-fan-hard-pc-dac169a21a776f50.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900x-am5-box-s/fan-car97900x/",
+          "image": "assets/catalog/cpu-amd-ryzen-9-7900x-am5-box-s-fan-hard-pc-dac169a21a776f50.jpg",
+          "stock": true,
+          "amount": 596.8,
+          "currency": "USD",
+          "priceText": "US$ 596,8",
+          "priceUYU": 23872,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
         }
       ]
     },
