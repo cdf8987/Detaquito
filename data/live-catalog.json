@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:06:28.974Z",
+  "generatedAt": "2026-12-17T22:05:56.414Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -742,7 +742,7 @@
           "store": "Thot Computacion",
           "name": "CPU Intel Core i5 14400f Raptor Lake",
           "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-i5-14400f-raptor-lake/",
-          "image": "assets/catalog/cpu-intel-core-i5-14400f-raptor-lake-thot-co-7ad833ceec52e642.jpg",
+          "image": "https://thotcomputacion.com.uy/wp-content/uploads/2026/05/CPU_Intel_Core_i5_14400f_Raptor_Lake_1.jpg",
           "stock": true,
           "amount": 265,
           "currency": "USD",
@@ -1104,6 +1104,19 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "Teclado Logitech G Pro X2 Rapid TKL RGB White",
+          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g-pro-x2-rapid-tkl-rgb-white/",
+          "image": "assets/catalog/teclado-logitech-g-pro-x2-rapid-tkl-rgb-whit-937797d5e7752402.png",
+          "stock": true,
+          "amount": 259.99,
+          "currency": "USD",
+          "priceText": "US$ 259,99",
+          "priceUYU": 10399.6,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Teclado Logitech G316 X 75 White",
           "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g316-x-75-white/",
           "image": "assets/catalog/teclado-logitech-g316-x-75-white-thot-comput-a860969e4daea83d.webp",
@@ -1151,19 +1164,6 @@
           "currency": "USD",
           "priceText": "US$ 43,99",
           "priceUYU": 1759.6000000000001,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Deathstalker V2 Pro Tkl – Open Box",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-deathstalker-v2-pro-tkl-open-box/",
-          "image": "assets/catalog/teclado-razer-deathstalker-v2-pro-tkl-open-b-438f3b4d9f905ef9.jpg",
-          "stock": true,
-          "amount": 175,
-          "currency": "USD",
-          "priceText": "US$ 175",
-          "priceUYU": 7000,
           "category": "Perifericos",
           "catalogSeed": "teclado"
         },
@@ -1645,14 +1645,27 @@
         },
         {
           "store": "Hard PC",
+          "name": "Tarjeta de Video Asus Dual RTX 3060 V2 OC 12GB GDDR6",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/tarjeta-de-video/tarjeta-de-video-asus-dual-rtx-3060-v2-oc-12gb-gddr6-tar293/",
+          "image": "assets/catalog/tarjeta-de-video-asus-dual-rtx-3060-v2-oc-12-b1bd706cbab45066.jpg",
+          "stock": false,
+          "amount": 775.08,
+          "currency": "USD",
+          "priceText": "US$ 775,08",
+          "priceUYU": 31003.2,
+          "category": "Graficas",
+          "catalogSeed": "rtx"
+        },
+        {
+          "store": "Hard PC",
           "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
           "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
           "stock": true,
-          "amount": 545.55,
+          "amount": 540.27,
           "currency": "USD",
-          "priceText": "US$ 545,55",
-          "priceUYU": 21822,
+          "priceText": "US$ 540,27",
+          "priceUYU": 21610.8,
           "category": "Procesadores",
           "catalogSeed": "ryzen"
         },
@@ -1693,6 +1706,19 @@
           "priceText": "US$ 583,81",
           "priceUYU": 23352.399999999998,
           "category": "Notebooks",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900x-am5-box-s/fan-car97900x/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53960.jpg",
+          "stock": true,
+          "amount": 591.09,
+          "currency": "USD",
+          "priceText": "US$ 591,09",
+          "priceUYU": 23643.600000000002,
+          "category": "Procesadores",
           "catalogSeed": "ryzen"
         },
         {
@@ -1801,14 +1827,14 @@
         },
         {
           "store": "Hard PC",
-          "name": "MONITOR 22\" MSI PRO MP225E12VL (FHD VGA/HDMI/120HZ) S/ TRANSF/3 EN LINEA",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-120hz-s-transf-3-en-linea-24162/",
-          "image": "assets/catalog/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-1-3fdbad3d22fcd290.jpg",
+          "name": "MONITOR 22\" VIEWSONIC VA220A-H 120HZ (FHD, VGA/HDMI)",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-22-viewsonic-va220a-h-120hz-fhd-vga-hdmi-23802/",
+          "image": "assets/catalog/monitor-22-viewsonic-va220a-h-120hz-fhd-vga--45d9b4456bc18d38.jpg",
           "stock": true,
-          "amount": 87.45,
+          "amount": 87.68,
           "currency": "USD",
-          "priceText": "US$ 87,45",
-          "priceUYU": 3498,
+          "priceText": "US$ 87,68",
+          "priceUYU": 3507.2000000000003,
           "category": "Monitores",
           "catalogSeed": "monitor"
         },
@@ -2035,32 +2061,6 @@
         },
         {
           "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS NEGRO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
           "name": "MOUSE LOGITECH M170 WS ROSA",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-rosa-19595/",
           "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
@@ -2077,6 +2077,32 @@
           "name": "MOUSE LOGITECH M170 WS BLANCO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-blanco-21250/",
           "image": "assets/catalog/mouse-logitech-m170-ws-blanco-hard-pc-46bb8096e30f6dca.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
           "stock": true,
           "amount": 10.03,
           "currency": "USD",
@@ -2319,7 +2345,7 @@
       "ok": true,
       "offers": [],
       "seeds": 16,
-      "error": "monitor: This operation was aborted"
+      "error": ""
     },
     {
       "shop": "Infinit Technology",
@@ -3696,6 +3722,27 @@
       ]
     },
     {
+      "name": "Tarjeta de Video Asus Dual RTX 3060 V2 OC 12GB GDDR6",
+      "category": "Graficas",
+      "specs": "Hard PC - Sin stock - Catalogo conectado",
+      "image": "assets/catalog/tarjeta-de-video-asus-dual-rtx-3060-v2-oc-12-b1bd706cbab45066.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Tarjeta de Video Asus Dual RTX 3060 V2 OC 12GB GDDR6",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/tarjeta-de-video/tarjeta-de-video-asus-dual-rtx-3060-v2-oc-12gb-gddr6-tar293/",
+          "image": "assets/catalog/tarjeta-de-video-asus-dual-rtx-3060-v2-oc-12-b1bd706cbab45066.jpg",
+          "stock": false,
+          "amount": 775.08,
+          "currency": "USD",
+          "priceText": "US$ 775,08",
+          "priceUYU": 31003.2,
+          "category": "Graficas",
+          "catalogSeed": "rtx"
+        }
+      ]
+    },
+    {
       "name": "Equipo Intel Core I5 10400f Gamer – 16Gb – SSD – Radeon RX560 4Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -4221,21 +4268,21 @@
       ]
     },
     {
-      "name": "MONITOR 22\" MSI PRO MP225E12VL (FHD VGA/HDMI/120HZ) S/ TRANSF/3 EN LINEA",
+      "name": "MONITOR 22\" VIEWSONIC VA220A-H 120HZ (FHD, VGA/HDMI)",
       "category": "Monitores",
       "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-1-3fdbad3d22fcd290.jpg",
+      "image": "assets/catalog/monitor-22-viewsonic-va220a-h-120hz-fhd-vga--45d9b4456bc18d38.jpg",
       "offers": [
         {
           "store": "Hard PC",
-          "name": "MONITOR 22\" MSI PRO MP225E12VL (FHD VGA/HDMI/120HZ) S/ TRANSF/3 EN LINEA",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-120hz-s-transf-3-en-linea-24162/",
-          "image": "assets/catalog/monitor-22-msi-pro-mp225e12vl-fhd-vga-hdmi-1-3fdbad3d22fcd290.jpg",
+          "name": "MONITOR 22\" VIEWSONIC VA220A-H 120HZ (FHD, VGA/HDMI)",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-22-viewsonic-va220a-h-120hz-fhd-vga-hdmi-23802/",
+          "image": "assets/catalog/monitor-22-viewsonic-va220a-h-120hz-fhd-vga--45d9b4456bc18d38.jpg",
           "stock": true,
-          "amount": 87.45,
+          "amount": 87.68,
           "currency": "USD",
-          "priceText": "US$ 87,45",
-          "priceUYU": 3498,
+          "priceText": "US$ 87,68",
+          "priceUYU": 3507.2000000000003,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
@@ -5502,27 +5549,6 @@
       ]
     },
     {
-      "name": "Teclado Razer Deathstalker V2 Pro Tkl – Open Box",
-      "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-razer-deathstalker-v2-pro-tkl-open-b-438f3b4d9f905ef9.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Razer Deathstalker V2 Pro Tkl – Open Box",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-razer-deathstalker-v2-pro-tkl-open-box/",
-          "image": "assets/catalog/teclado-razer-deathstalker-v2-pro-tkl-open-b-438f3b4d9f905ef9.jpg",
-          "stock": true,
-          "amount": 175,
-          "currency": "USD",
-          "priceText": "US$ 175",
-          "priceUYU": 7000,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        }
-      ]
-    },
-    {
       "name": "Teclado be quiet! Light Mount Silent Linear US ANSI Mecánico",
       "category": "Perifericos",
       "specs": "Hard PC - Sin stock - Catalogo conectado",
@@ -5538,6 +5564,27 @@
           "currency": "USD",
           "priceText": "US$ 181,85",
           "priceUYU": 7274,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        }
+      ]
+    },
+    {
+      "name": "Teclado Logitech G Pro X2 Rapid TKL RGB White",
+      "category": "Perifericos",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/teclado-logitech-g-pro-x2-rapid-tkl-rgb-whit-937797d5e7752402.png",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Teclado Logitech G Pro X2 Rapid TKL RGB White",
+          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g-pro-x2-rapid-tkl-rgb-white/",
+          "image": "assets/catalog/teclado-logitech-g-pro-x2-rapid-tkl-rgb-whit-937797d5e7752402.png",
+          "stock": true,
+          "amount": 259.99,
+          "currency": "USD",
+          "priceText": "US$ 259,99",
+          "priceUYU": 10399.6,
           "category": "Perifericos",
           "catalogSeed": "teclado"
         }
@@ -5673,13 +5720,13 @@
       "name": "CPU Intel Core i5 14400f Raptor Lake",
       "category": "Procesadores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/cpu-intel-core-i5-14400f-raptor-lake-thot-co-7ad833ceec52e642.jpg",
+      "image": "https://thotcomputacion.com.uy/wp-content/uploads/2026/05/CPU_Intel_Core_i5_14400f_Raptor_Lake_1.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "CPU Intel Core i5 14400f Raptor Lake",
           "url": "https://thotcomputacion.com.uy/producto/cpu-intel-core-i5-14400f-raptor-lake/",
-          "image": "assets/catalog/cpu-intel-core-i5-14400f-raptor-lake-thot-co-7ad833ceec52e642.jpg",
+          "image": "https://thotcomputacion.com.uy/wp-content/uploads/2026/05/CPU_Intel_Core_i5_14400f_Raptor_Lake_1.jpg",
           "stock": true,
           "amount": 265,
           "currency": "USD",
@@ -5807,10 +5854,10 @@
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
           "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
           "stock": true,
-          "amount": 545.55,
+          "amount": 540.27,
           "currency": "USD",
-          "priceText": "US$ 545,55",
-          "priceUYU": 21822,
+          "priceText": "US$ 540,27",
+          "priceUYU": 21610.8,
           "category": "Procesadores",
           "catalogSeed": "ryzen"
         }
@@ -5853,6 +5900,27 @@
           "currency": "USD",
           "priceText": "US$ 564,25",
           "priceUYU": 22570,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        }
+      ]
+    },
+    {
+      "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53960.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900x-am5-box-s/fan-car97900x/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53960.jpg",
+          "stock": true,
+          "amount": 591.09,
+          "currency": "USD",
+          "priceText": "US$ 591,09",
+          "priceUYU": 23643.600000000002,
           "category": "Procesadores",
           "catalogSeed": "ryzen"
         }
