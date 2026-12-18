@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:24:07.565Z",
+  "generatedAt": "2026-12-18T12:46:30.672Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -66,7 +66,7 @@
           "store": "Thot Computacion",
           "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
           "url": "https://thotcomputacion.com.uy/producto/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-4-0/",
-          "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
+          "image": "https://thotcomputacion.com.uy/wp-content/uploads/2024/01/future.jpg",
           "stock": true,
           "amount": 400,
           "currency": "USD",
@@ -493,19 +493,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "GPU Gigabyte Radeon RX9070 XT Gaming 16Gb",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-xt-gaming-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-xt-gaming-16gb-th-95b6b8553e57cf71.png",
-          "stock": true,
-          "amount": 1550,
-          "currency": "USD",
-          "priceText": "US$ 1.550",
-          "priceUYU": 62000,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "GPU Dual Asus Radeon RX9050 OC 8Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-dual-asus-radeon-rx9050-oc-8gb/",
           "image": "assets/catalog/gpu-dual-asus-radeon-rx9050-oc-8gb-thot-comp-2dd0827f1e7f8d32.jpg",
@@ -540,6 +527,19 @@
           "currency": "USD",
           "priceText": "US$ 1.449,99",
           "priceUYU": 57999.6,
+          "category": "Graficas",
+          "catalogSeed": "radeon"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-gaming-16gb/",
+          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
+          "stock": true,
+          "amount": 1174.99,
+          "currency": "USD",
+          "priceText": "US$ 1.174,99",
+          "priceUYU": 46999.6,
           "category": "Graficas",
           "catalogSeed": "radeon"
         },
@@ -1299,19 +1299,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "Memoria Kingston Fury Beast 16gb DDR5 6400Mhz White",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-fury-beast-16gb-ddr5-6400mhz-white/",
-          "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.webp",
-          "stock": true,
-          "amount": 435,
-          "currency": "USD",
-          "priceText": "US$ 435",
-          "priceUYU": 17400,
-          "category": "Memorias",
-          "catalogSeed": "memoria ram"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Memoria Adata XPG Lancer 32Gb DDR5 6000Mhz BK",
           "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-32gb-ddr5-6000mhz-bk/",
           "image": "assets/catalog/memoria-adata-xpg-lancer-32gb-ddr5-6000mhz-b-3501b1567b637ff1.png",
@@ -1372,6 +1359,19 @@
           "currency": "USD",
           "priceText": "US$ 180",
           "priceUYU": 7200,
+          "category": "Memorias",
+          "catalogSeed": "memoria ram"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr-16gb-ddr5-5600mhz/",
+          "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+          "stock": true,
+          "amount": 349.99,
+          "currency": "USD",
+          "priceText": "US$ 349,99",
+          "priceUYU": 13999.6,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         },
@@ -1777,7 +1777,7 @@
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
@@ -1926,6 +1926,19 @@
           "currency": "USD",
           "priceText": "US$ 181,28",
           "priceUYU": 7251.2,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Hard PC",
+          "name": "NOTEBOOK REF DELL 7490 I5-8350 8GB 256GB 14\" TOUCH",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-ref-dell-7490-i5-8350-8gb-256gb-14-touch-22442/",
+          "image": "assets/catalog/notebook-ref-dell-7490-i5-8350-8gb-256gb-14--266a042941858d5f.jpg",
+          "stock": true,
+          "amount": 342.6,
+          "currency": "USD",
+          "priceText": "US$ 342,6",
+          "priceUYU": 13704,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         },
@@ -2243,9 +2256,9 @@
         },
         {
           "store": "Hard PC",
-          "name": "Gabinete Cougar Archon 2 Mesh White",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
-          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
+          "name": "Gabinete Cougar Archon 2 Mesh Black",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
           "stock": true,
           "amount": 77.22,
           "currency": "USD",
@@ -2256,9 +2269,9 @@
         },
         {
           "store": "Hard PC",
-          "name": "Gabinete Cougar Archon 2 Mesh Black",
-          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
-          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
+          "name": "Gabinete Cougar Archon 2 Mesh White",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
           "stock": true,
           "amount": 77.22,
           "currency": "USD",
@@ -2696,13 +2709,13 @@
       "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
+      "image": "https://thotcomputacion.com.uy/wp-content/uploads/2024/01/future.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
           "url": "https://thotcomputacion.com.uy/producto/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-4-0/",
-          "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
+          "image": "https://thotcomputacion.com.uy/wp-content/uploads/2024/01/future.jpg",
           "stock": true,
           "amount": 400,
           "currency": "USD",
@@ -3890,6 +3903,27 @@
       ]
     },
     {
+      "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-gaming-16gb/",
+          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
+          "stock": true,
+          "amount": 1174.99,
+          "currency": "USD",
+          "priceText": "US$ 1.174,99",
+          "priceUYU": 46999.6,
+          "category": "Graficas",
+          "catalogSeed": "radeon"
+        }
+      ]
+    },
+    {
       "name": "GPU ASRock Radeon RX9070 XT Challenger 16Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3926,27 +3960,6 @@
           "currency": "USD",
           "priceText": "US$ 1.525",
           "priceUYU": 61000,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        }
-      ]
-    },
-    {
-      "name": "GPU Gigabyte Radeon RX9070 XT Gaming 16Gb",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-xt-gaming-16gb-th-95b6b8553e57cf71.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Gigabyte Radeon RX9070 XT Gaming 16Gb",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-xt-gaming-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-xt-gaming-16gb-th-95b6b8553e57cf71.png",
-          "stock": true,
-          "amount": 1550,
-          "currency": "USD",
-          "priceText": "US$ 1.550",
-          "priceUYU": 62000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         }
@@ -4163,6 +4176,27 @@
       ]
     },
     {
+      "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
+      "category": "Memorias",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr-16gb-ddr5-5600mhz/",
+          "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+          "stock": true,
+          "amount": 349.99,
+          "currency": "USD",
+          "priceText": "US$ 349,99",
+          "priceUYU": 13999.6,
+          "category": "Memorias",
+          "catalogSeed": "memoria ram"
+        }
+      ]
+    },
+    {
       "name": "Memoria Adata XPG Lancer 16Gb DDR5 5600Mhz WH",
       "category": "Memorias",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -4178,27 +4212,6 @@
           "currency": "USD",
           "priceText": "US$ 365",
           "priceUYU": 14600,
-          "category": "Memorias",
-          "catalogSeed": "memoria ram"
-        }
-      ]
-    },
-    {
-      "name": "Memoria Kingston Fury Beast 16gb DDR5 6400Mhz White",
-      "category": "Memorias",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.webp",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Memoria Kingston Fury Beast 16gb DDR5 6400Mhz White",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-fury-beast-16gb-ddr5-6400mhz-white/",
-          "image": "assets/catalog/memoria-kingston-fury-beast-16gb-ddr5-6400mh-2a8a15cfbabb3d09.webp",
-          "stock": true,
-          "amount": 435,
-          "currency": "USD",
-          "priceText": "US$ 435",
-          "priceUYU": 17400,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         }
@@ -4745,6 +4758,27 @@
           "currency": "USD",
           "priceText": "US$ 181,28",
           "priceUYU": 7251.2,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        }
+      ]
+    },
+    {
+      "name": "NOTEBOOK REF DELL 7490 I5-8350 8GB 256GB 14\" TOUCH",
+      "category": "Notebooks",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/notebook-ref-dell-7490-i5-8350-8gb-256gb-14--266a042941858d5f.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "NOTEBOOK REF DELL 7490 I5-8350 8GB 256GB 14\" TOUCH",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-ref-dell-7490-i5-8350-8gb-256gb-14-touch-22442/",
+          "image": "assets/catalog/notebook-ref-dell-7490-i5-8350-8gb-256gb-14--266a042941858d5f.jpg",
+          "stock": true,
+          "amount": 342.6,
+          "currency": "USD",
+          "priceText": "US$ 342,6",
+          "priceUYU": 13704,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
@@ -5699,13 +5733,13 @@
       "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
       "category": "Procesadores",
       "specs": "Hard PC - Sin stock - Catalogo conectado",
-      "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
