@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:04:03.674Z",
+  "generatedAt": "2026-12-26T21:50:37.791Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -64,6 +64,19 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
+          "url": "https://thotcomputacion.com.uy/producto/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-4-0/",
+          "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
+          "stock": true,
+          "amount": 400,
+          "currency": "USD",
+          "priceText": "US$ 400",
+          "priceUYU": 16000,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Hiksemi Wave SSD 960Gb",
           "url": "https://thotcomputacion.com.uy/producto/hiksemi-wave-ssd-1024gb/",
           "image": "assets/catalog/hiksemi-wave-ssd-960gb-thot-computacion-f6338cf5b1bc0d54.jpg",
@@ -111,19 +124,6 @@
           "currency": "USD",
           "priceText": "US$ 215",
           "priceUYU": 8600,
-          "category": "Almacenamiento",
-          "catalogSeed": "ssd"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "SSD MSI Spatium S270 480GB 2.5»",
-          "url": "https://thotcomputacion.com.uy/producto/ssd-msi-spatium-s270-480gb-2-5/",
-          "image": "assets/catalog/ssd-msi-spatium-s270-480gb-2-5-thot-computac-19f7bd770818757b.png",
-          "stock": true,
-          "amount": 90,
-          "currency": "USD",
-          "priceText": "US$ 90",
-          "priceUYU": 3600,
           "category": "Almacenamiento",
           "catalogSeed": "ssd"
         },
@@ -1273,19 +1273,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "Memoria Patriot Signature 8GB DDR4 3200mhz",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-patriot-signature-8gb-ddr4-3200mhz/",
-          "image": "assets/catalog/memoria-patriot-signature-8gb-ddr4-3200mhz-t-61fdc65f57e05ec9.jpg",
-          "stock": true,
-          "amount": 85,
-          "currency": "USD",
-          "priceText": "US$ 85",
-          "priceUYU": 3400,
-          "category": "Memorias",
-          "catalogSeed": "memoria ram"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Memoria Patriot 8GB DDR3 1600mhz",
           "url": "https://thotcomputacion.com.uy/producto/memoria-patriot-8gb-ddr3-1600mhz-2/",
           "image": "assets/catalog/memoria-patriot-8gb-ddr3-1600mhz-thot-comput-c50d82b8446e21e9.jpg",
@@ -1372,6 +1359,19 @@
           "currency": "USD",
           "priceText": "US$ 180",
           "priceUYU": 7200,
+          "category": "Memorias",
+          "catalogSeed": "memoria ram"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr-16gb-ddr5-5600mhz/",
+          "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+          "stock": true,
+          "amount": 349.99,
+          "currency": "USD",
+          "priceText": "US$ 349,99",
+          "priceUYU": 13999.6,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         },
@@ -1790,7 +1790,7 @@
           "store": "Hard PC",
           "name": "PROCESADOR INTEL I5 12400 (1700)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400-1700-17606/",
-          "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4061.jpg",
           "stock": true,
           "amount": 263.7,
           "currency": "USD",
@@ -1803,7 +1803,7 @@
           "store": "Hard PC",
           "name": "PROCESADOR INTEL I5 14400F (1700)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-14400f-1700-20596/",
-          "image": "assets/catalog/procesador-intel-i5-14400f-1700-hard-pc-c36b9749634e8ce8.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73024.jpg",
           "stock": true,
           "amount": 273.79,
           "currency": "USD",
@@ -1866,6 +1866,19 @@
         },
         {
           "store": "Hard PC",
+          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
+          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
+          "stock": true,
+          "amount": 108.48,
+          "currency": "USD",
+          "priceText": "US$ 108,48",
+          "priceUYU": 4339.2,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Hard PC",
           "name": "CARGADOR NOTEBOOK UNIVERSAL 90W 10 PUNTAS",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/accesorios/cargador-notebook-universal-90w-10-puntas-167/",
           "image": "assets/catalog/cargador-notebook-universal-90w-10-puntas-ha-31e8edc9d96401fe.jpg",
@@ -1900,6 +1913,19 @@
           "currency": "USD",
           "priceText": "US$ 181,28",
           "priceUYU": 7251.2,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Hard PC",
+          "name": "NOTEBOOK REF DELL 7490 I5-8350 8GB 256GB 14\" TOUCH",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-ref-dell-7490-i5-8350-8gb-256gb-14-touch-22442/",
+          "image": "assets/catalog/notebook-ref-dell-7490-i5-8350-8gb-256gb-14--266a042941858d5f.jpg",
+          "stock": true,
+          "amount": 342.6,
+          "currency": "USD",
+          "priceText": "US$ 342,6",
+          "priceUYU": 13704,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         },
@@ -2217,9 +2243,9 @@
         },
         {
           "store": "Hard PC",
-          "name": "Gabinete Cougar Archon 2 Mesh White",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
-          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
+          "name": "Gabinete Cougar Archon 2 Mesh Black",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
           "stock": true,
           "amount": 77.22,
           "currency": "USD",
@@ -2230,9 +2256,9 @@
         },
         {
           "store": "Hard PC",
-          "name": "Gabinete Cougar Archon 2 Mesh Black",
-          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
-          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
+          "name": "Gabinete Cougar Archon 2 Mesh White",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
           "stock": true,
           "amount": 77.22,
           "currency": "USD",
@@ -2388,27 +2414,6 @@
           "currency": "USD",
           "priceText": "US$ 65",
           "priceUYU": 2600,
-          "category": "Almacenamiento",
-          "catalogSeed": "ssd"
-        }
-      ]
-    },
-    {
-      "name": "SSD MSI Spatium S270 480GB 2.5»",
-      "category": "Almacenamiento",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/ssd-msi-spatium-s270-480gb-2-5-thot-computac-19f7bd770818757b.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "SSD MSI Spatium S270 480GB 2.5»",
-          "url": "https://thotcomputacion.com.uy/producto/ssd-msi-spatium-s270-480gb-2-5/",
-          "image": "assets/catalog/ssd-msi-spatium-s270-480gb-2-5-thot-computac-19f7bd770818757b.png",
-          "stock": true,
-          "amount": 90,
-          "currency": "USD",
-          "priceText": "US$ 90",
-          "priceUYU": 3600,
           "category": "Almacenamiento",
           "catalogSeed": "ssd"
         }
@@ -2682,6 +2687,27 @@
           "currency": "USD",
           "priceText": "US$ 389,21",
           "priceUYU": 15568.4,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        }
+      ]
+    },
+    {
+      "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
+      "category": "Almacenamiento",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
+          "url": "https://thotcomputacion.com.uy/producto/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-4-0/",
+          "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
+          "stock": true,
+          "amount": 400,
+          "currency": "USD",
+          "priceText": "US$ 400",
+          "priceUYU": 16000,
           "category": "Almacenamiento",
           "catalogSeed": "ssd"
         }
@@ -4032,27 +4058,6 @@
       ]
     },
     {
-      "name": "Memoria Patriot Signature 8GB DDR4 3200mhz",
-      "category": "Memorias",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/memoria-patriot-signature-8gb-ddr4-3200mhz-t-61fdc65f57e05ec9.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Memoria Patriot Signature 8GB DDR4 3200mhz",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-patriot-signature-8gb-ddr4-3200mhz/",
-          "image": "assets/catalog/memoria-patriot-signature-8gb-ddr4-3200mhz-t-61fdc65f57e05ec9.jpg",
-          "stock": true,
-          "amount": 85,
-          "currency": "USD",
-          "priceText": "US$ 85",
-          "priceUYU": 3400,
-          "category": "Memorias",
-          "catalogSeed": "memoria ram"
-        }
-      ]
-    },
-    {
       "name": "MOTHERBOARD GIGABYTE H810M K G10 (LGA 1851) DDR5",
       "category": "Memorias",
       "specs": "Hard PC - Disponible - Catalogo conectado",
@@ -4131,6 +4136,27 @@
           "currency": "USD",
           "priceText": "US$ 345",
           "priceUYU": 13800,
+          "category": "Memorias",
+          "catalogSeed": "memoria ram"
+        }
+      ]
+    },
+    {
+      "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
+      "category": "Memorias",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr-16gb-ddr5-5600mhz/",
+          "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+          "stock": true,
+          "amount": 349.99,
+          "currency": "USD",
+          "priceText": "US$ 349,99",
+          "priceUYU": 13999.6,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         }
@@ -4299,6 +4325,27 @@
           "currency": "USD",
           "priceText": "US$ 108,09",
           "priceUYU": 4323.6,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        }
+      ]
+    },
+    {
+      "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
+      "category": "Monitores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
+          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
+          "stock": true,
+          "amount": 108.48,
+          "currency": "USD",
+          "priceText": "US$ 108,48",
+          "priceUYU": 4339.2,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
@@ -4656,6 +4703,27 @@
           "currency": "USD",
           "priceText": "US$ 181,28",
           "priceUYU": 7251.2,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        }
+      ]
+    },
+    {
+      "name": "NOTEBOOK REF DELL 7490 I5-8350 8GB 256GB 14\" TOUCH",
+      "category": "Notebooks",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/notebook-ref-dell-7490-i5-8350-8gb-256gb-14--266a042941858d5f.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "NOTEBOOK REF DELL 7490 I5-8350 8GB 256GB 14\" TOUCH",
+          "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-ref-dell-7490-i5-8350-8gb-256gb-14-touch-22442/",
+          "image": "assets/catalog/notebook-ref-dell-7490-i5-8350-8gb-256gb-14--266a042941858d5f.jpg",
+          "stock": true,
+          "amount": 342.6,
+          "currency": "USD",
+          "priceText": "US$ 342,6",
+          "priceUYU": 13704,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
@@ -5652,13 +5720,13 @@
       "name": "PROCESADOR INTEL I5 12400 (1700)",
       "category": "Procesadores",
       "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4061.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "PROCESADOR INTEL I5 12400 (1700)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400-1700-17606/",
-          "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4061.jpg",
           "stock": true,
           "amount": 263.7,
           "currency": "USD",
@@ -5673,13 +5741,13 @@
       "name": "PROCESADOR INTEL I5 14400F (1700)",
       "category": "Procesadores",
       "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "assets/catalog/procesador-intel-i5-14400f-1700-hard-pc-c36b9749634e8ce8.jpg",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73024.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "PROCESADOR INTEL I5 14400F (1700)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-14400f-1700-20596/",
-          "image": "assets/catalog/procesador-intel-i5-14400f-1700-hard-pc-c36b9749634e8ce8.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73024.jpg",
           "stock": true,
           "amount": 273.79,
           "currency": "USD",
