@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:46:21.328Z",
+  "generatedAt": "2026-12-27T13:17:41.633Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -274,7 +274,7 @@
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 24Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.png",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.webp",
           "stock": true,
           "amount": 1650,
           "currency": "USD",
@@ -352,7 +352,7 @@
           "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-wood-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
           "stock": true,
           "amount": 2950,
           "currency": "USD",
@@ -365,7 +365,7 @@
           "store": "Thot Computacion",
           "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
+          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
           "stock": true,
           "amount": 550,
           "currency": "USD",
@@ -1658,19 +1658,6 @@
         },
         {
           "store": "Hard PC",
-          "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
-          "stock": true,
-          "amount": 540.27,
-          "currency": "USD",
-          "priceText": "US$ 540,27",
-          "priceUYU": 21610.8,
-          "category": "Procesadores",
-          "catalogSeed": "ryzen"
-        },
-        {
-          "store": "Hard PC",
           "name": "Notebook Chuwi Ryzen 5 3.5Ghz, 8GB, 256GB, 15.6\" FHD, Español",
           "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-chuwi-ryzen-5-35ghz-8gb-256gb-156-fhd-espanol-not3505/",
           "image": "assets/catalog/notebook-chuwi-ryzen-5-3-5ghz-8gb-256gb-15-6-a8b28912300b7bf2.jpg",
@@ -1684,19 +1671,6 @@
         },
         {
           "store": "Hard PC",
-          "name": "Cpu Amd Ryzen 7 7800x3d Am5 Box S/fan",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-7-7800x3d-am5-box-s-fan-car77800x3d/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_42398.jpg",
-          "stock": true,
-          "amount": 564.25,
-          "currency": "USD",
-          "priceText": "US$ 564,25",
-          "priceUYU": 22570,
-          "category": "Procesadores",
-          "catalogSeed": "ryzen"
-        },
-        {
-          "store": "Hard PC",
           "name": "Notebook Acer Ryzen 3 30 4.1Ghz, 8GB, 128GB SSD, 15.3\" FHD",
           "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-acer-ryzen-3-30-41ghz-8gb-128gb-ssd-153-fhd-not3533/",
           "image": "assets/catalog/notebook-acer-ryzen-3-30-4-1ghz-8gb-128gb-ss-af47ac79758e091f.jpg",
@@ -1706,19 +1680,6 @@
           "priceText": "US$ 583,81",
           "priceUYU": 23352.399999999998,
           "category": "Notebooks",
-          "catalogSeed": "ryzen"
-        },
-        {
-          "store": "Hard PC",
-          "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900x-am5-box-s/fan-car97900x/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53960.jpg",
-          "stock": true,
-          "amount": 591.09,
-          "currency": "USD",
-          "priceText": "US$ 591,09",
-          "priceUYU": 23643.600000000002,
-          "category": "Procesadores",
           "catalogSeed": "ryzen"
         },
         {
@@ -1790,7 +1751,7 @@
           "store": "Hard PC",
           "name": "PROCESADOR INTEL I5 12400 (1700)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400-1700-17606/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4061.jpg",
+          "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
           "stock": true,
           "amount": 263.7,
           "currency": "USD",
@@ -1861,19 +1822,6 @@
           "currency": "USD",
           "priceText": "US$ 108,09",
           "priceUYU": 4323.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Hard PC",
-          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
-          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-          "stock": true,
-          "amount": 108.48,
-          "currency": "USD",
-          "priceText": "US$ 108,48",
-          "priceUYU": 4339.2,
           "category": "Monitores",
           "catalogSeed": "monitor"
         },
@@ -2061,6 +2009,19 @@
         },
         {
           "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
           "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
           "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
@@ -2090,19 +2051,6 @@
           "name": "MOUSE LOGITECH M170 WS BLANCO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-blanco-21250/",
           "image": "assets/catalog/mouse-logitech-m170-ws-blanco-hard-pc-46bb8096e30f6dca.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS NEGRO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
           "stock": true,
           "amount": 10.03,
           "currency": "USD",
@@ -2243,9 +2191,9 @@
         },
         {
           "store": "Hard PC",
-          "name": "Gabinete Cougar Archon 2 Mesh Black",
-          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
-          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
+          "name": "Gabinete Cougar Archon 2 Mesh White",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
           "stock": true,
           "amount": 77.22,
           "currency": "USD",
@@ -2256,9 +2204,9 @@
         },
         {
           "store": "Hard PC",
-          "name": "Gabinete Cougar Archon 2 Mesh White",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/gabinetes/gabinete-cougar-archon-2-mesh-white-gca2mw/",
-          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-white-hard-pc-ccf6418bd62b085d.jpg",
+          "name": "Gabinete Cougar Archon 2 Mesh Black",
+          "url": "https://www.hardpc.com.uy/catalogo/gaming/gabinete/gabinete-cougar-archon-2-mesh-black-gca2mb/",
+          "image": "assets/catalog/gabinete-cougar-archon-2-mesh-black-hard-pc-b53eaf613b8333d1.jpg",
           "stock": true,
           "amount": 77.22,
           "currency": "USD",
@@ -2906,13 +2854,13 @@
       "name": "HDD Seagate Ironwolf Pro 24Tb 3.5 sata III",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.png",
+      "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 24Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.png",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-24tb-3-5-sata-iii-t-e72bc97a6eceea8a.webp",
           "stock": true,
           "amount": 1650,
           "currency": "USD",
@@ -3557,13 +3505,13 @@
       "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
+      "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
+          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
           "stock": true,
           "amount": 550,
           "currency": "USD",
@@ -3998,13 +3946,13 @@
       "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
+      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-wood-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
           "stock": true,
           "amount": 2950,
           "currency": "USD",
@@ -4325,27 +4273,6 @@
           "currency": "USD",
           "priceText": "US$ 108,09",
           "priceUYU": 4323.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        }
-      ]
-    },
-    {
-      "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-      "category": "Monitores",
-      "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-      "offers": [
-        {
-          "store": "Hard PC",
-          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
-          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-          "stock": true,
-          "amount": 108.48,
-          "currency": "USD",
-          "priceText": "US$ 108,48",
-          "priceUYU": 4339.2,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
@@ -5720,13 +5647,13 @@
       "name": "PROCESADOR INTEL I5 12400 (1700)",
       "category": "Procesadores",
       "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4061.jpg",
+      "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "PROCESADOR INTEL I5 12400 (1700)",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/procesador-intel-i5-12400-1700-17606/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_4061.jpg",
+          "image": "assets/catalog/procesador-intel-i5-12400-1700-hard-pc-6ece74e713236ecc.jpg",
           "stock": true,
           "amount": 263.7,
           "currency": "USD",
@@ -5822,27 +5749,6 @@
       ]
     },
     {
-      "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
-      "category": "Procesadores",
-      "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
-      "offers": [
-        {
-          "store": "Hard PC",
-          "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
-          "stock": true,
-          "amount": 540.27,
-          "currency": "USD",
-          "priceText": "US$ 540,27",
-          "priceUYU": 21610.8,
-          "category": "Procesadores",
-          "catalogSeed": "ryzen"
-        }
-      ]
-    },
-    {
       "name": "Equipo Intel Core I3 10105 Comet Lake – 16Gb – SSD",
       "category": "Procesadores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -5860,48 +5766,6 @@
           "priceUYU": 22000,
           "category": "Procesadores",
           "catalogSeed": "intel"
-        }
-      ]
-    },
-    {
-      "name": "Cpu Amd Ryzen 7 7800x3d Am5 Box S/fan",
-      "category": "Procesadores",
-      "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_42398.jpg",
-      "offers": [
-        {
-          "store": "Hard PC",
-          "name": "Cpu Amd Ryzen 7 7800x3d Am5 Box S/fan",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-7-7800x3d-am5-box-s-fan-car77800x3d/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_42398.jpg",
-          "stock": true,
-          "amount": 564.25,
-          "currency": "USD",
-          "priceText": "US$ 564,25",
-          "priceUYU": 22570,
-          "category": "Procesadores",
-          "catalogSeed": "ryzen"
-        }
-      ]
-    },
-    {
-      "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
-      "category": "Procesadores",
-      "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53960.jpg",
-      "offers": [
-        {
-          "store": "Hard PC",
-          "name": "Cpu Amd Ryzen 9 7900x Am5 Box S/fan",
-          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900x-am5-box-s/fan-car97900x/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53960.jpg",
-          "stock": true,
-          "amount": 591.09,
-          "currency": "USD",
-          "priceText": "US$ 591,09",
-          "priceUYU": 23643.600000000002,
-          "category": "Procesadores",
-          "catalogSeed": "ryzen"
         }
       ]
     },
