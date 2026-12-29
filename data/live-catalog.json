@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:28:54.238Z",
+  "generatedAt": "2026-12-29T07:07:51.347Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -248,7 +248,7 @@
           "store": "Thot Computacion",
           "name": "HDD Seagate SkyHawk Ai 12tb 3.5″",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-skyhawk-ai-12tb-3-5/",
-          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.jpg",
+          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.webp",
           "stock": true,
           "amount": 825,
           "currency": "USD",
@@ -261,7 +261,7 @@
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 28Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.png",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.webp",
           "stock": true,
           "amount": 1950,
           "currency": "USD",
@@ -352,7 +352,7 @@
           "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-wood-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
           "stock": true,
           "amount": 2950,
           "currency": "USD",
@@ -365,7 +365,7 @@
           "store": "Thot Computacion",
           "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
+          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
           "stock": true,
           "amount": 550,
           "currency": "USD",
@@ -402,6 +402,32 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "GPU Gigabyte GeForce RTX 5070 Ti Aorus Infinity 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5070-ti-aorus-infinity-16gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-ti-aorus-infin-a5f466bb82721886.png",
+          "stock": true,
+          "amount": 2149.99,
+          "currency": "USD",
+          "priceText": "US$ 2.149,99",
+          "priceUYU": 85999.59999999999,
+          "category": "Graficas",
+          "catalogSeed": "rtx"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte GeForce RTX 5070 Aorus Infinity 12Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5070-aorus-infinity-12gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-aorus-infinity-03259ea7ba69906e.png",
+          "stock": true,
+          "amount": 1490,
+          "currency": "USD",
+          "priceText": "US$ 1.490",
+          "priceUYU": 59600,
+          "category": "Graficas",
+          "catalogSeed": "rtx"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX 5090 Windforce OC 32Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5090-windforce-oc-32gb/",
           "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5090-windforce-oc-3-a46d2e02ecc491e0.jpg",
@@ -410,32 +436,6 @@
           "currency": "USD",
           "priceText": "US$ 7.899",
           "priceUYU": 315960,
-          "category": "Graficas",
-          "catalogSeed": "rtx"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Gigabyte GeForce RTX 5070 Gaming OC 12GB",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5070-gaming-oc-12gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-gaming-oc-12gb-6c2cd4fe4cc44a4e.jpg",
-          "stock": true,
-          "amount": 1350,
-          "currency": "USD",
-          "priceText": "US$ 1.350",
-          "priceUYU": 54000,
-          "category": "Graficas",
-          "catalogSeed": "rtx"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Gigabyte GeForce RTX 5080 Windforce OC SFF 16GB",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-windforce-oc-sff-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-windforce-oc-s-71c0a61898b4ccd9.png",
-          "stock": true,
-          "amount": 2800,
-          "currency": "USD",
-          "priceText": "US$ 2.800",
-          "priceUYU": 112000,
           "category": "Graficas",
           "catalogSeed": "rtx"
         },
@@ -458,10 +458,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-xt-gaming-oc-ice-16gb/",
           "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-xt-gaming-oc-ice--e1780aabdb17fcac.png",
           "stock": true,
-          "amount": 1525,
+          "amount": 1550,
           "currency": "USD",
-          "priceText": "US$ 1.525",
-          "priceUYU": 61000,
+          "priceText": "US$ 1.550",
+          "priceUYU": 62000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         },
@@ -471,10 +471,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9060-xt-gaming-oc-ice-16gb/",
           "image": "assets/catalog/gpu-gigabyte-radeon-rx9060-xt-gaming-oc-ice--1ac5d5eb4bdfc39e.png",
           "stock": true,
-          "amount": 975,
+          "amount": 1000,
           "currency": "USD",
-          "priceText": "US$ 975",
-          "priceUYU": 39000,
+          "priceText": "US$ 1.000",
+          "priceUYU": 40000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         },
@@ -497,10 +497,23 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-asus-prime-radeon-rx9070-gre-oc-12gb/",
           "image": "assets/catalog/gpu-asus-prime-radeon-rx9070-gre-oc-12gb-tho-b298144ade11997b.jpg",
           "stock": true,
-          "amount": 1049.99,
+          "amount": 1100,
           "currency": "USD",
-          "priceText": "US$ 1.049,99",
-          "priceUYU": 41999.6,
+          "priceText": "US$ 1.100",
+          "priceUYU": 44000,
+          "category": "Graficas",
+          "catalogSeed": "radeon"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-gaming-16gb/",
+          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
+          "stock": true,
+          "amount": 1350,
+          "currency": "USD",
+          "priceText": "US$ 1.350",
+          "priceUYU": 54000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         },
@@ -510,10 +523,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-white/",
           "image": "assets/catalog/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-w-0aa9fcf157da8b81.jpg",
           "stock": true,
-          "amount": 675,
+          "amount": 725,
           "currency": "USD",
-          "priceText": "US$ 675",
-          "priceUYU": 27000,
+          "priceText": "US$ 725",
+          "priceUYU": 29000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         },
@@ -523,23 +536,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-asrock-radeon-rx9060-xt-challenger-oc-16gb-2/",
           "image": "assets/catalog/gpu-asrock-radeon-rx9060-xt-challenger-oc-16-9de022f8ce8e5d08.webp",
           "stock": true,
-          "amount": 950,
+          "amount": 975,
           "currency": "USD",
-          "priceText": "US$ 950",
-          "priceUYU": 38000,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "BIOSTAR Radeon RX560 4gb gddr5",
-          "url": "https://thotcomputacion.com.uy/producto/biostar-radeon-rx560-4gb-gddr5/",
-          "image": "assets/catalog/biostar-radeon-rx560-4gb-gddr5-thot-computac-5c9a7fd41af76402.jpg",
-          "stock": true,
-          "amount": 190,
-          "currency": "USD",
-          "priceText": "US$ 190",
-          "priceUYU": 7600,
+          "priceText": "US$ 975",
+          "priceUYU": 39000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         },
@@ -766,6 +766,19 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "Monitor Gigabyte GS27QA 27″ IPS 180hz QHD",
+          "url": "https://thotcomputacion.com.uy/producto/monitor-gigabyte-gs27qa-27-ips-180hz-qhd/",
+          "image": "assets/catalog/monitor-gigabyte-gs27qa-27-ips-180hz-qhd-tho-1d49b0951b3468e7.jpg",
+          "stock": true,
+          "amount": 228.99,
+          "currency": "USD",
+          "priceText": "US$ 228,99",
+          "priceUYU": 9159.6,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Monitor Gigabyte MO34WQC2 OLED 34″ 3440×1440 240Hz",
           "url": "https://thotcomputacion.com.uy/producto/monitor-aorus-mo34wqc2-qd-oled-34-240hz-2560-x-1440qhd/",
           "image": "assets/catalog/monitor-gigabyte-mo34wqc2-oled-34-3440-1440--dbe76e85d005d79c.png",
@@ -839,19 +852,6 @@
           "currency": "USD",
           "priceText": "US$ 474,99",
           "priceUYU": 18999.6,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Monitor ASUS TUF VG279QML5A-J 240 Hz 0,3 ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-tuf-vg279qml5a-j-240-hz-03-ms/",
-          "image": "assets/catalog/monitor-asus-tuf-vg279qml5a-j-240-hz-0-3-ms--10f393794885b0e3.jpg",
-          "stock": true,
-          "amount": 198.99,
-          "currency": "USD",
-          "priceText": "US$ 198,99",
-          "priceUYU": 7959.6,
           "category": "Monitores",
           "catalogSeed": "monitor"
         },
@@ -1273,6 +1273,32 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "Memoria Adata XPG Novakey RGB 16Gb DDR5 6000Mhz Black",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-novakey-rgb-16gb-ddr5-6000mhz-black/",
+          "image": "assets/catalog/memoria-adata-xpg-novakey-rgb-16gb-ddr5-6000-e3d1b07d71c41530.jpg",
+          "stock": true,
+          "amount": 460,
+          "currency": "USD",
+          "priceText": "US$ 460",
+          "priceUYU": 18400,
+          "category": "Memorias",
+          "catalogSeed": "memoria ram"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "Memoria Adata XPG Lancer Blade RGB 16Gb DDR5 6000Mhz Black",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-blade-rgb-16gb-ddr5-6000mhz-black/",
+          "image": "assets/catalog/memoria-adata-xpg-lancer-blade-rgb-16gb-ddr5-7dc5e7768c412fff.jpg",
+          "stock": true,
+          "amount": 450,
+          "currency": "USD",
+          "priceText": "US$ 450",
+          "priceUYU": 18000,
+          "category": "Memorias",
+          "catalogSeed": "memoria ram"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Memoria Patriot 8GB DDR3 1600mhz",
           "url": "https://thotcomputacion.com.uy/producto/memoria-patriot-8gb-ddr3-1600mhz-2/",
           "image": "assets/catalog/memoria-patriot-8gb-ddr3-1600mhz-thot-comput-c50d82b8446e21e9.jpg",
@@ -1312,19 +1338,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "Memoria Adata XPG Lancer 16Gb DDR5 5600Mhz BK",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-bk/",
-          "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-b-cdcd3607695dede1.jpg",
-          "stock": true,
-          "amount": 345,
-          "currency": "USD",
-          "priceText": "US$ 345",
-          "priceUYU": 13800,
-          "category": "Memorias",
-          "catalogSeed": "memoria ram"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Memoria Kingston KVR 32gb DDR5 5600Mhz",
           "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr-32gb-ddr5-5600mhz/",
           "image": "assets/catalog/memoria-kingston-kvr-32gb-ddr5-5600mhz-thot--9a08a55687c99264.jpg",
@@ -1338,6 +1351,19 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "Memoria Adata XPG Lancer 16Gb DDR5 5600Mhz WH",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-wh/",
+          "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-w-e13d0877a952c330.jpg",
+          "stock": true,
+          "amount": 375,
+          "currency": "USD",
+          "priceText": "US$ 375",
+          "priceUYU": 15000,
+          "category": "Memorias",
+          "catalogSeed": "memoria ram"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Memoria Kingston KVR56U46BS6 8Gb DDR5 5600Mhz",
           "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr56u46bs6-8gb-ddr5-5600mhz/",
           "image": "assets/catalog/memoria-kingston-kvr56u46bs6-8gb-ddr5-5600mh-1d771294d654549c.jpg",
@@ -1346,32 +1372,6 @@
           "currency": "USD",
           "priceText": "US$ 180",
           "priceUYU": 7200,
-          "category": "Memorias",
-          "catalogSeed": "memoria ram"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr-16gb-ddr5-5600mhz/",
-          "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
-          "stock": true,
-          "amount": 349.99,
-          "currency": "USD",
-          "priceText": "US$ 349,99",
-          "priceUYU": 13999.6,
-          "category": "Memorias",
-          "catalogSeed": "memoria ram"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Memoria Adata XPG Lancer 16Gb DDR5 6000Mhz BK",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-16gb-ddr5-6000mhz-bk/",
-          "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-6000mhz-b-252b1c02372f95b0.jpg",
-          "stock": true,
-          "amount": 445,
-          "currency": "USD",
-          "priceText": "US$ 445",
-          "priceUYU": 17800,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         },
@@ -2022,32 +2022,6 @@
         },
         {
           "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS NEGRO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
           "name": "MOUSE LOGITECH M170 WS ROSA",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-rosa-19595/",
           "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
@@ -2064,6 +2038,32 @@
           "name": "MOUSE LOGITECH M170 WS BLANCO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-blanco-21250/",
           "image": "assets/catalog/mouse-logitech-m170-ws-blanco-hard-pc-46bb8096e30f6dca.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
           "stock": true,
           "amount": 10.03,
           "currency": "USD",
@@ -2762,13 +2762,13 @@
       "name": "HDD Seagate SkyHawk Ai 12tb 3.5″",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.jpg",
+      "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "HDD Seagate SkyHawk Ai 12tb 3.5″",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-skyhawk-ai-12tb-3-5/",
-          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.jpg",
+          "image": "assets/catalog/hdd-seagate-skyhawk-ai-12tb-3-5-thot-computa-696f543b6a9a5aa5.webp",
           "stock": true,
           "amount": 825,
           "currency": "USD",
@@ -2888,13 +2888,13 @@
       "name": "HDD Seagate Ironwolf Pro 28Tb 3.5 sata III",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.png",
+      "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "HDD Seagate Ironwolf Pro 28Tb 3.5 sata III",
           "url": "https://thotcomputacion.com.uy/producto/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii/",
-          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.png",
+          "image": "assets/catalog/hdd-seagate-ironwolf-pro-28tb-3-5-sata-iii-t-d7d1eefcbe90b82b.webp",
           "stock": true,
           "amount": 1950,
           "currency": "USD",
@@ -3452,27 +3452,6 @@
       ]
     },
     {
-      "name": "BIOSTAR Radeon RX560 4gb gddr5",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/biostar-radeon-rx560-4gb-gddr5-thot-computac-5c9a7fd41af76402.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "BIOSTAR Radeon RX560 4gb gddr5",
-          "url": "https://thotcomputacion.com.uy/producto/biostar-radeon-rx560-4gb-gddr5/",
-          "image": "assets/catalog/biostar-radeon-rx560-4gb-gddr5-thot-computac-5c9a7fd41af76402.jpg",
-          "stock": true,
-          "amount": 190,
-          "currency": "USD",
-          "priceText": "US$ 190",
-          "priceUYU": 7600,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        }
-      ]
-    },
-    {
       "name": "GPU Inno3d GeForce RTX 3050 8GB Twin X2",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3539,13 +3518,13 @@
       "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
+      "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "GPU PALIT GeForce RTX 5050 Dual OC 8GB",
           "url": "https://thotcomputacion.com.uy/producto/gpu-palit-geforce-rtx-5050-dual-oc-8gb/",
-          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.jpg",
+          "image": "assets/catalog/gpu-palit-geforce-rtx-5050-dual-oc-8gb-thot--98792e4d9ca43431.webp",
           "stock": true,
           "amount": 550,
           "currency": "USD",
@@ -3578,27 +3557,6 @@
       ]
     },
     {
-      "name": "GPU XFX Radeon RX9060 XT Swift Dual OC 8Gb White",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-w-0aa9fcf157da8b81.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU XFX Radeon RX9060 XT Swift Dual OC 8Gb White",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-white/",
-          "image": "assets/catalog/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-w-0aa9fcf157da8b81.jpg",
-          "stock": true,
-          "amount": 675,
-          "currency": "USD",
-          "priceText": "US$ 675",
-          "priceUYU": 27000,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        }
-      ]
-    },
-    {
       "name": "Equipo Intel Core I3 10100f Gamer – 16Gb – SSD – Radeon RX550 4Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3616,6 +3574,27 @@
           "priceUYU": 28000,
           "category": "Graficas",
           "catalogSeed": "intel"
+        }
+      ]
+    },
+    {
+      "name": "GPU XFX Radeon RX9060 XT Swift Dual OC 8Gb White",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-w-0aa9fcf157da8b81.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU XFX Radeon RX9060 XT Swift Dual OC 8Gb White",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-white/",
+          "image": "assets/catalog/gpu-xfx-radeon-rx9060-xt-swift-dual-oc-8gb-w-0aa9fcf157da8b81.jpg",
+          "stock": true,
+          "amount": 725,
+          "currency": "USD",
+          "priceText": "US$ 725",
+          "priceUYU": 29000,
+          "category": "Graficas",
+          "catalogSeed": "radeon"
         }
       ]
     },
@@ -3725,27 +3704,6 @@
       ]
     },
     {
-      "name": "GPU ASRock Radeon RX9060 XT Challenger OC 16Gb",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-asrock-radeon-rx9060-xt-challenger-oc-16-9de022f8ce8e5d08.webp",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU ASRock Radeon RX9060 XT Challenger OC 16Gb",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-asrock-radeon-rx9060-xt-challenger-oc-16gb-2/",
-          "image": "assets/catalog/gpu-asrock-radeon-rx9060-xt-challenger-oc-16-9de022f8ce8e5d08.webp",
-          "stock": true,
-          "amount": 950,
-          "currency": "USD",
-          "priceText": "US$ 950",
-          "priceUYU": 38000,
-          "category": "Graficas",
-          "catalogSeed": "radeon"
-        }
-      ]
-    },
-    {
       "name": "Equipo AMD Ryzen 5 5500 Pro Gamer – SSD – 16Gb – Radeon RX5600 6Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3788,6 +3746,27 @@
       ]
     },
     {
+      "name": "GPU ASRock Radeon RX9060 XT Challenger OC 16Gb",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-asrock-radeon-rx9060-xt-challenger-oc-16-9de022f8ce8e5d08.webp",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU ASRock Radeon RX9060 XT Challenger OC 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-asrock-radeon-rx9060-xt-challenger-oc-16gb-2/",
+          "image": "assets/catalog/gpu-asrock-radeon-rx9060-xt-challenger-oc-16-9de022f8ce8e5d08.webp",
+          "stock": true,
+          "amount": 975,
+          "currency": "USD",
+          "priceText": "US$ 975",
+          "priceUYU": 39000,
+          "category": "Graficas",
+          "catalogSeed": "radeon"
+        }
+      ]
+    },
+    {
       "name": "GPU Gigabyte Radeon RX9060 XT Gaming OC ICE 16Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -3799,10 +3778,10 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9060-xt-gaming-oc-ice-16gb/",
           "image": "assets/catalog/gpu-gigabyte-radeon-rx9060-xt-gaming-oc-ice--1ac5d5eb4bdfc39e.png",
           "stock": true,
-          "amount": 975,
+          "amount": 1000,
           "currency": "USD",
-          "priceText": "US$ 975",
-          "priceUYU": 39000,
+          "priceText": "US$ 1.000",
+          "priceUYU": 40000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         }
@@ -3841,31 +3820,52 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-asus-prime-radeon-rx9070-gre-oc-12gb/",
           "image": "assets/catalog/gpu-asus-prime-radeon-rx9070-gre-oc-12gb-tho-b298144ade11997b.jpg",
           "stock": true,
-          "amount": 1049.99,
+          "amount": 1100,
           "currency": "USD",
-          "priceText": "US$ 1.049,99",
-          "priceUYU": 41999.6,
+          "priceText": "US$ 1.100",
+          "priceUYU": 44000,
           "category": "Graficas",
           "catalogSeed": "radeon"
         }
       ]
     },
     {
-      "name": "GPU Gigabyte GeForce RTX 5070 Gaming OC 12GB",
+      "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-gaming-oc-12gb-6c2cd4fe4cc44a4e.jpg",
+      "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "GPU Gigabyte GeForce RTX 5070 Gaming OC 12GB",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5070-gaming-oc-12gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-gaming-oc-12gb-6c2cd4fe4cc44a4e.jpg",
+          "name": "GPU Gigabyte Radeon RX9070 Gaming 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-gaming-16gb/",
+          "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-gaming-16gb-thot--22683db50c4cedc5.png",
           "stock": true,
           "amount": 1350,
           "currency": "USD",
           "priceText": "US$ 1.350",
           "priceUYU": 54000,
+          "category": "Graficas",
+          "catalogSeed": "radeon"
+        }
+      ]
+    },
+    {
+      "name": "GPU Gigabyte GeForce RTX 5070 Aorus Infinity 12Gb",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-aorus-infinity-03259ea7ba69906e.png",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte GeForce RTX 5070 Aorus Infinity 12Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5070-aorus-infinity-12gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-aorus-infinity-03259ea7ba69906e.png",
+          "stock": true,
+          "amount": 1490,
+          "currency": "USD",
+          "priceText": "US$ 1.490",
+          "priceUYU": 59600,
           "category": "Graficas",
           "catalogSeed": "rtx"
         }
@@ -3883,12 +3883,33 @@
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-radeon-rx9070-xt-gaming-oc-ice-16gb/",
           "image": "assets/catalog/gpu-gigabyte-radeon-rx9070-xt-gaming-oc-ice--e1780aabdb17fcac.png",
           "stock": true,
-          "amount": 1525,
+          "amount": 1550,
           "currency": "USD",
-          "priceText": "US$ 1.525",
-          "priceUYU": 61000,
+          "priceText": "US$ 1.550",
+          "priceUYU": 62000,
           "category": "Graficas",
           "catalogSeed": "radeon"
+        }
+      ]
+    },
+    {
+      "name": "GPU Gigabyte GeForce RTX 5070 Ti Aorus Infinity 16Gb",
+      "category": "Graficas",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-ti-aorus-infin-a5f466bb82721886.png",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "GPU Gigabyte GeForce RTX 5070 Ti Aorus Infinity 16Gb",
+          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5070-ti-aorus-infinity-16gb/",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5070-ti-aorus-infin-a5f466bb82721886.png",
+          "stock": true,
+          "amount": 2149.99,
+          "currency": "USD",
+          "priceText": "US$ 2.149,99",
+          "priceUYU": 85999.59999999999,
+          "category": "Graficas",
+          "catalogSeed": "rtx"
         }
       ]
     },
@@ -3935,37 +3956,16 @@
       ]
     },
     {
-      "name": "GPU Gigabyte GeForce RTX 5080 Windforce OC SFF 16GB",
-      "category": "Graficas",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-windforce-oc-s-71c0a61898b4ccd9.png",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "GPU Gigabyte GeForce RTX 5080 Windforce OC SFF 16GB",
-          "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-windforce-oc-sff-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-windforce-oc-s-71c0a61898b4ccd9.png",
-          "stock": true,
-          "amount": 2800,
-          "currency": "USD",
-          "priceText": "US$ 2.800",
-          "priceUYU": 112000,
-          "category": "Graficas",
-          "catalogSeed": "rtx"
-        }
-      ]
-    },
-    {
       "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
       "category": "Graficas",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
+      "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "GPU Gigabyte GeForce RTX 5080 Aorus Infinity WOOD 16Gb",
           "url": "https://thotcomputacion.com.uy/producto/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-wood-16gb/",
-          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.png",
+          "image": "assets/catalog/gpu-gigabyte-geforce-rtx-5080-aorus-infinity-d2bdbd14ed5fcf30.webp",
           "stock": true,
           "amount": 2950,
           "currency": "USD",
@@ -4082,63 +4082,63 @@
       ]
     },
     {
-      "name": "Memoria Adata XPG Lancer 16Gb DDR5 5600Mhz BK",
+      "name": "Memoria Adata XPG Lancer 16Gb DDR5 5600Mhz WH",
       "category": "Memorias",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-b-cdcd3607695dede1.jpg",
+      "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-w-e13d0877a952c330.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Memoria Adata XPG Lancer 16Gb DDR5 5600Mhz BK",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-bk/",
-          "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-b-cdcd3607695dede1.jpg",
+          "name": "Memoria Adata XPG Lancer 16Gb DDR5 5600Mhz WH",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-wh/",
+          "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-5600mhz-w-e13d0877a952c330.jpg",
           "stock": true,
-          "amount": 345,
+          "amount": 375,
           "currency": "USD",
-          "priceText": "US$ 345",
-          "priceUYU": 13800,
+          "priceText": "US$ 375",
+          "priceUYU": 15000,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         }
       ]
     },
     {
-      "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
+      "name": "Memoria Adata XPG Lancer Blade RGB 16Gb DDR5 6000Mhz Black",
       "category": "Memorias",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+      "image": "assets/catalog/memoria-adata-xpg-lancer-blade-rgb-16gb-ddr5-7dc5e7768c412fff.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Memoria Kingston KVR 16gb DDR5 5600Mhz",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-kingston-kvr-16gb-ddr5-5600mhz/",
-          "image": "assets/catalog/memoria-kingston-kvr-16gb-ddr5-5600mhz-thot--a31e8287f95fece9.jpg",
+          "name": "Memoria Adata XPG Lancer Blade RGB 16Gb DDR5 6000Mhz Black",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-blade-rgb-16gb-ddr5-6000mhz-black/",
+          "image": "assets/catalog/memoria-adata-xpg-lancer-blade-rgb-16gb-ddr5-7dc5e7768c412fff.jpg",
           "stock": true,
-          "amount": 349.99,
+          "amount": 450,
           "currency": "USD",
-          "priceText": "US$ 349,99",
-          "priceUYU": 13999.6,
+          "priceText": "US$ 450",
+          "priceUYU": 18000,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         }
       ]
     },
     {
-      "name": "Memoria Adata XPG Lancer 16Gb DDR5 6000Mhz BK",
+      "name": "Memoria Adata XPG Novakey RGB 16Gb DDR5 6000Mhz Black",
       "category": "Memorias",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-6000mhz-b-252b1c02372f95b0.jpg",
+      "image": "assets/catalog/memoria-adata-xpg-novakey-rgb-16gb-ddr5-6000-e3d1b07d71c41530.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Memoria Adata XPG Lancer 16Gb DDR5 6000Mhz BK",
-          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-lancer-16gb-ddr5-6000mhz-bk/",
-          "image": "assets/catalog/memoria-adata-xpg-lancer-16gb-ddr5-6000mhz-b-252b1c02372f95b0.jpg",
+          "name": "Memoria Adata XPG Novakey RGB 16Gb DDR5 6000Mhz Black",
+          "url": "https://thotcomputacion.com.uy/producto/memoria-adata-xpg-novakey-rgb-16gb-ddr5-6000mhz-black/",
+          "image": "assets/catalog/memoria-adata-xpg-novakey-rgb-16gb-ddr5-6000-e3d1b07d71c41530.jpg",
           "stock": true,
-          "amount": 445,
+          "amount": 460,
           "currency": "USD",
-          "priceText": "US$ 445",
-          "priceUYU": 17800,
+          "priceText": "US$ 460",
+          "priceUYU": 18400,
           "category": "Memorias",
           "catalogSeed": "memoria ram"
         }
@@ -4376,21 +4376,21 @@
       ]
     },
     {
-      "name": "Monitor ASUS TUF VG279QML5A-J 240 Hz 0,3 ms",
+      "name": "Monitor Gigabyte GS27QA 27″ IPS 180hz QHD",
       "category": "Monitores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-asus-tuf-vg279qml5a-j-240-hz-0-3-ms--10f393794885b0e3.jpg",
+      "image": "assets/catalog/monitor-gigabyte-gs27qa-27-ips-180hz-qhd-tho-1d49b0951b3468e7.jpg",
       "offers": [
         {
           "store": "Thot Computacion",
-          "name": "Monitor ASUS TUF VG279QML5A-J 240 Hz 0,3 ms",
-          "url": "https://thotcomputacion.com.uy/producto/monitor-asus-tuf-vg279qml5a-j-240-hz-03-ms/",
-          "image": "assets/catalog/monitor-asus-tuf-vg279qml5a-j-240-hz-0-3-ms--10f393794885b0e3.jpg",
+          "name": "Monitor Gigabyte GS27QA 27″ IPS 180hz QHD",
+          "url": "https://thotcomputacion.com.uy/producto/monitor-gigabyte-gs27qa-27-ips-180hz-qhd/",
+          "image": "assets/catalog/monitor-gigabyte-gs27qa-27-ips-180hz-qhd-tho-1d49b0951b3468e7.jpg",
           "stock": true,
-          "amount": 198.99,
+          "amount": 228.99,
           "currency": "USD",
-          "priceText": "US$ 198,99",
-          "priceUYU": 7959.6,
+          "priceText": "US$ 228,99",
+          "priceUYU": 9159.6,
           "category": "Monitores",
           "catalogSeed": "monitor"
         }
