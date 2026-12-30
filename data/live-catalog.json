@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:58:24.167Z",
+  "generatedAt": "2026-12-30T06:28:32.405Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -1104,6 +1104,19 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "Teclado Logitech G Pro X2 Rapid TKL RGB Black",
+          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g-pro-x2-rapid-tkl-rgb-black/",
+          "image": "assets/catalog/teclado-logitech-g-pro-x2-rapid-tkl-rgb-blac-2d3c5b1c5f3801a7.jpg",
+          "stock": true,
+          "amount": 259.99,
+          "currency": "USD",
+          "priceText": "US$ 259,99",
+          "priceUYU": 10399.6,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Teclado Redragon Fizz Gris/Blanco Mecánico Switch Red",
           "url": "https://thotcomputacion.com.uy/producto/teclado-redragon-fizz-gris-blanco-mecanico-switch-red/",
           "image": "assets/catalog/teclado-redragon-fizz-gris-blanco-mecanico-s-92cacd2f644a1c22.jpg",
@@ -1156,19 +1169,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "Teclado Redragon Ucal K673WB Blanco/Negro RGB Cableado",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-redragon-ucal-k673wb-blanco-negro-rgb-cableado/",
-          "image": "assets/catalog/teclado-redragon-ucal-k673wb-blanco-negro-rg-77b9f7f431c9f471.jpg",
-          "stock": true,
-          "amount": 40,
-          "currency": "USD",
-          "priceText": "US$ 40",
-          "priceUYU": 1600,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Mouse Redragon Impact M908 RGB",
           "url": "https://thotcomputacion.com.uy/producto/mouse-redragon-impact-m908-rgb/",
           "image": "assets/catalog/mouse-redragon-impact-m908-rgb-thot-computac-40a32b638c1dcf7b.webp",
@@ -1210,7 +1210,7 @@
           "store": "Thot Computacion",
           "name": "Mouse Pad Redragon Flick M",
           "url": "https://thotcomputacion.com.uy/producto/mouse-pad-redragon-flick-m/",
-          "image": "assets/catalog/mouse-pad-redragon-flick-m-thot-computacion-2a97e2321655be16.jpg",
+          "image": "assets/catalog/mouse-pad-redragon-flick-m-thot-computacion-2a97e2321655be16.webp",
           "stock": true,
           "amount": 9,
           "currency": "USD",
@@ -1658,6 +1658,19 @@
         },
         {
           "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 7 7700x Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-7-7700x-am5-box-s-fan-car77700x/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53939.jpg",
+          "stock": true,
+          "amount": 532.42,
+          "currency": "USD",
+          "priceText": "US$ 532,42",
+          "priceUYU": 21296.8,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
           "name": "Notebook Chuwi Ryzen 5 3.5Ghz, 8GB, 256GB, 15.6\" FHD, Español",
           "url": "https://www.hardpc.com.uy/catalogo/computadoras/notebooks/notebook-chuwi-ryzen-5-35ghz-8gb-256gb-156-fhd-espanol-not3505/",
           "image": "assets/catalog/notebook-chuwi-ryzen-5-3-5ghz-8gb-256gb-15-6-a8b28912300b7bf2.jpg",
@@ -1667,6 +1680,19 @@
           "priceText": "US$ 560,97",
           "priceUYU": 22438.800000000003,
           "category": "Notebooks",
+          "catalogSeed": "ryzen"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
+          "stock": true,
+          "amount": 575.53,
+          "currency": "USD",
+          "priceText": "US$ 575,53",
+          "priceUYU": 23021.199999999997,
+          "category": "Procesadores",
           "catalogSeed": "ryzen"
         },
         {
@@ -1738,7 +1764,7 @@
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
+          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
@@ -1809,19 +1835,6 @@
           "currency": "USD",
           "priceText": "US$ 106,48",
           "priceUYU": 4259.2,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Hard PC",
-          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
-          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-          "stock": true,
-          "amount": 108.48,
-          "currency": "USD",
-          "priceText": "US$ 108,48",
-          "priceUYU": 4339.2,
           "category": "Monitores",
           "catalogSeed": "monitor"
         },
@@ -2022,19 +2035,6 @@
         },
         {
           "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
           "name": "MOUSE LOGITECH M170 WS ROSA",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-rosa-19595/",
           "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
@@ -2064,6 +2064,19 @@
           "name": "MOUSE LOGITECH M170 WS NEGRO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
           "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
           "stock": true,
           "amount": 10.03,
           "currency": "USD",
@@ -4250,27 +4263,6 @@
       ]
     },
     {
-      "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-      "category": "Monitores",
-      "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-      "offers": [
-        {
-          "store": "Hard PC",
-          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
-          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-          "stock": true,
-          "amount": 108.48,
-          "currency": "USD",
-          "priceText": "US$ 108,48",
-          "priceUYU": 4339.2,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        }
-      ]
-    },
-    {
       "name": "Monitor Samsung Essential G3 24″ 144Hz FHD",
       "category": "Monitores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -4904,13 +4896,13 @@
       "name": "Mouse Pad Redragon Flick M",
       "category": "Perifericos",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/mouse-pad-redragon-flick-m-thot-computacion-2a97e2321655be16.jpg",
+      "image": "assets/catalog/mouse-pad-redragon-flick-m-thot-computacion-2a97e2321655be16.webp",
       "offers": [
         {
           "store": "Thot Computacion",
           "name": "Mouse Pad Redragon Flick M",
           "url": "https://thotcomputacion.com.uy/producto/mouse-pad-redragon-flick-m/",
-          "image": "assets/catalog/mouse-pad-redragon-flick-m-thot-computacion-2a97e2321655be16.jpg",
+          "image": "assets/catalog/mouse-pad-redragon-flick-m-thot-computacion-2a97e2321655be16.webp",
           "stock": true,
           "amount": 9,
           "currency": "USD",
@@ -5300,27 +5292,6 @@
       ]
     },
     {
-      "name": "Teclado Redragon Ucal K673WB Blanco/Negro RGB Cableado",
-      "category": "Perifericos",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/teclado-redragon-ucal-k673wb-blanco-negro-rg-77b9f7f431c9f471.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Teclado Redragon Ucal K673WB Blanco/Negro RGB Cableado",
-          "url": "https://thotcomputacion.com.uy/producto/teclado-redragon-ucal-k673wb-blanco-negro-rgb-cableado/",
-          "image": "assets/catalog/teclado-redragon-ucal-k673wb-blanco-negro-rg-77b9f7f431c9f471.jpg",
-          "stock": true,
-          "amount": 40,
-          "currency": "USD",
-          "priceText": "US$ 40",
-          "priceUYU": 1600,
-          "category": "Perifericos",
-          "catalogSeed": "teclado"
-        }
-      ]
-    },
-    {
       "name": "Teclado Redragon Eisa K686 Negro RGB Cableado",
       "category": "Perifericos",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -5531,6 +5502,27 @@
       ]
     },
     {
+      "name": "Teclado Logitech G Pro X2 Rapid TKL RGB Black",
+      "category": "Perifericos",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/teclado-logitech-g-pro-x2-rapid-tkl-rgb-blac-2d3c5b1c5f3801a7.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Teclado Logitech G Pro X2 Rapid TKL RGB Black",
+          "url": "https://thotcomputacion.com.uy/producto/teclado-logitech-g-pro-x2-rapid-tkl-rgb-black/",
+          "image": "assets/catalog/teclado-logitech-g-pro-x2-rapid-tkl-rgb-blac-2d3c5b1c5f3801a7.jpg",
+          "stock": true,
+          "amount": 259.99,
+          "currency": "USD",
+          "priceText": "US$ 259,99",
+          "priceUYU": 10399.6,
+          "category": "Perifericos",
+          "catalogSeed": "teclado"
+        }
+      ]
+    },
+    {
       "name": "MOTHERBOARD ASROCK J4005M (INCLUYE PROCESADOR J4005M)",
       "category": "Procesadores",
       "specs": "Hard PC - Disponible - Catalogo conectado",
@@ -5681,13 +5673,13 @@
       "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
       "category": "Procesadores",
       "specs": "Hard PC - Sin stock - Catalogo conectado",
-      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
+      "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
+          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
@@ -5762,6 +5754,27 @@
       ]
     },
     {
+      "name": "Cpu Amd Ryzen 7 7700x Am5 Box S/fan",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53939.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 7 7700x Am5 Box S/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-7-7700x-am5-box-s-fan-car77700x/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_53939.jpg",
+          "stock": true,
+          "amount": 532.42,
+          "currency": "USD",
+          "priceText": "US$ 532,42",
+          "priceUYU": 21296.8,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
+        }
+      ]
+    },
+    {
       "name": "Equipo Intel Core I3 10105 Comet Lake – 16Gb – SSD",
       "category": "Procesadores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -5779,6 +5792,27 @@
           "priceUYU": 22000,
           "category": "Procesadores",
           "catalogSeed": "intel"
+        }
+      ]
+    },
+    {
+      "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
+      "category": "Procesadores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Cpu Amd Ryzen 9 7900 Am5 Box Sin/fan",
+          "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/cpu-amd-ryzen-9-7900-am5-box-sin/fan-0108r97900/",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_73086.jpg",
+          "stock": true,
+          "amount": 575.53,
+          "currency": "USD",
+          "priceText": "US$ 575,53",
+          "priceUYU": 23021.199999999997,
+          "category": "Procesadores",
+          "catalogSeed": "ryzen"
         }
       ]
     },
