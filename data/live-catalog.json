@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:28:32.405Z",
+  "generatedAt": "2026-12-30T19:32:33.778Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -64,19 +64,6 @@
         },
         {
           "store": "Thot Computacion",
-          "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
-          "url": "https://thotcomputacion.com.uy/producto/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-4-0/",
-          "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
-          "stock": true,
-          "amount": 400,
-          "currency": "USD",
-          "priceText": "US$ 400",
-          "priceUYU": 16000,
-          "category": "Almacenamiento",
-          "catalogSeed": "ssd"
-        },
-        {
-          "store": "Thot Computacion",
           "name": "Hiksemi Wave SSD 960Gb",
           "url": "https://thotcomputacion.com.uy/producto/hiksemi-wave-ssd-1024gb/",
           "image": "assets/catalog/hiksemi-wave-ssd-960gb-thot-computacion-f6338cf5b1bc0d54.jpg",
@@ -124,6 +111,19 @@
           "currency": "USD",
           "priceText": "US$ 215",
           "priceUYU": 8600,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        },
+        {
+          "store": "Thot Computacion",
+          "name": "SSD MSI Spatium S270 480GB 2.5»",
+          "url": "https://thotcomputacion.com.uy/producto/ssd-msi-spatium-s270-480gb-2-5/",
+          "image": "assets/catalog/ssd-msi-spatium-s270-480gb-2-5-thot-computac-19f7bd770818757b.png",
+          "stock": true,
+          "amount": 90,
+          "currency": "USD",
+          "priceText": "US$ 90",
+          "priceUYU": 3600,
           "category": "Almacenamiento",
           "catalogSeed": "ssd"
         },
@@ -1764,7 +1764,7 @@
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
@@ -1835,6 +1835,19 @@
           "currency": "USD",
           "priceText": "US$ 106,48",
           "priceUYU": 4259.2,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        },
+        {
+          "store": "Hard PC",
+          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
+          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
+          "stock": true,
+          "amount": 108.48,
+          "currency": "USD",
+          "priceText": "US$ 108,48",
+          "priceUYU": 4339.2,
           "category": "Monitores",
           "catalogSeed": "monitor"
         },
@@ -2035,6 +2048,19 @@
         },
         {
           "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
           "name": "MOUSE LOGITECH M170 WS ROSA",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-rosa-19595/",
           "image": "assets/catalog/mouse-logitech-m170-ws-rosa-hard-pc-abbb8f164091654c.jpg",
@@ -2064,19 +2090,6 @@
           "name": "MOUSE LOGITECH M170 WS NEGRO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
           "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
           "stock": true,
           "amount": 10.03,
           "currency": "USD",
@@ -2394,6 +2407,27 @@
       ]
     },
     {
+      "name": "SSD MSI Spatium S270 480GB 2.5»",
+      "category": "Almacenamiento",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/ssd-msi-spatium-s270-480gb-2-5-thot-computac-19f7bd770818757b.png",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "SSD MSI Spatium S270 480GB 2.5»",
+          "url": "https://thotcomputacion.com.uy/producto/ssd-msi-spatium-s270-480gb-2-5/",
+          "image": "assets/catalog/ssd-msi-spatium-s270-480gb-2-5-thot-computac-19f7bd770818757b.png",
+          "stock": true,
+          "amount": 90,
+          "currency": "USD",
+          "priceText": "US$ 90",
+          "priceUYU": 3600,
+          "category": "Almacenamiento",
+          "catalogSeed": "ssd"
+        }
+      ]
+    },
+    {
       "name": "Hiksemi Wave SSD 480Gb",
       "category": "Almacenamiento",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -2661,27 +2695,6 @@
           "currency": "USD",
           "priceText": "US$ 389,21",
           "priceUYU": 15568.4,
-          "category": "Almacenamiento",
-          "catalogSeed": "ssd"
-        }
-      ]
-    },
-    {
-      "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
-      "category": "Almacenamiento",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "HikSemi Future Lite SSD PCIe NVMe 2048Gb GEN 4.0",
-          "url": "https://thotcomputacion.com.uy/producto/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-4-0/",
-          "image": "assets/catalog/hiksemi-future-lite-ssd-pcie-nvme-2048gb-gen-d64e23b8e14486ff.jpg",
-          "stock": true,
-          "amount": 400,
-          "currency": "USD",
-          "priceText": "US$ 400",
-          "priceUYU": 16000,
           "category": "Almacenamiento",
           "catalogSeed": "ssd"
         }
@@ -4263,6 +4276,27 @@
       ]
     },
     {
+      "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
+      "category": "Monitores",
+      "specs": "Hard PC - Disponible - Catalogo conectado",
+      "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
+      "offers": [
+        {
+          "store": "Hard PC",
+          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
+          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
+          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
+          "stock": true,
+          "amount": 108.48,
+          "currency": "USD",
+          "priceText": "US$ 108,48",
+          "priceUYU": 4339.2,
+          "category": "Monitores",
+          "catalogSeed": "monitor"
+        }
+      ]
+    },
+    {
       "name": "Monitor Samsung Essential G3 24″ 144Hz FHD",
       "category": "Monitores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -5673,13 +5707,13 @@
       "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
       "category": "Procesadores",
       "specs": "Hard PC - Sin stock - Catalogo conectado",
-      "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
+          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
