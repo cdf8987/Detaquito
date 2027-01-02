@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:52:46.071Z",
+  "generatedAt": "2027-01-02T06:17:06.651Z",
   "seeds": [
     "ssd",
     "nvme",
@@ -857,6 +857,19 @@
         },
         {
           "store": "Thot Computacion",
+          "name": "Notebook HP VICTUS 15-fa2013dx-16 Core i5-13420H/16GB/512GB PCIe/15.6″/RTX3050/W11",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-victus-15-fa2013dx-16-core-i5-13420h-16gb-512gb-pcie-15-6-rtx3050-w11/",
+          "image": "assets/catalog/notebook-hp-victus-15-fa2013dx-16-core-i5-13-6f13e397db8194e1.jpg",
+          "stock": true,
+          "amount": 1174.99,
+          "currency": "USD",
+          "priceText": "US$ 1.174,99",
+          "priceUYU": 46999.6,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        },
+        {
+          "store": "Thot Computacion",
           "name": "Notebook ASUS TUF FX607VJR-TU295 Core 5 205H/16Gb/512Gb/RTX3050/16″/FREE DOS",
           "url": "https://thotcomputacion.com.uy/producto/notebook-asus-tuf-fx607vjr-tu295-core-5-205h-16gb-512gb-rtx3050-16-free-dos/",
           "image": "assets/catalog/notebook-asus-tuf-fx607vjr-tu295-core-5-205h-712843d71d68ae2b.png",
@@ -943,19 +956,6 @@
           "currency": "USD",
           "priceText": "US$ 2.899,99",
           "priceUYU": 115999.59999999999,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        },
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pro-390-64gb-ssd-2tb-14-touch-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
-          "stock": true,
-          "amount": 5399.99,
-          "currency": "USD",
-          "priceText": "US$ 5.399,99",
-          "priceUYU": 215999.59999999998,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         },
@@ -1764,7 +1764,7 @@
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
+          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
@@ -1835,19 +1835,6 @@
           "currency": "USD",
           "priceText": "US$ 106,48",
           "priceUYU": 4259.2,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        },
-        {
-          "store": "Hard PC",
-          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
-          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-          "stock": true,
-          "amount": 108.48,
-          "currency": "USD",
-          "priceText": "US$ 108,48",
-          "priceUYU": 4339.2,
           "category": "Monitores",
           "catalogSeed": "monitor"
         },
@@ -2048,6 +2035,19 @@
         },
         {
           "store": "Hard PC",
+          "name": "MOUSE LOGITECH M170 WS NEGRO",
+          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
+          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
+          "stock": true,
+          "amount": 10.03,
+          "currency": "USD",
+          "priceText": "US$ 10,03",
+          "priceUYU": 401.2,
+          "category": "Perifericos",
+          "catalogSeed": "mouse"
+        },
+        {
+          "store": "Hard PC",
           "name": "MOUSE LOGITECH M170 WS GRIS AZULADO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-gris-azulado-19596/",
           "image": "assets/catalog/mouse-logitech-m170-ws-gris-azulado-hard-pc-ee908a450f6171f9.jpg",
@@ -2077,19 +2077,6 @@
           "name": "MOUSE LOGITECH M170 WS BLANCO",
           "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-blanco-21250/",
           "image": "assets/catalog/mouse-logitech-m170-ws-blanco-hard-pc-46bb8096e30f6dca.jpg",
-          "stock": true,
-          "amount": 10.03,
-          "currency": "USD",
-          "priceText": "US$ 10,03",
-          "priceUYU": 401.2,
-          "category": "Perifericos",
-          "catalogSeed": "mouse"
-        },
-        {
-          "store": "Hard PC",
-          "name": "MOUSE LOGITECH M170 WS NEGRO",
-          "url": "https://www.hardpc.com.uy/catalogo/perifericos/mouse/mouse-logitech-m170-ws-negro-13001/",
-          "image": "assets/catalog/mouse-logitech-m170-ws-negro-hard-pc-65917d7267dc50a4.jpg",
           "stock": true,
           "amount": 10.03,
           "currency": "USD",
@@ -4276,27 +4263,6 @@
       ]
     },
     {
-      "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-      "category": "Monitores",
-      "specs": "Hard PC - Disponible - Catalogo conectado",
-      "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-      "offers": [
-        {
-          "store": "Hard PC",
-          "name": "Monitor Comstar 27\" Fhd Flat 100hz Hdmi+vga",
-          "url": "https://www.hardpc.com.uy/catalogo/monitores/monitores/monitor-comstar-27-fhd-flat-100hz-hdmivga-mcot27100/",
-          "image": "assets/catalog/monitor-comstar-27-fhd-flat-100hz-hdmi-vga-h-1474dfe710a2cea3.jpg",
-          "stock": true,
-          "amount": 108.48,
-          "currency": "USD",
-          "priceText": "US$ 108,48",
-          "priceUYU": 4339.2,
-          "category": "Monitores",
-          "catalogSeed": "monitor"
-        }
-      ]
-    },
-    {
       "name": "Monitor Samsung Essential G3 24″ 144Hz FHD",
       "category": "Monitores",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -4780,6 +4746,27 @@
       ]
     },
     {
+      "name": "Notebook HP VICTUS 15-fa2013dx-16 Core i5-13420H/16GB/512GB PCIe/15.6″/RTX3050/W11",
+      "category": "Notebooks",
+      "specs": "Thot Computacion - Disponible - Catalogo conectado",
+      "image": "assets/catalog/notebook-hp-victus-15-fa2013dx-16-core-i5-13-6f13e397db8194e1.jpg",
+      "offers": [
+        {
+          "store": "Thot Computacion",
+          "name": "Notebook HP VICTUS 15-fa2013dx-16 Core i5-13420H/16GB/512GB PCIe/15.6″/RTX3050/W11",
+          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-victus-15-fa2013dx-16-core-i5-13420h-16gb-512gb-pcie-15-6-rtx3050-w11/",
+          "image": "assets/catalog/notebook-hp-victus-15-fa2013dx-16-core-i5-13-6f13e397db8194e1.jpg",
+          "stock": true,
+          "amount": 1174.99,
+          "currency": "USD",
+          "priceText": "US$ 1.174,99",
+          "priceUYU": 46999.6,
+          "category": "Notebooks",
+          "catalogSeed": "notebook"
+        }
+      ]
+    },
+    {
       "name": "Notebook ASUS TUF FX607VJR-TU295 Core 5 205H/16Gb/512Gb/RTX3050/16″/FREE DOS",
       "category": "Notebooks",
       "specs": "Thot Computacion - Disponible - Catalogo conectado",
@@ -4900,27 +4887,6 @@
           "currency": "USD",
           "priceText": "US$ 2.899,99",
           "priceUYU": 115999.59999999999,
-          "category": "Notebooks",
-          "catalogSeed": "notebook"
-        }
-      ]
-    },
-    {
-      "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
-      "category": "Notebooks",
-      "specs": "Thot Computacion - Disponible - Catalogo conectado",
-      "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
-      "offers": [
-        {
-          "store": "Thot Computacion",
-          "name": "Notebook HP ZBook Ultra G1a 14 AMD AI Max PRO 390/64Gb/SSD 2Tb/14″ Touch/W11 Pro",
-          "url": "https://thotcomputacion.com.uy/producto/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pro-390-64gb-ssd-2tb-14-touch-w11-pro/",
-          "image": "assets/catalog/notebook-hp-zbook-ultra-g1a-14-amd-ai-max-pr-784f26f3e7c3151e.jpg",
-          "stock": true,
-          "amount": 5399.99,
-          "currency": "USD",
-          "priceText": "US$ 5.399,99",
-          "priceUYU": 215999.59999999998,
           "category": "Notebooks",
           "catalogSeed": "notebook"
         }
@@ -5707,13 +5673,13 @@
       "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
       "category": "Procesadores",
       "specs": "Hard PC - Sin stock - Catalogo conectado",
-      "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
+      "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
       "offers": [
         {
           "store": "Hard PC",
           "name": "Intel Core i5 i5-14400F - 2.5 GHz - 10 núcleos - 16 hilos - 20 MB caché - FCLGA1700 Socket - Caja",
           "url": "https://www.hardpc.com.uy/catalogo/componentes/procesadores/intel-core-i5-i5-14400f-25-ghz-10-nucleos-16-hilos-20-mb-cache-fclga1700-socket-caja-cp144itl01/",
-          "image": "https://www.hardpc.com.uy/imgs/productos/productos30_70380.jpg",
+          "image": "assets/catalog/intel-core-i5-i5-14400f-2-5-ghz-10-nucleos-1-6577d692ec859bb0.jpg",
           "stock": false,
           "amount": 249.72,
           "currency": "USD",
